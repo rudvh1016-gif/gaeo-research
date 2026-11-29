@@ -2,7 +2,7 @@
  "schemaVersion": "gaeo_disclosure_research_v1",
  "contractVersion": "disclosure-research-public-v1",
  "kind": "event_timelines",
- "generatedAt": "2026-11-28T18:50:28Z",
+ "generatedAt": "2026-11-29T19:42:41Z",
  "source": {
   "provider": "opendart",
   "dataset": "공시 목록(list.json) 제목·접수번호·접수일",
@@ -302,8 +302,8 @@
    "evidence": {
     "label": "기업행사 증거(종목별 list.json 365일 · 관련 제목만 보존)",
     "from": "2025-11-27",
-    "to": "2026-11-26",
-    "count": 988,
+    "to": "2026-11-27",
+    "count": 989,
     "onlyTitlesMatching": [
      "합병",
      "분할",
@@ -748,7 +748,8 @@
        "correctionKind": null,
        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001941",
        "sources": [
-        "list"
+        "list",
+        "evidence"
        ]
       },
       {
@@ -4022,32 +4023,6 @@
      "chain": "capital_increase",
      "label": "유상증자 결정 → 증권신고·발행가 확정 → 발행 결과",
      "items": [
-      {
-       "stage": "PLANNED",
-       "stageLabel": "증자 결정",
-       "rceptNo": "20251127000906",
-       "title": "[기재정정]주요사항보고서(유상증자결정)",
-       "receivedOn": "2025-11-27",
-       "isCorrection": true,
-       "correctionKind": "기재정정",
-       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251127000906",
-       "sources": [
-        "evidence"
-       ]
-      },
-      {
-       "stage": "PLANNED",
-       "stageLabel": "증자 결정",
-       "rceptNo": "20251128001613",
-       "title": "[기재정정]주요사항보고서(유상증자결정)",
-       "receivedOn": "2025-11-28",
-       "isCorrection": true,
-       "correctionKind": "기재정정",
-       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251128001613",
-       "sources": [
-        "evidence"
-       ]
-      },
       {
        "stage": "PLANNED",
        "stageLabel": "증자 결정",
