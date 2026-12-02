@@ -2,7 +2,7 @@
  "schemaVersion": "gaeo_disclosure_research_v1",
  "contractVersion": "disclosure-research-public-v1",
  "kind": "event_timelines",
- "generatedAt": "2026-12-01T11:18:37Z",
+ "generatedAt": "2026-12-02T06:16:36Z",
  "source": {
   "provider": "opendart",
   "dataset": "공시 목록(list.json) 제목·접수번호·접수일",
@@ -296,14 +296,14 @@
    "list": {
     "label": "공시 목록(list.json) 전수 · 추적 종목",
     "from": "2026-08-14",
-    "to": "2026-12-01",
-    "count": 12039
+    "to": "2026-12-02",
+    "count": 12129
    },
    "evidence": {
     "label": "기업행사 증거(종목별 list.json 365일 · 관련 제목만 보존)",
     "from": "2025-12-01",
     "to": "2026-12-01",
-    "count": 996,
+    "count": 1002,
     "onlyTitlesMatching": [
      "합병",
      "분할",
@@ -2539,6 +2539,19 @@
        "sources": [
         "list"
        ]
+      },
+      {
+       "stage": "REPORTED",
+       "stageLabel": "발행 결과",
+       "rceptNo": "20261202000002",
+       "title": "증권발행실적보고서",
+       "receivedOn": "2026-12-02",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000002",
+       "sources": [
+        "list"
+       ]
       }
      ],
      "stagesSeen": [
@@ -2559,7 +2572,7 @@
       }
      ],
      "latestStage": "REPORTED",
-     "latestReceivedOn": "2026-11-30",
+     "latestReceivedOn": "2026-12-02",
      "note": "결정 뒤 신고·확정·결과 공시를 찾지 못한 것은 \"미실행\" 이 아니다. 철회·정정도 공시로 나오므로 정정 표시를 함께 본다."
     }
    ]
@@ -19289,6 +19302,19 @@
        "sources": [
         "list"
        ]
+      },
+      {
+       "stage": "REPORTED",
+       "stageLabel": "발행 결과",
+       "rceptNo": "20261202000152",
+       "title": "증권발행실적보고서",
+       "receivedOn": "2026-12-02",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000152",
+       "sources": [
+        "list"
+       ]
       }
      ],
      "stagesSeen": [
@@ -19309,7 +19335,7 @@
       }
      ],
      "latestStage": "REPORTED",
-     "latestReceivedOn": "2026-12-01",
+     "latestReceivedOn": "2026-12-02",
      "note": "결정 뒤 신고·확정·결과 공시를 찾지 못한 것은 \"미실행\" 이 아니다. 철회·정정도 공시로 나오므로 정정 표시를 함께 본다."
     }
    ]
@@ -25916,6 +25942,19 @@
        "sources": [
         "list"
        ]
+      },
+      {
+       "stage": "REPORTED",
+       "stageLabel": "발행 결과",
+       "rceptNo": "20261202000117",
+       "title": "증권발행실적보고서",
+       "receivedOn": "2026-12-02",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000117",
+       "sources": [
+        "list"
+       ]
       }
      ],
      "stagesSeen": [
@@ -25931,7 +25970,7 @@
       }
      ],
      "latestStage": "REPORTED",
-     "latestReceivedOn": "2026-12-01",
+     "latestReceivedOn": "2026-12-02",
      "note": "결정 뒤 신고·확정·결과 공시를 찾지 못한 것은 \"미실행\" 이 아니다. 철회·정정도 공시로 나오므로 정정 표시를 함께 본다."
     }
    ]
@@ -29854,7 +29893,8 @@
        "correctionKind": null,
        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000336",
        "sources": [
-        "list"
+        "list",
+        "evidence"
        ]
       },
       {
@@ -29867,7 +29907,8 @@
        "correctionKind": null,
        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000338",
        "sources": [
-        "list"
+        "list",
+        "evidence"
        ]
       },
       {
@@ -29880,7 +29921,8 @@
        "correctionKind": null,
        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000340",
        "sources": [
-        "list"
+        "list",
+        "evidence"
        ]
       },
       {
@@ -29893,7 +29935,8 @@
        "correctionKind": null,
        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000346",
        "sources": [
-        "list"
+        "list",
+        "evidence"
        ]
       }
      ],
@@ -29997,39 +30040,6 @@
   "047040": {
    "name": "대우건설",
    "timelines": [
-    {
-     "chain": "bonus_issue",
-     "label": "무상증자 결정 → 권리락",
-     "items": [
-      {
-       "stage": "PLANNED",
-       "stageLabel": "무상증자 결정",
-       "rceptNo": "20251201800465",
-       "title": "유무상증자결정(종속회사의주요경영사항)",
-       "receivedOn": "2025-12-01",
-       "isCorrection": false,
-       "correctionKind": null,
-       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251201800465",
-       "sources": [
-        "evidence"
-       ]
-      }
-     ],
-     "stagesSeen": [
-      "PLANNED"
-     ],
-     "stagesNotFound": [
-      {
-       "stage": "IN_PROGRESS",
-       "stageLabel": "권리락",
-       "state": "NOT_FOUND",
-       "meaning": "후속 공시를 찾지 못함 — 미실행이 아니다"
-      }
-     ],
-     "latestStage": "PLANNED",
-     "latestReceivedOn": "2025-12-01",
-     "note": "권리락 공시는 거래소 안내가 DART 목록에 오른 것이다. 신주 상장일은 원문에서 확인한다."
-    },
     {
      "chain": "capital_reduction",
      "label": "감자 결정 → 매매거래정지 → 감자 완료",
@@ -30469,7 +30479,8 @@
        "correctionKind": "기재정정",
        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800476",
        "sources": [
-        "list"
+        "list",
+        "evidence"
        ]
       },
       {
@@ -30482,7 +30493,8 @@
        "correctionKind": "기재정정",
        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800481",
        "sources": [
-        "list"
+        "list",
+        "evidence"
        ]
       }
      ],
@@ -31651,6 +31663,19 @@
         "list",
         "evidence"
        ]
+      },
+      {
+       "stage": "PLANNED",
+       "stageLabel": "발행 결정",
+       "rceptNo": "20261201000440",
+       "title": "주요사항보고서(전환사채권발행결정)",
+       "receivedOn": "2026-12-01",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000440",
+       "sources": [
+        "list"
+       ]
       }
      ],
      "stagesSeen": [
@@ -31665,8 +31690,8 @@
        "meaning": "후속 공시를 찾지 못함 — 미실행이 아니다"
       }
      ],
-     "latestStage": "REPORTED",
-     "latestReceivedOn": "2026-11-27",
+     "latestStage": "PLANNED",
+     "latestReceivedOn": "2026-12-01",
      "note": "발행 결정은 발행 완료가 아니고, 전환·행사는 사채권자의 선택이라 이 자료가 예측하지 않는다."
     }
    ]
@@ -40800,21 +40825,28 @@
         "list",
         "evidence"
        ]
-      }
-     ],
-     "stagesSeen": [
-      "PLANNED"
-     ],
-     "stagesNotFound": [
+      },
       {
        "stage": "COMPLETED",
        "stageLabel": "합병 종료 보고",
-       "state": "NOT_FOUND",
-       "meaning": "후속 공시를 찾지 못함 — 미실행이 아니다"
+       "rceptNo": "20261202000187",
+       "title": "합병등종료보고서(합병)",
+       "receivedOn": "2026-12-02",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000187",
+       "sources": [
+        "list"
+       ]
       }
      ],
-     "latestStage": "PLANNED",
-     "latestReceivedOn": "2026-09-28",
+     "stagesSeen": [
+      "PLANNED",
+      "COMPLETED"
+     ],
+     "stagesNotFound": [],
+     "latestStage": "COMPLETED",
+     "latestReceivedOn": "2026-12-02",
      "note": "종료 보고서를 찾지 못한 것은 \"미실행\" 이 아니다. 합병 취소도 공시로 나온다."
     }
    ]
