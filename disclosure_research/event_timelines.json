@@ -2,7 +2,7 @@
  "schemaVersion": "gaeo_disclosure_research_v1",
  "contractVersion": "disclosure-research-public-v1",
  "kind": "event_timelines",
- "generatedAt": "2026-12-03T10:44:20Z",
+ "generatedAt": "2026-12-03T22:02:01Z",
  "source": {
   "provider": "opendart",
   "dataset": "공시 목록(list.json) 제목·접수번호·접수일",
@@ -301,9 +301,9 @@
    },
    "evidence": {
     "label": "기업행사 증거(종목별 list.json 365일 · 관련 제목만 보존)",
-    "from": "2025-12-02",
+    "from": "2025-12-03",
     "to": "2026-12-03",
-    "count": 1003,
+    "count": 1005,
     "onlyTitlesMatching": [
      "합병",
      "분할",
@@ -32592,19 +32592,6 @@
       {
        "stage": "PLANNED",
        "stageLabel": "증자 결정",
-       "rceptNo": "20251202800080",
-       "title": "유상증자결정(종속회사의주요경영사항)",
-       "receivedOn": "2025-12-02",
-       "isCorrection": false,
-       "correctionKind": null,
-       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251202800080",
-       "sources": [
-        "evidence"
-       ]
-      },
-      {
-       "stage": "PLANNED",
-       "stageLabel": "증자 결정",
        "rceptNo": "20251203800541",
        "title": "[기재정정]유상증자결정(종속회사의주요경영사항)",
        "receivedOn": "2025-12-03",
@@ -35423,7 +35410,8 @@
        "correctionKind": null,
        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900280",
        "sources": [
-        "list"
+        "list",
+        "evidence"
        ]
       }
      ],
@@ -36954,7 +36942,8 @@
        "correctionKind": null,
        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000464",
        "sources": [
-        "list"
+        "list",
+        "evidence"
        ]
       },
       {
