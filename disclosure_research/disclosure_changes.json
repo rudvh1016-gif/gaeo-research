@@ -2,7 +2,7 @@
  "schemaVersion": "gaeo_disclosure_research_v1",
  "contractVersion": "disclosure-research-public-v1",
  "kind": "disclosure_changes",
- "generatedAt": "2026-12-02T17:56:06Z",
+ "generatedAt": "2026-12-03T10:44:20Z",
  "asOf": "2026-12-03",
  "source": {
   "provider": "opendart",
@@ -33,19 +33,19 @@
  "coverage": {
   "trackedCompanies": 600,
   "companiesWithFilings": 598,
-  "filings": 12939,
+  "filings": 13093,
   "sources": {
    "list": {
     "label": "공시 목록(list.json) 전수 · 추적 종목",
     "from": "2026-08-14",
-    "to": "2026-12-02",
-    "count": 12228
+    "to": "2026-12-03",
+    "count": 12385
    },
    "evidence": {
     "label": "기업행사 증거(종목별 list.json 365일 · 관련 제목만 보존)",
     "from": "2025-12-02",
-    "to": "2026-12-02",
-    "count": 1002,
+    "to": "2026-12-03",
+    "count": 1003,
     "onlyTitlesMatching": [
      "합병",
      "분할",
@@ -933,11 +933,25 @@
   },
   "000120": {
    "name": "CJ대한통운",
-   "filingCount": 17,
-   "latestReceivedOn": "2026-11-30",
-   "recentCount": 7,
+   "filingCount": 26,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 16,
    "priorCount": 6,
    "changes": [
+    {
+     "type": "NEW_CATEGORY",
+     "category": "buyback",
+     "recent": 1,
+     "prior": 0,
+     "text": "최근 30일에 자기주식 취득·처분 공시 1건 — 그 이전 30일에는 0건"
+    },
+    {
+     "type": "NEW_CATEGORY",
+     "category": "dividend",
+     "recent": 2,
+     "prior": 0,
+     "text": "최근 30일에 배당 공시 2건 — 그 이전 30일에는 0건"
+    },
     {
      "type": "NEW_CATEGORY",
      "category": "insider",
@@ -967,11 +981,11 @@
      "text": "최근 30일에 정기보고서 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "FEWER",
+     "type": "SAME",
      "category": "shareholder_meeting",
-     "recent": 1,
+     "recent": 2,
      "prior": 2,
-     "text": "주주총회·기준일 공시 1건 — 이전 30일 2건보다 줄었다"
+     "text": "주주총회·기준일 공시 2건 (이전 30일과 같음)"
     },
     {
      "type": "SAME",
@@ -983,19 +997,130 @@
     {
      "type": "NEW_CATEGORY",
      "category": "group",
-     "recent": 1,
+     "recent": 5,
      "prior": 0,
-     "text": "최근 30일에 기업집단 공시 공시 1건 — 그 이전 30일에는 0건"
+     "text": "최근 30일에 기업집단 공시 공시 5건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "SAME",
+     "type": "MORE",
      "category": "other",
-     "recent": 1,
+     "recent": 2,
      "prior": 1,
-     "text": "기타 공시 1건 (이전 30일과 같음)"
+     "text": "기타 공시 2건 — 이전 30일 1건보다 늘었다"
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203800674",
+     "title": "단기차입금증가결정",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800674",
+     "sources": [
+      "list"
+     ],
+     "category": "other"
+    },
+    {
+     "rceptNo": "20261203800664",
+     "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800664",
+     "sources": [
+      "list"
+     ],
+     "category": "dividend",
+     "categoryTags": [
+      "shareholder_meeting"
+     ]
+    },
+    {
+     "rceptNo": "20261203800636",
+     "title": "현금ㆍ현물배당결정",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800636",
+     "sources": [
+      "list"
+     ],
+     "category": "dividend"
+    },
+    {
+     "rceptNo": "20261203800440",
+     "title": "임시주주총회결과",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800440",
+     "sources": [
+      "list"
+     ],
+     "category": "shareholder_meeting"
+    },
+    {
+     "rceptNo": "20261203000486",
+     "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000486",
+     "sources": [
+      "list"
+     ],
+     "category": "group"
+    },
+    {
+     "rceptNo": "20261203000485",
+     "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000485",
+     "sources": [
+      "list"
+     ],
+     "category": "group"
+    },
+    {
+     "rceptNo": "20261203000482",
+     "title": "특수관계인과의내부거래",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000482",
+     "sources": [
+      "list"
+     ],
+     "category": "group"
+    },
+    {
+     "rceptNo": "20261203000479",
+     "title": "특수관계인에대한증여",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000479",
+     "sources": [
+      "list"
+     ],
+     "category": "group"
+    },
+    {
+     "rceptNo": "20261203000358",
+     "title": "주요사항보고서(자기주식처분결정)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000358",
+     "sources": [
+      "list"
+     ],
+     "category": "buyback"
+    },
     {
      "rceptNo": "20261130000182",
      "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
@@ -2831,9 +2956,9 @@
   },
   "000370": {
    "name": "한화손해보험",
-   "filingCount": 22,
-   "latestReceivedOn": "2026-12-02",
-   "recentCount": 10,
+   "filingCount": 23,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 11,
    "priorCount": 9,
    "changes": [
     {
@@ -2872,11 +2997,11 @@
      "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 1건"
     },
     {
-     "type": "SAME",
+     "type": "MORE",
      "category": "group",
-     "recent": 1,
+     "recent": 2,
      "prior": 1,
-     "text": "기업집단 공시 공시 1건 (이전 30일과 같음)"
+     "text": "기업집단 공시 공시 2건 — 이전 30일 1건보다 늘었다"
     },
     {
      "type": "FEWER",
@@ -2894,6 +3019,18 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000360",
+     "title": "특수관계인에대한부동산매도",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000360",
+     "sources": [
+      "list"
+     ],
+     "category": "group"
+    },
     {
      "rceptNo": "20261202800338",
      "title": "가족친화인증ㆍ유효기간연장ㆍ인증취소(자율공시)",
@@ -3523,9 +3660,9 @@
   },
   "000490": {
    "name": "대동",
-   "filingCount": 19,
-   "latestReceivedOn": "2026-11-27",
-   "recentCount": 4,
+   "filingCount": 20,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 5,
    "priorCount": 5,
    "changes": [
     {
@@ -3559,9 +3696,9 @@
     {
      "type": "NEW_CATEGORY",
      "category": "securities_filing",
-     "recent": 1,
+     "recent": 2,
      "prior": 0,
-     "text": "최근 30일에 증권신고·발행 공시 1건 — 그 이전 30일에는 0건"
+     "text": "최근 30일에 증권신고·발행 공시 2건 — 그 이전 30일에는 0건"
     },
     {
      "type": "NEW_CATEGORY",
@@ -3569,9 +3706,28 @@
      "recent": 1,
      "prior": 0,
      "text": "최근 30일에 IR·설명회 공시 1건 — 그 이전 30일에는 0건"
+    },
+    {
+     "type": "CORRECTIONS",
+     "category": null,
+     "recent": 1,
+     "prior": null,
+     "text": "최근 30일 정정 공시 1건 — 정정 전후는 원문 비교로 확인"
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000342",
+     "title": "[첨부정정]증권신고서(지분증권)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": true,
+     "correctionKind": "첨부정정",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000342",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
     {
      "rceptNo": "20261127801150",
      "title": "기업설명회(IR)개최(안내공시)",
@@ -4672,9 +4828,9 @@
   },
   "000660": {
    "name": "SK하이닉스",
-   "filingCount": 44,
-   "latestReceivedOn": "2026-12-01",
-   "recentCount": 9,
+   "filingCount": 46,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 11,
    "priorCount": 14,
    "changes": [
     {
@@ -4699,11 +4855,11 @@
      "text": "최근 30일에 배당 공시 0건 — 그 이전 30일에는 2건"
     },
     {
-     "type": "SAME",
+     "type": "MORE",
      "category": "insider",
-     "recent": 1,
+     "recent": 3,
      "prior": 1,
-     "text": "임원·주요주주 거래 공시 1건 (이전 30일과 같음)"
+     "text": "임원·주요주주 거래 공시 3건 — 이전 30일 1건보다 늘었다"
     },
     {
      "type": "FEWER",
@@ -4763,6 +4919,30 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000407",
+     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000407",
+     "sources": [
+      "list"
+     ],
+     "category": "insider"
+    },
+    {
+     "rceptNo": "20261203000402",
+     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000402",
+     "sources": [
+      "list"
+     ],
+     "category": "insider"
+    },
     {
      "rceptNo": "20261201800674",
      "title": "조회공시요구(풍문또는보도)에대한답변(부인)",
@@ -5225,39 +5405,15 @@
       "evidence"
      ],
      "category": "capital_increase"
-    },
-    {
-     "rceptNo": "20260706000403",
-     "title": "[기재정정]주요사항보고서(유상증자결정)",
-     "receivedOn": "2026-07-06",
-     "isCorrection": true,
-     "correctionKind": "기재정정",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260706000403",
-     "sources": [
-      "evidence"
-     ],
-     "category": "capital_increase"
-    },
-    {
-     "rceptNo": "20260624000420",
-     "title": "주요사항보고서(유상증자결정)",
-     "receivedOn": "2026-06-24",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260624000420",
-     "sources": [
-      "evidence"
-     ],
-     "category": "capital_increase"
     }
    ],
-   "filingsTruncated": 4
+   "filingsTruncated": 6
   },
   "000670": {
    "name": "영풍",
-   "filingCount": 10,
-   "latestReceivedOn": "2026-12-02",
-   "recentCount": 4,
+   "filingCount": 11,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 5,
    "priorCount": 2,
    "changes": [
     {
@@ -5266,6 +5422,13 @@
      "recent": 1,
      "prior": 0,
      "text": "최근 30일에 주식 소각 공시 1건 — 그 이전 30일에는 0건"
+    },
+    {
+     "type": "NEW_CATEGORY",
+     "category": "major_shareholder",
+     "recent": 1,
+     "prior": 0,
+     "text": "최근 30일에 최대주주·대량보유 공시 1건 — 그 이전 30일에는 0건"
     },
     {
      "type": "SAME",
@@ -5297,6 +5460,18 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000018",
+     "title": "주식등의대량보유상황보고서(일반)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000018",
+     "sources": [
+      "list"
+     ],
+     "category": "major_shareholder"
+    },
     {
      "rceptNo": "20261202000296",
      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
@@ -6265,9 +6440,9 @@
   },
   "000880": {
    "name": "한화",
-   "filingCount": 41,
-   "latestReceivedOn": "2026-12-02",
-   "recentCount": 11,
+   "filingCount": 42,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 12,
    "priorCount": 4,
    "changes": [
     {
@@ -6280,9 +6455,9 @@
     {
      "type": "NEW_CATEGORY",
      "category": "buyback",
-     "recent": 1,
+     "recent": 2,
      "prior": 0,
-     "text": "최근 30일에 자기주식 취득·처분 공시 1건 — 그 이전 30일에는 0건"
+     "text": "최근 30일에 자기주식 취득·처분 공시 2건 — 그 이전 30일에는 0건"
     },
     {
      "type": "NEW_CATEGORY",
@@ -6349,6 +6524,18 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000058",
+     "title": "자기주식취득결과보고서",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000058",
+     "sources": [
+      "list"
+     ],
+     "category": "buyback"
+    },
     {
      "rceptNo": "20261202000341",
      "title": "주식등의대량보유상황보고서(일반)",
@@ -6838,21 +7025,9 @@
       "evidence"
      ],
      "category": "trading_status"
-    },
-    {
-     "rceptNo": "20260114000080",
-     "title": "주요사항보고서(감자결정)",
-     "receivedOn": "2026-01-14",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260114000080",
-     "sources": [
-      "evidence"
-     ],
-     "category": "capital_reduction"
     }
    ],
-   "filingsTruncated": 1
+   "filingsTruncated": 2
   },
   "000990": {
    "name": "DB하이텍",
@@ -7682,9 +7857,9 @@
   },
   "001200": {
    "name": "유진투자증권",
-   "filingCount": 126,
-   "latestReceivedOn": "2026-12-02",
-   "recentCount": 44,
+   "filingCount": 130,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 48,
    "priorCount": 33,
    "changes": [
     {
@@ -7704,9 +7879,9 @@
     {
      "type": "MORE",
      "category": "securities_filing",
-     "recent": 39,
+     "recent": 43,
      "prior": 30,
-     "text": "증권신고·발행 공시 39건 — 이전 30일 30건보다 늘었다"
+     "text": "증권신고·발행 공시 43건 — 이전 30일 30건보다 늘었다"
     },
     {
      "type": "NEW_CATEGORY",
@@ -7731,6 +7906,54 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000156",
+     "title": "투자설명서(일괄신고)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000156",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000137",
+     "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000137",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000133",
+     "title": "투자설명서(일괄신고)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000133",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000120",
+     "title": "일괄신고추가서류(기타파생결합사채)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000120",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
     {
      "rceptNo": "20261202000164",
      "title": "투자설명서(일괄신고)",
@@ -8162,63 +8385,15 @@
       "list"
      ],
      "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261111000110",
-     "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
-     "receivedOn": "2026-11-11",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111000110",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261110800812",
-     "title": "투자판단관련주요경영사항",
-     "receivedOn": "2026-11-10",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110800812",
-     "sources": [
-      "list"
-     ],
-     "category": "other"
-    },
-    {
-     "rceptNo": "20261106000239",
-     "title": "증권발행실적보고서",
-     "receivedOn": "2026-11-06",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261106000239",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261106000180",
-     "title": "증권발행실적보고서",
-     "receivedOn": "2026-11-06",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261106000180",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
     }
    ],
-   "filingsTruncated": 86
+   "filingsTruncated": 90
   },
   "001230": {
    "name": "동국홀딩스",
-   "filingCount": 18,
-   "latestReceivedOn": "2026-11-26",
-   "recentCount": 4,
+   "filingCount": 19,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 5,
    "priorCount": 5,
    "changes": [
     {
@@ -8250,11 +8425,11 @@
      "text": "최근 30일에 정기보고서 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "FEWER",
+     "type": "SAME",
      "category": "guarantee",
-     "recent": 0,
+     "recent": 1,
      "prior": 1,
-     "text": "최근 30일에 채무보증·담보 공시 0건 — 그 이전 30일에는 1건"
+     "text": "채무보증·담보 공시 1건 (이전 30일과 같음)"
     },
     {
      "type": "NEW_CATEGORY",
@@ -8272,6 +8447,18 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203800472",
+     "title": "타인에대한채무보증결정(자회사의 주요경영사항)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800472",
+     "sources": [
+      "list"
+     ],
+     "category": "guarantee"
+    },
     {
      "rceptNo": "20261126000270",
      "title": "대규모기업집단현황공시[분기별공시(대표회사용)]",
@@ -9777,9 +9964,9 @@
   },
   "001500": {
    "name": "현대차증권",
-   "filingCount": 247,
-   "latestReceivedOn": "2026-12-02",
-   "recentCount": 66,
+   "filingCount": 252,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 71,
    "priorCount": 61,
    "changes": [
     {
@@ -9813,9 +10000,9 @@
     {
      "type": "MORE",
      "category": "securities_filing",
-     "recent": 61,
+     "recent": 66,
      "prior": 51,
-     "text": "증권신고·발행 공시 61건 — 이전 30일 51건보다 늘었다"
+     "text": "증권신고·발행 공시 66건 — 이전 30일 51건보다 늘었다"
     },
     {
      "type": "NEW_CATEGORY",
@@ -9840,6 +10027,66 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000289",
+     "title": "증권발행실적보고서",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000289",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000264",
+     "title": "투자설명서(일괄신고)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000264",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000237",
+     "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000237",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000097",
+     "title": "투자설명서(일괄신고)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000097",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000091",
+     "title": "일괄신고추가서류(파생결합증권-주가연계증권)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000091",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
     {
      "rceptNo": "20261202000135",
      "title": "투자설명서(일괄신고)",
@@ -10259,75 +10506,15 @@
       "list"
      ],
      "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261123000158",
-     "title": "투자설명서(일괄신고)",
-     "receivedOn": "2026-11-23",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000158",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261123000157",
-     "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
-     "receivedOn": "2026-11-23",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000157",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261120000518",
-     "title": "투자설명서(일괄신고)",
-     "receivedOn": "2026-11-20",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120000518",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261120000513",
-     "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
-     "receivedOn": "2026-11-20",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120000513",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261120000494",
-     "title": "투자설명서(일괄신고)",
-     "receivedOn": "2026-11-20",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120000494",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
     }
    ],
-   "filingsTruncated": 207
+   "filingsTruncated": 212
   },
   "001510": {
    "name": "SK증권",
-   "filingCount": 66,
-   "latestReceivedOn": "2026-11-30",
-   "recentCount": 18,
+   "filingCount": 68,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 20,
    "priorCount": 19,
    "changes": [
     {
@@ -10338,11 +10525,11 @@
      "text": "최근 30일에 정기보고서 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "FEWER",
+     "type": "SAME",
      "category": "securities_filing",
-     "recent": 17,
+     "recent": 19,
      "prior": 19,
-     "text": "증권신고·발행 공시 17건 — 이전 30일 19건보다 줄었다"
+     "text": "증권신고·발행 공시 19건 (이전 30일과 같음)"
     },
     {
      "type": "CORRECTIONS",
@@ -10353,6 +10540,30 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000366",
+     "title": "투자설명서(일괄신고)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000366",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000336",
+     "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000336",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
     {
      "rceptNo": "20261130001430",
      "title": "증권발행실적보고서",
@@ -10808,33 +11019,9 @@
       "list"
      ],
      "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261001000482",
-     "title": "투자설명서(일괄신고)",
-     "receivedOn": "2026-10-01",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261001000482",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261001000466",
-     "title": "투자설명서(일괄신고)",
-     "receivedOn": "2026-10-01",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261001000466",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
     }
    ],
-   "filingsTruncated": 26
+   "filingsTruncated": 28
   },
   "001530": {
    "name": "DI동일",
@@ -11419,9 +11606,9 @@
   },
   "001720": {
    "name": "신영증권",
-   "filingCount": 177,
-   "latestReceivedOn": "2026-12-02",
-   "recentCount": 69,
+   "filingCount": 179,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 71,
    "priorCount": 53,
    "changes": [
     {
@@ -11448,9 +11635,9 @@
     {
      "type": "MORE",
      "category": "securities_filing",
-     "recent": 68,
+     "recent": 70,
      "prior": 51,
-     "text": "증권신고·발행 공시 68건 — 이전 30일 51건보다 늘었다"
+     "text": "증권신고·발행 공시 70건 — 이전 30일 51건보다 늘었다"
     },
     {
      "type": "CORRECTIONS",
@@ -11461,6 +11648,30 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000348",
+     "title": "투자설명서(일괄신고)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000348",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000334",
+     "title": "일괄신고추가서류(파생결합증권-주가연계증권)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000334",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
     {
      "rceptNo": "20261202000120",
      "title": "투자설명서(일괄신고)",
@@ -11916,33 +12127,9 @@
       "list"
      ],
      "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261118000255",
-     "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
-     "receivedOn": "2026-11-18",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261118000255",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261118000245",
-     "title": "투자설명서(일괄신고)",
-     "receivedOn": "2026-11-18",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261118000245",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
     }
    ],
-   "filingsTruncated": 137
+   "filingsTruncated": 139
   },
   "001740": {
    "name": "SK네트웍스",
@@ -12674,9 +12861,9 @@
   },
   "002020": {
    "name": "코오롱",
-   "filingCount": 42,
-   "latestReceivedOn": "2026-11-30",
-   "recentCount": 11,
+   "filingCount": 43,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 12,
    "priorCount": 14,
    "changes": [
     {
@@ -12696,9 +12883,9 @@
     {
      "type": "FEWER",
      "category": "contract",
-     "recent": 6,
+     "recent": 7,
      "prior": 8,
-     "text": "판매·공급계약 공시 6건 — 이전 30일 8건보다 줄었다"
+     "text": "판매·공급계약 공시 7건 — 이전 30일 8건보다 줄었다"
     },
     {
      "type": "NEW_CATEGORY",
@@ -12731,12 +12918,24 @@
     {
      "type": "CORRECTIONS",
      "category": null,
-     "recent": 6,
+     "recent": 7,
      "prior": null,
-     "text": "최근 30일 정정 공시 6건 — 정정 전후는 원문 비교로 확인"
+     "text": "최근 30일 정정 공시 7건 — 정정 전후는 원문 비교로 확인"
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203800545",
+     "title": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": true,
+     "correctionKind": "기재정정",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800545",
+     "sources": [
+      "list"
+     ],
+     "category": "contract"
+    },
     {
      "rceptNo": "20261130800812",
      "title": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
@@ -13215,25 +13414,9 @@
       "equity_linked_bond"
      ],
      "categoryAmbiguous": true
-    },
-    {
-     "rceptNo": "20260406800965",
-     "title": "유상증자또는주식관련사채등의발행결과(자율공시)",
-     "receivedOn": "2026-04-06",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260406800965",
-     "sources": [
-      "evidence"
-     ],
-     "category": "capital_increase",
-     "categoryTags": [
-      "equity_linked_bond"
-     ],
-     "categoryAmbiguous": true
     }
    ],
-   "filingsTruncated": 2
+   "filingsTruncated": 3
   },
   "002030": {
    "name": "아세아",
@@ -16288,8 +16471,8 @@
   "003070": {
    "name": "코오롱글로벌",
    "filingCount": 36,
-   "latestReceivedOn": "2026-11-30",
-   "recentCount": 16,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 17,
    "priorCount": 8,
    "changes": [
     {
@@ -16302,9 +16485,9 @@
     {
      "type": "FEWER",
      "category": "contract",
-     "recent": 6,
+     "recent": 7,
      "prior": 8,
-     "text": "판매·공급계약 공시 6건 — 이전 30일 8건보다 줄었다"
+     "text": "판매·공급계약 공시 7건 — 이전 30일 8건보다 줄었다"
     },
     {
      "type": "NEW_CATEGORY",
@@ -16351,12 +16534,24 @@
     {
      "type": "CORRECTIONS",
      "category": null,
-     "recent": 6,
+     "recent": 7,
      "prior": null,
-     "text": "최근 30일 정정 공시 6건 — 정정 전후는 원문 비교로 확인"
+     "text": "최근 30일 정정 공시 7건 — 정정 전후는 원문 비교로 확인"
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203800490",
+     "title": "[기재정정]단일판매ㆍ공급계약체결",
+     "receivedOn": "2026-12-03",
+     "isCorrection": true,
+     "correctionKind": "기재정정",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800490",
+     "sources": [
+      "list"
+     ],
+     "category": "contract"
+    },
     {
      "rceptNo": "20261130800763",
      "title": "[기재정정]단일판매ㆍ공급계약체결",
@@ -16776,18 +16971,6 @@
       "list"
      ],
      "category": "contract"
-    },
-    {
-     "rceptNo": "20251202000278",
-     "title": "합병등종료보고서(합병)",
-     "receivedOn": "2025-12-02",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251202000278",
-     "sources": [
-      "evidence"
-     ],
-     "category": "merger_split"
     }
    ],
    "filingsTruncated": 0
@@ -16875,17 +17058,17 @@
   },
   "003160": {
    "name": "디아이",
-   "filingCount": 10,
-   "latestReceivedOn": "2026-12-01",
-   "recentCount": 5,
+   "filingCount": 11,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 6,
    "priorCount": 3,
    "changes": [
     {
      "type": "MORE",
      "category": "major_shareholder",
-     "recent": 4,
+     "recent": 5,
      "prior": 1,
-     "text": "최대주주·대량보유 공시 4건 — 이전 30일 1건보다 늘었다"
+     "text": "최대주주·대량보유 공시 5건 — 이전 30일 1건보다 늘었다"
     },
     {
      "type": "FEWER",
@@ -16910,6 +17093,18 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000484",
+     "title": "주식등의대량보유상황보고서(약식)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000484",
+     "sources": [
+      "list"
+     ],
+     "category": "major_shareholder"
+    },
     {
      "rceptNo": "20261201000274",
      "title": "주식등의대량보유상황보고서(약식)",
@@ -17861,9 +18056,9 @@
   },
   "003380": {
    "name": "하림지주",
-   "filingCount": 10,
-   "latestReceivedOn": "2026-11-26",
-   "recentCount": 5,
+   "filingCount": 11,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 6,
    "priorCount": 2,
    "changes": [
     {
@@ -17909,6 +18104,13 @@
      "text": "최근 30일에 기업집단 공시 공시 1건 — 그 이전 30일에는 0건"
     },
     {
+     "type": "NEW_CATEGORY",
+     "category": "other",
+     "recent": 1,
+     "prior": 0,
+     "text": "최근 30일에 기타 공시 1건 — 그 이전 30일에는 0건"
+    },
+    {
      "type": "CORRECTIONS",
      "category": null,
      "recent": 1,
@@ -17917,6 +18119,18 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203900784",
+     "title": "지주회사의자회사편입ㆍ탈퇴",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900784",
+     "sources": [
+      "list"
+     ],
+     "category": "other"
+    },
     {
      "rceptNo": "20261126900724",
      "title": "[기재정정]신규시설투자등(자회사의 주요경영사항)",
@@ -18043,24 +18257,24 @@
   },
   "003470": {
    "name": "유안타증권",
-   "filingCount": 145,
-   "latestReceivedOn": "2026-12-02",
-   "recentCount": 57,
+   "filingCount": 148,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 60,
    "priorCount": 40,
    "changes": [
     {
      "type": "MORE",
      "category": "major_shareholder",
-     "recent": 21,
+     "recent": 22,
      "prior": 4,
-     "text": "최대주주·대량보유 공시 21건 — 이전 30일 4건보다 늘었다"
+     "text": "최대주주·대량보유 공시 22건 — 이전 30일 4건보다 늘었다"
     },
     {
      "type": "MORE",
      "category": "insider",
-     "recent": 8,
+     "recent": 10,
      "prior": 3,
-     "text": "임원·주요주주 거래 공시 8건 — 이전 30일 3건보다 늘었다"
+     "text": "임원·주요주주 거래 공시 10건 — 이전 30일 3건보다 늘었다"
     },
     {
      "type": "NEW_CATEGORY",
@@ -18085,6 +18299,42 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203800700",
+     "title": "최대주주등소유주식변동신고서",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800700",
+     "sources": [
+      "list"
+     ],
+     "category": "major_shareholder"
+    },
+    {
+     "rceptNo": "20261203000470",
+     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000470",
+     "sources": [
+      "list"
+     ],
+     "category": "insider"
+    },
+    {
+     "rceptNo": "20261203000466",
+     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000466",
+     "sources": [
+      "list"
+     ],
+     "category": "insider"
+    },
     {
      "rceptNo": "20261202800624",
      "title": "최대주주등소유주식변동신고서",
@@ -18528,45 +18778,9 @@
       "list"
      ],
      "category": "major_shareholder"
-    },
-    {
-     "rceptNo": "20261112801078",
-     "title": "최대주주등소유주식변동신고서",
-     "receivedOn": "2026-11-12",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112801078",
-     "sources": [
-      "list"
-     ],
-     "category": "major_shareholder"
-    },
-    {
-     "rceptNo": "20261112000697",
-     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-     "receivedOn": "2026-11-12",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000697",
-     "sources": [
-      "list"
-     ],
-     "category": "insider"
-    },
-    {
-     "rceptNo": "20261112000271",
-     "title": "[기재정정]일괄신고서(파생결합증권-주가연계증권)",
-     "receivedOn": "2026-11-12",
-     "isCorrection": true,
-     "correctionKind": "기재정정",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000271",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
     }
    ],
-   "filingsTruncated": 105
+   "filingsTruncated": 108
   },
   "003490": {
    "name": "대한항공",
@@ -18689,7 +18903,8 @@
      "correctionKind": "첨부정정",
      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000427",
      "sources": [
-      "list"
+      "list",
+      "evidence"
      ],
      "category": "merger_split"
     },
@@ -19109,9 +19324,9 @@
   },
   "003530": {
    "name": "한화투자증권",
-   "filingCount": 455,
-   "latestReceivedOn": "2026-12-02",
-   "recentCount": 143,
+   "filingCount": 459,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 147,
    "priorCount": 148,
    "changes": [
     {
@@ -19145,9 +19360,9 @@
     {
      "type": "MORE",
      "category": "securities_filing",
-     "recent": 137,
+     "recent": 141,
      "prior": 136,
-     "text": "증권신고·발행 공시 137건 — 이전 30일 136건보다 늘었다"
+     "text": "증권신고·발행 공시 141건 — 이전 30일 136건보다 늘었다"
     },
     {
      "type": "NEW_CATEGORY",
@@ -19172,6 +19387,54 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000233",
+     "title": "투자설명서(일괄신고)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000233",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000198",
+     "title": "일괄신고추가서류(기타파생결합사채)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000198",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000147",
+     "title": "투자설명서(일괄신고)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000147",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000141",
+     "title": "일괄신고추가서류(기타파생결합사채)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000141",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
     {
      "rceptNo": "20261202000368",
      "title": "투자설명서(일괄신고)",
@@ -19603,63 +19866,15 @@
       "list"
      ],
      "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261126000301",
-     "title": "일괄신고추가서류(기타파생결합사채)",
-     "receivedOn": "2026-11-26",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000301",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261126000263",
-     "title": "투자설명서(일괄신고)",
-     "receivedOn": "2026-11-26",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000263",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261126000227",
-     "title": "투자설명서(일괄신고)",
-     "receivedOn": "2026-11-26",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000227",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261126000225",
-     "title": "일괄신고추가서류(기타파생결합사채)",
-     "receivedOn": "2026-11-26",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000225",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
     }
    ],
-   "filingsTruncated": 415
+   "filingsTruncated": 419
   },
   "003540": {
    "name": "대신증권",
-   "filingCount": 248,
-   "latestReceivedOn": "2026-12-02",
-   "recentCount": 93,
+   "filingCount": 254,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 99,
    "priorCount": 74,
    "changes": [
     {
@@ -19693,9 +19908,9 @@
     {
      "type": "MORE",
      "category": "securities_filing",
-     "recent": 77,
+     "recent": 83,
      "prior": 62,
-     "text": "증권신고·발행 공시 77건 — 이전 30일 62건보다 늘었다"
+     "text": "증권신고·발행 공시 83건 — 이전 30일 62건보다 늘었다"
     },
     {
      "type": "NEW_CATEGORY",
@@ -19720,6 +19935,78 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000285",
+     "title": "투자설명서(일괄신고)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000285",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000272",
+     "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000272",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000252",
+     "title": "투자설명서(일괄신고)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000252",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000251",
+     "title": "투자설명서(일괄신고)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000251",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000242",
+     "title": "일괄신고추가서류(기타파생결합사채)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000242",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000241",
+     "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000241",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
     {
      "rceptNo": "20261202000366",
      "title": "투자설명서(일괄신고)",
@@ -20127,81 +20414,9 @@
       "list"
      ],
      "category": "major_shareholder"
-    },
-    {
-     "rceptNo": "20261124000496",
-     "title": "투자설명서(일괄신고)",
-     "receivedOn": "2026-11-24",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000496",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261124000472",
-     "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
-     "receivedOn": "2026-11-24",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000472",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261124000457",
-     "title": "투자설명서(일괄신고)",
-     "receivedOn": "2026-11-24",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000457",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261124000441",
-     "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
-     "receivedOn": "2026-11-24",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000441",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261124000428",
-     "title": "증권발행실적보고서",
-     "receivedOn": "2026-11-24",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000428",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261123000247",
-     "title": "대규모기업집단현황공시[분기별공시(대표회사용)]",
-     "receivedOn": "2026-11-23",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000247",
-     "sources": [
-      "list"
-     ],
-     "category": "group"
     }
    ],
-   "filingsTruncated": 208
+   "filingsTruncated": 214
   },
   "003550": {
    "name": "LG",
@@ -20939,9 +21154,9 @@
   },
   "003670": {
    "name": "포스코퓨처엠",
-   "filingCount": 39,
-   "latestReceivedOn": "2026-12-01",
-   "recentCount": 11,
+   "filingCount": 40,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 12,
    "priorCount": 22,
    "changes": [
     {
@@ -20954,9 +21169,9 @@
     {
      "type": "FEWER",
      "category": "insider",
-     "recent": 3,
+     "recent": 4,
      "prior": 13,
-     "text": "임원·주요주주 거래 공시 3건 — 이전 30일 13건보다 줄었다"
+     "text": "임원·주요주주 거래 공시 4건 — 이전 30일 13건보다 줄었다"
     },
     {
      "type": "FEWER",
@@ -21016,6 +21231,18 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000347",
+     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000347",
+     "sources": [
+      "list"
+     ],
+     "category": "insider"
+    },
     {
      "rceptNo": "20261201000317",
      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
@@ -21489,9 +21716,9 @@
   },
   "003690": {
    "name": "코리안리",
-   "filingCount": 5,
-   "latestReceivedOn": "2026-11-30",
-   "recentCount": 3,
+   "filingCount": 6,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 4,
    "priorCount": 1,
    "changes": [
     {
@@ -21500,6 +21727,13 @@
      "recent": 0,
      "prior": 1,
      "text": "최근 30일에 최대주주·대량보유 공시 0건 — 그 이전 30일에는 1건"
+    },
+    {
+     "type": "NEW_CATEGORY",
+     "category": "insider",
+     "recent": 1,
+     "prior": 0,
+     "text": "최근 30일에 임원·주요주주 거래 공시 1건 — 그 이전 30일에는 0건"
     },
     {
      "type": "NEW_CATEGORY",
@@ -21524,6 +21758,18 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000331",
+     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000331",
+     "sources": [
+      "list"
+     ],
+     "category": "insider"
+    },
     {
      "rceptNo": "20261130000675",
      "title": "[기재정정]분기보고서 (2026.09)",
@@ -22869,11 +23115,18 @@
   },
   "004370": {
    "name": "농심",
-   "filingCount": 11,
-   "latestReceivedOn": "2026-11-30",
-   "recentCount": 4,
+   "filingCount": 13,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 6,
    "priorCount": 1,
    "changes": [
+    {
+     "type": "NEW_CATEGORY",
+     "category": "buyback",
+     "recent": 2,
+     "prior": 0,
+     "text": "최근 30일에 자기주식 취득·처분 공시 2건 — 그 이전 30일에는 0건"
+    },
     {
      "type": "SAME",
      "category": "major_shareholder",
@@ -22901,9 +23154,40 @@
      "recent": 1,
      "prior": 0,
      "text": "최근 30일에 기업집단 공시 공시 1건 — 그 이전 30일에는 0건"
+    },
+    {
+     "type": "CORRECTIONS",
+     "category": null,
+     "recent": 2,
+     "prior": null,
+     "text": "최근 30일 정정 공시 2건 — 정정 전후는 원문 비교로 확인"
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000075",
+     "title": "[기재정정]자기주식처분결과보고서",
+     "receivedOn": "2026-12-03",
+     "isCorrection": true,
+     "correctionKind": "기재정정",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000075",
+     "sources": [
+      "list"
+     ],
+     "category": "buyback"
+    },
+    {
+     "rceptNo": "20261203000030",
+     "title": "[기재정정]주요사항보고서(자기주식처분결정)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": true,
+     "correctionKind": "기재정정",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000030",
+     "sources": [
+      "list"
+     ],
+     "category": "buyback"
+    },
     {
      "rceptNo": "20261130001375",
      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
@@ -24456,17 +24740,24 @@
   },
   "004990": {
    "name": "롯데지주",
-   "filingCount": 30,
-   "latestReceivedOn": "2026-12-01",
-   "recentCount": 10,
+   "filingCount": 32,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 12,
    "priorCount": 4,
    "changes": [
     {
      "type": "NEW_CATEGORY",
      "category": "major_shareholder",
-     "recent": 4,
+     "recent": 5,
      "prior": 0,
-     "text": "최근 30일에 최대주주·대량보유 공시 4건 — 그 이전 30일에는 0건"
+     "text": "최근 30일에 최대주주·대량보유 공시 5건 — 그 이전 30일에는 0건"
+    },
+    {
+     "type": "NEW_CATEGORY",
+     "category": "insider",
+     "recent": 1,
+     "prior": 0,
+     "text": "최근 30일에 임원·주요주주 거래 공시 1건 — 그 이전 30일에는 0건"
     },
     {
      "type": "NEW_CATEGORY",
@@ -24512,6 +24803,30 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203800592",
+     "title": "최대주주등소유주식변동신고서",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800592",
+     "sources": [
+      "list"
+     ],
+     "category": "major_shareholder"
+    },
+    {
+     "rceptNo": "20261203000364",
+     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000364",
+     "sources": [
+      "list"
+     ],
+     "category": "insider"
+    },
     {
      "rceptNo": "20261201000436",
      "title": "주식등의대량보유상황보고서(일반)",
@@ -25572,11 +25887,18 @@
   },
   "005290": {
    "name": "동진쎄미켐",
-   "filingCount": 9,
-   "latestReceivedOn": "2026-11-20",
-   "recentCount": 3,
+   "filingCount": 10,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 4,
    "priorCount": 2,
    "changes": [
+    {
+     "type": "NEW_CATEGORY",
+     "category": "major_shareholder",
+     "recent": 1,
+     "prior": 0,
+     "text": "최근 30일에 최대주주·대량보유 공시 1건 — 그 이전 30일에는 0건"
+    },
     {
      "type": "FEWER",
      "category": "earnings",
@@ -25614,6 +25936,18 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000355",
+     "title": "주식등의대량보유상황보고서(일반)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000355",
+     "sources": [
+      "list"
+     ],
+     "category": "major_shareholder"
+    },
     {
      "rceptNo": "20261120900746",
      "title": "타인에대한채무보증결정",
@@ -28945,9 +29279,9 @@
   },
   "005930": {
    "name": "삼성전자",
-   "filingCount": 146,
-   "latestReceivedOn": "2026-12-02",
-   "recentCount": 99,
+   "filingCount": 149,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 102,
    "priorCount": 30,
    "changes": [
     {
@@ -28974,9 +29308,9 @@
     {
      "type": "MORE",
      "category": "insider",
-     "recent": 83,
+     "recent": 86,
      "prior": 8,
-     "text": "임원·주요주주 거래 공시 83건 — 이전 30일 8건보다 늘었다"
+     "text": "임원·주요주주 거래 공시 86건 — 이전 30일 8건보다 늘었다"
     },
     {
      "type": "FEWER",
@@ -29029,6 +29363,42 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000318",
+     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000318",
+     "sources": [
+      "list"
+     ],
+     "category": "insider"
+    },
+    {
+     "rceptNo": "20261203000080",
+     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000080",
+     "sources": [
+      "list"
+     ],
+     "category": "insider"
+    },
+    {
+     "rceptNo": "20261202000449",
+     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+     "receivedOn": "2026-12-02",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000449",
+     "sources": [
+      "list"
+     ],
+     "category": "insider"
+    },
     {
      "rceptNo": "20261202000438",
      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
@@ -29472,51 +29842,15 @@
       "list"
      ],
      "category": "insider"
-    },
-    {
-     "rceptNo": "20261130001409",
-     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-     "receivedOn": "2026-11-30",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001409",
-     "sources": [
-      "list"
-     ],
-     "category": "insider"
-    },
-    {
-     "rceptNo": "20261130001400",
-     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-     "receivedOn": "2026-11-30",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001400",
-     "sources": [
-      "list"
-     ],
-     "category": "insider"
-    },
-    {
-     "rceptNo": "20261130001390",
-     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-     "receivedOn": "2026-11-30",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001390",
-     "sources": [
-      "list"
-     ],
-     "category": "insider"
     }
    ],
-   "filingsTruncated": 106
+   "filingsTruncated": 109
   },
   "005940": {
    "name": "NH투자증권",
-   "filingCount": 408,
-   "latestReceivedOn": "2026-12-02",
-   "recentCount": 155,
+   "filingCount": 411,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 158,
    "priorCount": 111,
    "changes": [
     {
@@ -29550,9 +29884,9 @@
     {
      "type": "MORE",
      "category": "securities_filing",
-     "recent": 141,
+     "recent": 144,
      "prior": 98,
-     "text": "증권신고·발행 공시 141건 — 이전 30일 98건보다 늘었다"
+     "text": "증권신고·발행 공시 144건 — 이전 30일 98건보다 늘었다"
     },
     {
      "type": "MORE",
@@ -29584,6 +29918,42 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000385",
+     "title": "투자설명서(일괄신고)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000385",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000352",
+     "title": "일괄신고추가서류(파생결합증권-주가연계증권)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000352",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000004",
+     "title": "증권발행실적보고서",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000004",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
     {
      "rceptNo": "20261202000157",
      "title": "투자설명서(일괄신고)",
@@ -30027,45 +30397,9 @@
       "list"
      ],
      "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261127000019",
-     "title": "증권발행실적보고서",
-     "receivedOn": "2026-11-27",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000019",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261125000086",
-     "title": "투자설명서(일괄신고)",
-     "receivedOn": "2026-11-25",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000086",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261125000076",
-     "title": "투자설명서(일괄신고)",
-     "receivedOn": "2026-11-25",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000076",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
     }
    ],
-   "filingsTruncated": 368
+   "filingsTruncated": 371
   },
   "005950": {
    "name": "이수화학",
@@ -33051,11 +33385,18 @@
   },
   "006730": {
    "name": "서부T&D",
-   "filingCount": 17,
-   "latestReceivedOn": "2026-11-26",
-   "recentCount": 9,
+   "filingCount": 19,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 11,
    "priorCount": 2,
    "changes": [
+    {
+     "type": "NEW_CATEGORY",
+     "category": "dividend",
+     "recent": 1,
+     "prior": 0,
+     "text": "최근 30일에 배당 공시 1건 — 그 이전 30일에는 0건"
+    },
     {
      "type": "SAME",
      "category": "major_shareholder",
@@ -33085,11 +33426,11 @@
      "text": "최근 30일에 채무보증·담보 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "SAME",
+     "type": "MORE",
      "category": "ir",
-     "recent": 1,
+     "recent": 2,
      "prior": 1,
-     "text": "IR·설명회 공시 1건 (이전 30일과 같음)"
+     "text": "IR·설명회 공시 2건 — 이전 30일 1건보다 늘었다"
     },
     {
      "type": "CORRECTIONS",
@@ -33100,6 +33441,30 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203900522",
+     "title": "현금ㆍ현물배당결정",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900522",
+     "sources": [
+      "list"
+     ],
+     "category": "dividend"
+    },
+    {
+     "rceptNo": "20261203900509",
+     "title": "기업설명회(IR)개최",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900509",
+     "sources": [
+      "list"
+     ],
+     "category": "ir"
+    },
     {
      "rceptNo": "20261126000881",
      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
@@ -33315,9 +33680,9 @@
   },
   "006800": {
    "name": "미래에셋증권",
-   "filingCount": 336,
-   "latestReceivedOn": "2026-12-02",
-   "recentCount": 91,
+   "filingCount": 338,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 93,
    "priorCount": 99,
    "changes": [
     {
@@ -33358,9 +33723,9 @@
     {
      "type": "FEWER",
      "category": "securities_filing",
-     "recent": 72,
+     "recent": 74,
      "prior": 87,
-     "text": "증권신고·발행 공시 72건 — 이전 30일 87건보다 줄었다"
+     "text": "증권신고·발행 공시 74건 — 이전 30일 87건보다 줄었다"
     },
     {
      "type": "FEWER",
@@ -33399,6 +33764,30 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000121",
+     "title": "증권발행실적보고서",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000121",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000117",
+     "title": "증권발행실적보고서",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000117",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
     {
      "rceptNo": "20261202000239",
      "title": "증권발행실적보고서",
@@ -33854,33 +34243,9 @@
       "list"
      ],
      "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261120000269",
-     "title": "일괄신고추가서류(파생결합증권-주가연계증권)",
-     "receivedOn": "2026-11-20",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120000269",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261120000053",
-     "title": "투자설명서(일괄신고)",
-     "receivedOn": "2026-11-20",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120000053",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
     }
    ],
-   "filingsTruncated": 296
+   "filingsTruncated": 298
   },
   "007070": {
    "name": "GS리테일",
@@ -35341,9 +35706,9 @@
   },
   "008770": {
    "name": "호텔신라",
-   "filingCount": 16,
-   "latestReceivedOn": "2026-11-30",
-   "recentCount": 3,
+   "filingCount": 17,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 4,
    "priorCount": 5,
    "changes": [
     {
@@ -35359,6 +35724,13 @@
      "recent": 1,
      "prior": 0,
      "text": "최근 30일에 최대주주·대량보유 공시 1건 — 그 이전 30일에는 0건"
+    },
+    {
+     "type": "NEW_CATEGORY",
+     "category": "insider",
+     "recent": 1,
+     "prior": 0,
+     "text": "최근 30일에 임원·주요주주 거래 공시 1건 — 그 이전 30일에는 0건"
     },
     {
      "type": "FEWER",
@@ -35390,6 +35762,18 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000228",
+     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000228",
+     "sources": [
+      "list"
+     ],
+     "category": "insider"
+    },
     {
      "rceptNo": "20261130000428",
      "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
@@ -36892,9 +37276,9 @@
   },
   "009410": {
    "name": "태영건설",
-   "filingCount": 27,
-   "latestReceivedOn": "2026-12-01",
-   "recentCount": 11,
+   "filingCount": 28,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 12,
    "priorCount": 9,
    "changes": [
     {
@@ -36935,9 +37319,9 @@
     {
      "type": "MORE",
      "category": "other",
-     "recent": 4,
+     "recent": 5,
      "prior": 1,
-     "text": "기타 공시 4건 — 이전 30일 1건보다 늘었다"
+     "text": "기타 공시 5건 — 이전 30일 1건보다 늘었다"
     },
     {
      "type": "CORRECTIONS",
@@ -36948,6 +37332,18 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203800763",
+     "title": "투자판단관련주요경영사항",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800763",
+     "sources": [
+      "list"
+     ],
+     "category": "other"
+    },
     {
      "rceptNo": "20261201000383",
      "title": "특수관계인으로부터받은담보",
@@ -37461,9 +37857,9 @@
   },
   "009540": {
    "name": "HD한국조선해양",
-   "filingCount": 49,
-   "latestReceivedOn": "2026-12-01",
-   "recentCount": 17,
+   "filingCount": 50,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 18,
    "priorCount": 17,
    "changes": [
     {
@@ -37483,9 +37879,9 @@
     {
      "type": "FEWER",
      "category": "contract",
-     "recent": 5,
+     "recent": 6,
      "prior": 7,
-     "text": "판매·공급계약 공시 5건 — 이전 30일 7건보다 줄었다"
+     "text": "판매·공급계약 공시 6건 — 이전 30일 7건보다 줄었다"
     },
     {
      "type": "FEWER",
@@ -37531,6 +37927,18 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203800468",
+     "title": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800468",
+     "sources": [
+      "list"
+     ],
+     "category": "contract"
+    },
     {
      "rceptNo": "20261201800605",
      "title": "최대주주등소유주식변동신고서",
@@ -37998,21 +38406,9 @@
       "list"
      ],
      "category": "investment"
-    },
-    {
-     "rceptNo": "20260831800007",
-     "title": "중대재해발생(자회사의 주요경영사항)",
-     "receivedOn": "2026-08-31",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260831800007",
-     "sources": [
-      "list"
-     ],
-     "category": "other"
     }
    ],
-   "filingsTruncated": 9
+   "filingsTruncated": 10
   },
   "009830": {
    "name": "한화솔루션",
@@ -42913,9 +43309,9 @@
   },
   "011780": {
    "name": "금호석유화학",
-   "filingCount": 26,
-   "latestReceivedOn": "2026-11-30",
-   "recentCount": 12,
+   "filingCount": 27,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 13,
    "priorCount": 5,
    "changes": [
     {
@@ -42966,9 +43362,28 @@
      "recent": 1,
      "prior": 0,
      "text": "최근 30일에 기업집단 공시 공시 1건 — 그 이전 30일에는 0건"
+    },
+    {
+     "type": "NEW_CATEGORY",
+     "category": "other",
+     "recent": 1,
+     "prior": 0,
+     "text": "최근 30일에 기타 공시 1건 — 그 이전 30일에는 0건"
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203800162",
+     "title": "중대재해발생(종속회사의주요경영사항)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800162",
+     "sources": [
+      "list"
+     ],
+     "category": "other"
+    },
     {
      "rceptNo": "20261130800445",
      "title": "최대주주등소유주식변동신고서",
@@ -48740,9 +49155,9 @@
   },
   "016610": {
    "name": "DB증권",
-   "filingCount": 290,
-   "latestReceivedOn": "2026-11-30",
-   "recentCount": 60,
+   "filingCount": 300,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 70,
    "priorCount": 87,
    "changes": [
     {
@@ -48769,9 +49184,9 @@
     {
      "type": "FEWER",
      "category": "securities_filing",
-     "recent": 48,
+     "recent": 58,
      "prior": 69,
-     "text": "증권신고·발행 공시 48건 — 이전 30일 69건보다 줄었다"
+     "text": "증권신고·발행 공시 58건 — 이전 30일 69건보다 줄었다"
     },
     {
      "type": "NEW_CATEGORY",
@@ -48803,6 +49218,126 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000301",
+     "title": "투자설명서(일괄신고)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000301",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000278",
+     "title": "투자설명서(일괄신고)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000278",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000277",
+     "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000277",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000238",
+     "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000238",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000191",
+     "title": "투자설명서(일괄신고)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000191",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000102",
+     "title": "투자설명서(일괄신고)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000102",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000101",
+     "title": "투자설명서(일괄신고)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000101",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000090",
+     "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000090",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000088",
+     "title": "일괄신고추가서류(기타파생결합사채)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000088",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000085",
+     "title": "일괄신고추가서류(기타파생결합증권)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000085",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
     {
      "rceptNo": "20261130001470",
      "title": "증권발행실적보고서",
@@ -49162,129 +49697,9 @@
       "list"
      ],
      "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261120000184",
-     "title": "투자설명서(일괄신고)",
-     "receivedOn": "2026-11-20",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120000184",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261120000170",
-     "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
-     "receivedOn": "2026-11-20",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120000170",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261120000154",
-     "title": "일괄신고추가서류(파생결합증권-주가연계증권)",
-     "receivedOn": "2026-11-20",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120000154",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261120000116",
-     "title": "일괄신고추가서류(기타파생결합사채)",
-     "receivedOn": "2026-11-20",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120000116",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261118000087",
-     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-     "receivedOn": "2026-11-18",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261118000087",
-     "sources": [
-      "list"
-     ],
-     "category": "insider"
-    },
-    {
-     "rceptNo": "20261118000084",
-     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-     "receivedOn": "2026-11-18",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261118000084",
-     "sources": [
-      "list"
-     ],
-     "category": "insider"
-    },
-    {
-     "rceptNo": "20261116000377",
-     "title": "[기재정정]일괄신고서(기타파생결합증권)",
-     "receivedOn": "2026-11-16",
-     "isCorrection": true,
-     "correctionKind": "기재정정",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000377",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261116000376",
-     "title": "[기재정정]일괄신고서(기타파생결합사채)",
-     "receivedOn": "2026-11-16",
-     "isCorrection": true,
-     "correctionKind": "기재정정",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000376",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261116000358",
-     "title": "[기재정정]일괄신고서(파생결합사채-주가연계파생결합사채)",
-     "receivedOn": "2026-11-16",
-     "isCorrection": true,
-     "correctionKind": "기재정정",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000358",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261116000348",
-     "title": "[기재정정]일괄신고서(파생결합증권-주가연계증권)",
-     "receivedOn": "2026-11-16",
-     "isCorrection": true,
-     "correctionKind": "기재정정",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000348",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
     }
    ],
-   "filingsTruncated": 250
+   "filingsTruncated": 260
   },
   "016800": {
    "name": "퍼시스",
@@ -51030,9 +51445,9 @@
   },
   "018260": {
    "name": "삼성에스디에스",
-   "filingCount": 24,
-   "latestReceivedOn": "2026-12-01",
-   "recentCount": 10,
+   "filingCount": 25,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 11,
    "priorCount": 9,
    "changes": [
     {
@@ -51059,9 +51474,9 @@
     {
      "type": "NEW_CATEGORY",
      "category": "insider",
-     "recent": 4,
+     "recent": 5,
      "prior": 0,
-     "text": "최근 30일에 임원·주요주주 거래 공시 4건 — 그 이전 30일에는 0건"
+     "text": "최근 30일에 임원·주요주주 거래 공시 5건 — 그 이전 30일에는 0건"
     },
     {
      "type": "FEWER",
@@ -51093,6 +51508,18 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000003",
+     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000003",
+     "sources": [
+      "list"
+     ],
+     "category": "insider"
+    },
     {
      "rceptNo": "20261201000013",
      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
@@ -51564,7 +51991,7 @@
   },
   "018670": {
    "name": "SK가스",
-   "filingCount": 33,
+   "filingCount": 31,
    "latestReceivedOn": "2026-12-01",
    "recentCount": 14,
    "priorCount": 7,
@@ -52017,30 +52444,6 @@
      "isCorrection": true,
      "correctionKind": "기재정정",
      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260401800016",
-     "sources": [
-      "evidence"
-     ],
-     "category": "capital_increase"
-    },
-    {
-     "rceptNo": "20251202800429",
-     "title": "[기재정정]유상증자결정(종속회사의주요경영사항)",
-     "receivedOn": "2025-12-02",
-     "isCorrection": true,
-     "correctionKind": "기재정정",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251202800429",
-     "sources": [
-      "evidence"
-     ],
-     "category": "capital_increase"
-    },
-    {
-     "rceptNo": "20251202800422",
-     "title": "[기재정정]유상증자결정(종속회사의주요경영사항)",
-     "receivedOn": "2025-12-02",
-     "isCorrection": true,
-     "correctionKind": "기재정정",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251202800422",
      "sources": [
       "evidence"
      ],
@@ -53303,7 +53706,8 @@
      "correctionKind": "첨부정정",
      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000406",
      "sources": [
-      "list"
+      "list",
+      "evidence"
      ],
      "category": "merger_split"
     },
@@ -53590,9 +53994,9 @@
   },
   "021240": {
    "name": "코웨이",
-   "filingCount": 28,
-   "latestReceivedOn": "2026-11-27",
-   "recentCount": 14,
+   "filingCount": 30,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 16,
    "priorCount": 2,
    "changes": [
     {
@@ -53612,16 +54016,16 @@
     {
      "type": "NEW_CATEGORY",
      "category": "major_shareholder",
-     "recent": 2,
+     "recent": 3,
      "prior": 0,
-     "text": "최근 30일에 최대주주·대량보유 공시 2건 — 그 이전 30일에는 0건"
+     "text": "최근 30일에 최대주주·대량보유 공시 3건 — 그 이전 30일에는 0건"
     },
     {
      "type": "MORE",
      "category": "insider",
-     "recent": 2,
+     "recent": 3,
      "prior": 1,
-     "text": "임원·주요주주 거래 공시 2건 — 이전 30일 1건보다 늘었다"
+     "text": "임원·주요주주 거래 공시 3건 — 이전 30일 1건보다 늘었다"
     },
     {
      "type": "SAME",
@@ -53660,6 +54064,30 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203800478",
+     "title": "최대주주등소유주식변동신고서",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800478",
+     "sources": [
+      "list"
+     ],
+     "category": "major_shareholder"
+    },
+    {
+     "rceptNo": "20261203000297",
+     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000297",
+     "sources": [
+      "list"
+     ],
+     "category": "insider"
+    },
     {
      "rceptNo": "20261127000438",
      "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
@@ -54717,9 +55145,9 @@
   },
   "023590": {
    "name": "다우기술",
-   "filingCount": 10,
-   "latestReceivedOn": "2026-11-27",
-   "recentCount": 4,
+   "filingCount": 12,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 6,
    "priorCount": 3,
    "changes": [
     {
@@ -54739,9 +55167,9 @@
     {
      "type": "NEW_CATEGORY",
      "category": "securities_filing",
-     "recent": 1,
+     "recent": 3,
      "prior": 0,
-     "text": "최근 30일에 증권신고·발행 공시 1건 — 그 이전 30일에는 0건"
+     "text": "최근 30일에 증권신고·발행 공시 3건 — 그 이전 30일에는 0건"
     },
     {
      "type": "FEWER",
@@ -54763,9 +55191,40 @@
      "recent": 0,
      "prior": 2,
      "text": "최근 30일에 기타 공시 0건 — 그 이전 30일에는 2건"
+    },
+    {
+     "type": "CORRECTIONS",
+     "category": null,
+     "recent": 1,
+     "prior": null,
+     "text": "최근 30일 정정 공시 1건 — 정정 전후는 원문 비교로 확인"
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000381",
+     "title": "[발행조건확정]증권신고서(채무증권)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000381",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000378",
+     "title": "[기재정정]증권신고서(채무증권)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": true,
+     "correctionKind": "기재정정",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000378",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
     {
      "rceptNo": "20261127001979",
      "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
@@ -55694,9 +56153,9 @@
   },
   "027410": {
    "name": "BGF",
-   "filingCount": 20,
-   "latestReceivedOn": "2026-11-24",
-   "recentCount": 7,
+   "filingCount": 22,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 9,
    "priorCount": 8,
    "changes": [
     {
@@ -55735,6 +56194,13 @@
      "text": "최근 30일에 정기보고서 공시 1건 — 그 이전 30일에는 0건"
     },
     {
+     "type": "NEW_CATEGORY",
+     "category": "shareholder_meeting",
+     "recent": 1,
+     "prior": 0,
+     "text": "최근 30일에 주주총회·기준일 공시 1건 — 그 이전 30일에는 0건"
+    },
+    {
      "type": "FEWER",
      "category": "investment",
      "recent": 0,
@@ -55749,11 +56215,11 @@
      "text": "최근 30일에 IR·설명회 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "SAME",
+     "type": "MORE",
      "category": "group",
-     "recent": 1,
+     "recent": 2,
      "prior": 1,
-     "text": "기업집단 공시 공시 1건 (이전 30일과 같음)"
+     "text": "기업집단 공시 공시 2건 — 이전 30일 1건보다 늘었다"
     },
     {
      "type": "FEWER",
@@ -55764,6 +56230,30 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203800521",
+     "title": "주주명부폐쇄기간또는기준일설정",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800521",
+     "sources": [
+      "list"
+     ],
+     "category": "shareholder_meeting"
+    },
+    {
+     "rceptNo": "20261203000207",
+     "title": "특수관계인과의내부거래",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000207",
+     "sources": [
+      "list"
+     ],
+     "category": "group"
+    },
     {
      "rceptNo": "20261124000235",
      "title": "대규모기업집단현황공시[분기별공시(대표회사용)]",
@@ -56009,9 +56499,9 @@
   },
   "028050": {
    "name": "삼성E&A",
-   "filingCount": 39,
-   "latestReceivedOn": "2026-12-01",
-   "recentCount": 16,
+   "filingCount": 40,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 17,
    "priorCount": 12,
    "changes": [
     {
@@ -56045,9 +56535,9 @@
     {
      "type": "MORE",
      "category": "contract",
-     "recent": 4,
+     "recent": 5,
      "prior": 1,
-     "text": "판매·공급계약 공시 4건 — 이전 30일 1건보다 늘었다"
+     "text": "판매·공급계약 공시 5건 — 이전 30일 1건보다 늘었다"
     },
     {
      "type": "FEWER",
@@ -56093,6 +56583,18 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203800117",
+     "title": "단일판매ㆍ공급계약체결",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800117",
+     "sources": [
+      "list"
+     ],
+     "category": "contract"
+    },
     {
      "rceptNo": "20261201800633",
      "title": "최대주주등소유주식변동신고서",
@@ -56566,9 +57068,9 @@
   },
   "028260": {
    "name": "삼성물산",
-   "filingCount": 33,
-   "latestReceivedOn": "2026-12-02",
-   "recentCount": 13,
+   "filingCount": 34,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 14,
    "priorCount": 12,
    "changes": [
     {
@@ -56588,9 +57090,9 @@
     {
      "type": "NEW_CATEGORY",
      "category": "insider",
-     "recent": 5,
+     "recent": 6,
      "prior": 0,
-     "text": "최근 30일에 임원·주요주주 거래 공시 5건 — 그 이전 30일에는 0건"
+     "text": "최근 30일에 임원·주요주주 거래 공시 6건 — 그 이전 30일에는 0건"
     },
     {
      "type": "SAME",
@@ -56650,6 +57152,18 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000328",
+     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000328",
+     "sources": [
+      "list"
+     ],
+     "category": "insider"
+    },
     {
      "rceptNo": "20261202000001",
      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
@@ -59554,9 +60068,9 @@
   },
   "030610": {
    "name": "교보증권",
-   "filingCount": 583,
-   "latestReceivedOn": "2026-12-02",
-   "recentCount": 129,
+   "filingCount": 593,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 139,
    "priorCount": 193,
    "changes": [
     {
@@ -59576,9 +60090,9 @@
     {
      "type": "FEWER",
      "category": "securities_filing",
-     "recent": 127,
+     "recent": 137,
      "prior": 188,
-     "text": "증권신고·발행 공시 127건 — 이전 30일 188건보다 줄었다"
+     "text": "증권신고·발행 공시 137건 — 이전 30일 188건보다 줄었다"
     },
     {
      "type": "NEW_CATEGORY",
@@ -59603,6 +60117,126 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000462",
+     "title": "투자설명서(일괄신고)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000462",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000461",
+     "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000461",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000371",
+     "title": "투자설명서(일괄신고)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000371",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000274",
+     "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000274",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000245",
+     "title": "투자설명서(일괄신고)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000245",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000240",
+     "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000240",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000109",
+     "title": "투자설명서(일괄신고)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000109",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000108",
+     "title": "투자설명서(일괄신고)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000108",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000087",
+     "title": "일괄신고추가서류(파생결합증권-주가연계증권)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000087",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000084",
+     "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000084",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
     {
      "rceptNo": "20261202000263",
      "title": "투자설명서(일괄신고)",
@@ -59962,129 +60596,9 @@
       "list"
      ],
      "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261127000964",
-     "title": "투자설명서(일괄신고)",
-     "receivedOn": "2026-11-27",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000964",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261127000916",
-     "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-     "receivedOn": "2026-11-27",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000916",
-     "sources": [
-      "list"
-     ],
-     "category": "group"
-    },
-    {
-     "rceptNo": "20261127000769",
-     "title": "일괄신고추가서류(기타파생결합사채)",
-     "receivedOn": "2026-11-27",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000769",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261126000264",
-     "title": "투자설명서(일괄신고)",
-     "receivedOn": "2026-11-26",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000264",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261126000262",
-     "title": "투자설명서(일괄신고)",
-     "receivedOn": "2026-11-26",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000262",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261126000219",
-     "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
-     "receivedOn": "2026-11-26",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000219",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261126000218",
-     "title": "일괄신고추가서류(파생결합증권-주가연계증권)",
-     "receivedOn": "2026-11-26",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000218",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261125000328",
-     "title": "증권발행실적보고서",
-     "receivedOn": "2026-11-25",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000328",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261125000043",
-     "title": "투자설명서(일괄신고)",
-     "receivedOn": "2026-11-25",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000043",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261125000042",
-     "title": "투자설명서(일괄신고)",
-     "receivedOn": "2026-11-25",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000042",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
     }
    ],
-   "filingsTruncated": 543
+   "filingsTruncated": 553
   },
   "031210": {
    "name": "서울보증보험",
@@ -62306,17 +62820,17 @@
   },
   "033270": {
    "name": "유나이티드제약",
-   "filingCount": 8,
-   "latestReceivedOn": "2026-11-26",
-   "recentCount": 7,
+   "filingCount": 10,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 9,
    "priorCount": 1,
    "changes": [
     {
      "type": "NEW_CATEGORY",
      "category": "major_shareholder",
-     "recent": 2,
+     "recent": 4,
      "prior": 0,
-     "text": "최근 30일에 최대주주·대량보유 공시 2건 — 그 이전 30일에는 0건"
+     "text": "최근 30일에 최대주주·대량보유 공시 4건 — 그 이전 30일에는 0건"
     },
     {
      "type": "NEW_CATEGORY",
@@ -62348,6 +62862,30 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203800668",
+     "title": "최대주주등소유주식변동신고서",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800668",
+     "sources": [
+      "list"
+     ],
+     "category": "major_shareholder"
+    },
+    {
+     "rceptNo": "20261203000441",
+     "title": "주식등의대량보유상황보고서(일반)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000441",
+     "sources": [
+      "list"
+     ],
+     "category": "major_shareholder"
+    },
     {
      "rceptNo": "20261126800675",
      "title": "최대주주등소유주식변동신고서",
@@ -62628,11 +63166,25 @@
   },
   "033780": {
    "name": "KT&G",
-   "filingCount": 10,
-   "latestReceivedOn": "2026-11-26",
-   "recentCount": 5,
+   "filingCount": 12,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 7,
    "priorCount": 2,
    "changes": [
+    {
+     "type": "NEW_CATEGORY",
+     "category": "share_cancel",
+     "recent": 1,
+     "prior": 0,
+     "text": "최근 30일에 주식 소각 공시 1건 — 그 이전 30일에는 0건"
+    },
+    {
+     "type": "NEW_CATEGORY",
+     "category": "buyback",
+     "recent": 1,
+     "prior": 0,
+     "text": "최근 30일에 자기주식 취득·처분 공시 1건 — 그 이전 30일에는 0건"
+    },
     {
      "type": "FEWER",
      "category": "insider",
@@ -62667,9 +63219,40 @@
      "recent": 3,
      "prior": 0,
      "text": "최근 30일에 기타 공시 3건 — 그 이전 30일에는 0건"
+    },
+    {
+     "type": "CORRECTIONS",
+     "category": null,
+     "recent": 1,
+     "prior": null,
+     "text": "최근 30일 정정 공시 1건 — 정정 전후는 원문 비교로 확인"
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203800503",
+     "title": "[기재정정]주식소각결정",
+     "receivedOn": "2026-12-03",
+     "isCorrection": true,
+     "correctionKind": "기재정정",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800503",
+     "sources": [
+      "list"
+     ],
+     "category": "share_cancel"
+    },
+    {
+     "rceptNo": "20261203000288",
+     "title": "자기주식취득결과보고서",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000288",
+     "sources": [
+      "list"
+     ],
+     "category": "buyback"
+    },
     {
      "rceptNo": "20261126000276",
      "title": "대규모기업집단현황공시[분기별공시(대표회사용)]",
@@ -63641,17 +64224,17 @@
   },
   "034230": {
    "name": "파라다이스",
-   "filingCount": 22,
-   "latestReceivedOn": "2026-12-02",
-   "recentCount": 7,
+   "filingCount": 24,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 9,
    "priorCount": 7,
    "changes": [
     {
-     "type": "FEWER",
+     "type": "SAME",
      "category": "major_shareholder",
-     "recent": 0,
+     "recent": 1,
      "prior": 1,
-     "text": "최근 30일에 최대주주·대량보유 공시 0건 — 그 이전 30일에는 1건"
+     "text": "최대주주·대량보유 공시 1건 (이전 30일과 같음)"
     },
     {
      "type": "NEW_CATEGORY",
@@ -63701,9 +64284,40 @@
      "recent": 1,
      "prior": 0,
      "text": "최근 30일에 기업집단 공시 공시 1건 — 그 이전 30일에는 0건"
+    },
+    {
+     "type": "NEW_CATEGORY",
+     "category": "other",
+     "recent": 1,
+     "prior": 0,
+     "text": "최근 30일에 기타 공시 1건 — 그 이전 30일에는 0건"
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203800533",
+     "title": "유형자산취득결정",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800533",
+     "sources": [
+      "list"
+     ],
+     "category": "other"
+    },
+    {
+     "rceptNo": "20261203000295",
+     "title": "주식등의대량보유상황보고서(일반)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000295",
+     "sources": [
+      "list"
+     ],
+     "category": "major_shareholder"
+    },
     {
      "rceptNo": "20261202800363",
      "title": "연결재무제표기준영업(잠정)실적(공정공시)",
@@ -64145,9 +64759,9 @@
   },
   "034730": {
    "name": "SK",
-   "filingCount": 65,
-   "latestReceivedOn": "2026-12-01",
-   "recentCount": 20,
+   "filingCount": 66,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 21,
    "priorCount": 16,
    "changes": [
     {
@@ -64167,9 +64781,9 @@
     {
      "type": "MORE",
      "category": "merger_split",
-     "recent": 5,
+     "recent": 6,
      "prior": 3,
-     "text": "합병·분할·양수도 공시 5건 — 이전 30일 3건보다 늘었다"
+     "text": "합병·분할·양수도 공시 6건 — 이전 30일 3건보다 늘었다"
     },
     {
      "type": "SAME",
@@ -64230,12 +64844,25 @@
     {
      "type": "CORRECTIONS",
      "category": null,
-     "recent": 4,
+     "recent": 5,
      "prior": null,
-     "text": "최근 30일 정정 공시 4건 — 정정 전후는 원문 비교로 확인"
+     "text": "최근 30일 정정 공시 5건 — 정정 전후는 원문 비교로 확인"
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000081",
+     "title": "[첨부정정]주요사항보고서(주식교환ㆍ이전결정)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": true,
+     "correctionKind": "첨부정정",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000081",
+     "sources": [
+      "list",
+      "evidence"
+     ],
+     "category": "merger_split"
+    },
     {
      "rceptNo": "20261201000380",
      "title": "증권신고서(채무증권)",
@@ -64714,21 +65341,9 @@
       "list"
      ],
      "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20260929800713",
-     "title": "금전대여결정(자회사의 주요경영사항)",
-     "receivedOn": "2026-09-29",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260929800713",
-     "sources": [
-      "list"
-     ],
-     "category": "other"
     }
    ],
-   "filingsTruncated": 25
+   "filingsTruncated": 26
   },
   "034830": {
    "name": "한국토지신탁",
@@ -69918,9 +70533,9 @@
   },
   "039490": {
    "name": "키움증권",
-   "filingCount": 329,
-   "latestReceivedOn": "2026-12-02",
-   "recentCount": 102,
+   "filingCount": 333,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 106,
    "priorCount": 94,
    "changes": [
     {
@@ -69954,9 +70569,9 @@
     {
      "type": "MORE",
      "category": "securities_filing",
-     "recent": 97,
+     "recent": 101,
      "prior": 81,
-     "text": "증권신고·발행 공시 97건 — 이전 30일 81건보다 늘었다"
+     "text": "증권신고·발행 공시 101건 — 이전 30일 81건보다 늘었다"
     },
     {
      "type": "FEWER",
@@ -69995,6 +70610,54 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000157",
+     "title": "투자설명서(일괄신고)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000157",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000150",
+     "title": "투자설명서(일괄신고)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000150",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000129",
+     "title": "일괄신고추가서류(파생결합증권-주가연계증권)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000129",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000126",
+     "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000126",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
     {
      "rceptNo": "20261202000336",
      "title": "투자설명서(일괄신고)",
@@ -70426,57 +71089,9 @@
       "list"
      ],
      "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261125000350",
-     "title": "투자설명서(일괄신고)",
-     "receivedOn": "2026-11-25",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000350",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261125000344",
-     "title": "투자설명서(일괄신고)",
-     "receivedOn": "2026-11-25",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000344",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261125000282",
-     "title": "일괄신고추가서류(파생결합증권-주가연계증권)",
-     "receivedOn": "2026-11-25",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000282",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261125000271",
-     "title": "일괄신고추가서류(기타파생결합사채)",
-     "receivedOn": "2026-11-25",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000271",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
     }
    ],
-   "filingsTruncated": 289
+   "filingsTruncated": 293
   },
   "041510": {
    "name": "에스엠",
@@ -70924,9 +71539,9 @@
   },
   "042660": {
    "name": "한화오션",
-   "filingCount": 48,
-   "latestReceivedOn": "2026-12-01",
-   "recentCount": 8,
+   "filingCount": 49,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 9,
    "priorCount": 22,
    "changes": [
     {
@@ -71002,9 +71617,9 @@
     {
      "type": "NEW_CATEGORY",
      "category": "group",
-     "recent": 1,
+     "recent": 2,
      "prior": 0,
-     "text": "최근 30일에 기업집단 공시 공시 1건 — 그 이전 30일에는 0건"
+     "text": "최근 30일에 기업집단 공시 공시 2건 — 그 이전 30일에는 0건"
     },
     {
      "type": "NEW_CATEGORY",
@@ -71015,6 +71630,18 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000127",
+     "title": "특수관계인과의내부거래",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000127",
+     "sources": [
+      "list"
+     ],
+     "category": "group"
+    },
     {
      "rceptNo": "20261201000247",
      "title": "자기주식취득결과보고서",
@@ -71484,27 +72111,15 @@
       "list"
      ],
      "category": "other"
-    },
-    {
-     "rceptNo": "20260901800108",
-     "title": "단일판매ㆍ공급계약체결",
-     "receivedOn": "2026-09-01",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260901800108",
-     "sources": [
-      "list"
-     ],
-     "category": "contract"
     }
    ],
-   "filingsTruncated": 8
+   "filingsTruncated": 9
   },
   "042700": {
    "name": "한미반도체",
-   "filingCount": 21,
-   "latestReceivedOn": "2026-12-02",
-   "recentCount": 7,
+   "filingCount": 22,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 8,
    "priorCount": 5,
    "changes": [
     {
@@ -71545,9 +72160,9 @@
     {
      "type": "MORE",
      "category": "ir",
-     "recent": 3,
+     "recent": 4,
      "prior": 2,
-     "text": "IR·설명회 공시 3건 — 이전 30일 2건보다 늘었다"
+     "text": "IR·설명회 공시 4건 — 이전 30일 2건보다 늘었다"
     },
     {
      "type": "CORRECTIONS",
@@ -71558,6 +72173,18 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203800123",
+     "title": "기업설명회(IR)개최(안내공시)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800123",
+     "sources": [
+      "list"
+     ],
+     "category": "ir"
+    },
     {
      "rceptNo": "20261202000093",
      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
@@ -72199,27 +72826,58 @@
   },
   "044490": {
    "name": "태웅",
-   "filingCount": 5,
-   "latestReceivedOn": "2026-11-13",
-   "recentCount": 1,
+   "filingCount": 7,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 3,
    "priorCount": 0,
    "changes": [
     {
      "type": "NEW_CATEGORY",
      "category": "periodic_report",
+     "recent": 2,
+     "prior": 0,
+     "text": "최근 30일에 정기보고서 공시 2건 — 그 이전 30일에는 0건"
+    },
+    {
+     "type": "NEW_CATEGORY",
+     "category": "ir",
      "recent": 1,
      "prior": 0,
-     "text": "최근 30일에 정기보고서 공시 1건 — 그 이전 30일에는 0건"
+     "text": "최근 30일에 IR·설명회 공시 1건 — 그 이전 30일에는 0건"
     },
     {
      "type": "CORRECTIONS",
      "category": null,
-     "recent": 1,
+     "recent": 2,
      "prior": null,
-     "text": "최근 30일 정정 공시 1건 — 정정 전후는 원문 비교로 확인"
+     "text": "최근 30일 정정 공시 2건 — 정정 전후는 원문 비교로 확인"
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203900362",
+     "title": "기업설명회(IR)개최",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900362",
+     "sources": [
+      "list"
+     ],
+     "category": "ir"
+    },
+    {
+     "rceptNo": "20261203000112",
+     "title": "[기재정정]반기보고서 (2026.06)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": true,
+     "correctionKind": "기재정정",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000112",
+     "sources": [
+      "list"
+     ],
+     "category": "periodic_report"
+    },
     {
      "rceptNo": "20261113000864",
      "title": "[첨부추가]분기보고서 (2026.09)",
@@ -72452,17 +73110,17 @@
   },
   "047040": {
    "name": "대우건설",
-   "filingCount": 35,
-   "latestReceivedOn": "2026-11-26",
-   "recentCount": 6,
+   "filingCount": 36,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 7,
    "priorCount": 12,
    "changes": [
     {
      "type": "FEWER",
      "category": "contract",
-     "recent": 2,
+     "recent": 3,
      "prior": 4,
-     "text": "판매·공급계약 공시 2건 — 이전 30일 4건보다 줄었다"
+     "text": "판매·공급계약 공시 3건 — 이전 30일 4건보다 줄었다"
     },
     {
      "type": "FEWER",
@@ -72509,12 +73167,24 @@
     {
      "type": "CORRECTIONS",
      "category": null,
-     "recent": 1,
+     "recent": 2,
      "prior": null,
-     "text": "최근 30일 정정 공시 1건 — 정정 전후는 원문 비교로 확인"
+     "text": "최근 30일 정정 공시 2건 — 정정 전후는 원문 비교로 확인"
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203800803",
+     "title": "[기재정정]단일판매ㆍ공급계약체결",
+     "receivedOn": "2026-12-03",
+     "isCorrection": true,
+     "correctionKind": "기재정정",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800803",
+     "sources": [
+      "list"
+     ],
+     "category": "contract"
+    },
     {
      "rceptNo": "20261126000892",
      "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
@@ -73955,7 +74625,8 @@
      "correctionKind": "기재정정",
      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800685",
      "sources": [
-      "list"
+      "list",
+      "evidence"
      ],
      "category": "other"
     },
@@ -76199,17 +76870,17 @@
   },
   "056080": {
    "name": "유진로봇",
-   "filingCount": 13,
-   "latestReceivedOn": "2026-11-27",
-   "recentCount": 4,
+   "filingCount": 14,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 5,
    "priorCount": 6,
    "changes": [
     {
      "type": "FEWER",
      "category": "major_shareholder",
-     "recent": 2,
+     "recent": 3,
      "prior": 4,
-     "text": "최대주주·대량보유 공시 2건 — 이전 30일 4건보다 줄었다"
+     "text": "최대주주·대량보유 공시 3건 — 이전 30일 4건보다 줄었다"
     },
     {
      "type": "FEWER",
@@ -76227,6 +76898,18 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000181",
+     "title": "주식등의대량보유상황보고서(약식)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000181",
+     "sources": [
+      "list"
+     ],
+     "category": "major_shareholder"
+    },
     {
      "rceptNo": "20261127001920",
      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
@@ -78005,11 +78688,18 @@
   },
   "060980": {
    "name": "HL홀딩스",
-   "filingCount": 16,
-   "latestReceivedOn": "2026-12-02",
-   "recentCount": 7,
+   "filingCount": 17,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 8,
    "priorCount": 3,
    "changes": [
+    {
+     "type": "NEW_CATEGORY",
+     "category": "major_shareholder",
+     "recent": 1,
+     "prior": 0,
+     "text": "최근 30일에 최대주주·대량보유 공시 1건 — 그 이전 30일에는 0건"
+    },
     {
      "type": "FEWER",
      "category": "contract",
@@ -78054,6 +78744,18 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000339",
+     "title": "주식등의대량보유상황보고서(약식)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000339",
+     "sources": [
+      "list"
+     ],
+     "category": "major_shareholder"
+    },
     {
      "rceptNo": "20261202800268",
      "title": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
@@ -78251,9 +78953,9 @@
   },
   "062040": {
    "name": "산일전기",
-   "filingCount": 10,
-   "latestReceivedOn": "2026-11-16",
-   "recentCount": 5,
+   "filingCount": 11,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 6,
    "priorCount": 3,
    "changes": [
     {
@@ -78266,9 +78968,9 @@
     {
      "type": "FEWER",
      "category": "contract",
-     "recent": 0,
+     "recent": 1,
      "prior": 2,
-     "text": "최근 30일에 판매·공급계약 공시 0건 — 그 이전 30일에는 2건"
+     "text": "판매·공급계약 공시 1건 — 이전 30일 2건보다 줄었다"
     },
     {
      "type": "MORE",
@@ -78293,6 +78995,18 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203800226",
+     "title": "단일판매ㆍ공급계약체결",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800226",
+     "sources": [
+      "list"
+     ],
+     "category": "contract"
+    },
     {
      "rceptNo": "20261116001322",
      "title": "분기보고서 (2026.09)",
@@ -79059,11 +79773,18 @@
   },
   "064400": {
    "name": "LG씨엔에스",
-   "filingCount": 19,
-   "latestReceivedOn": "2026-11-30",
-   "recentCount": 8,
+   "filingCount": 20,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 9,
    "priorCount": 6,
    "changes": [
+    {
+     "type": "NEW_CATEGORY",
+     "category": "insider",
+     "recent": 1,
+     "prior": 0,
+     "text": "최근 30일에 임원·주요주주 거래 공시 1건 — 그 이전 30일에는 0건"
+    },
     {
      "type": "FEWER",
      "category": "contract",
@@ -79101,6 +79822,18 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000175",
+     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000175",
+     "sources": [
+      "list"
+     ],
+     "category": "insider"
+    },
     {
      "rceptNo": "20261130000468",
      "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
@@ -80111,9 +80844,9 @@
   },
   "066970": {
    "name": "엘앤에프",
-   "filingCount": 29,
-   "latestReceivedOn": "2026-12-02",
-   "recentCount": 18,
+   "filingCount": 30,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 19,
    "priorCount": 6,
    "changes": [
     {
@@ -80182,9 +80915,9 @@
     {
      "type": "NEW_CATEGORY",
      "category": "other",
-     "recent": 3,
+     "recent": 4,
      "prior": 0,
-     "text": "최근 30일에 기타 공시 3건 — 그 이전 30일에는 0건"
+     "text": "최근 30일에 기타 공시 4건 — 그 이전 30일에는 0건"
     },
     {
      "type": "CORRECTIONS",
@@ -80195,6 +80928,18 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203800778",
+     "title": "불성실공시법인지정예고",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800778",
+     "sources": [
+      "list"
+     ],
+     "category": "other"
+    },
     {
      "rceptNo": "20261202800713",
      "title": "[기재정정]자기교환사채만기전취득결정",
@@ -83086,11 +83831,18 @@
   },
   "072710": {
    "name": "농심홀딩스",
-   "filingCount": 9,
-   "latestReceivedOn": "2026-11-26",
-   "recentCount": 6,
+   "filingCount": 10,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 7,
    "priorCount": 1,
    "changes": [
+    {
+     "type": "NEW_CATEGORY",
+     "category": "buyback",
+     "recent": 1,
+     "prior": 0,
+     "text": "최근 30일에 자기주식 취득·처분 공시 1건 — 그 이전 30일에는 0건"
+    },
     {
      "type": "FEWER",
      "category": "major_shareholder",
@@ -83122,12 +83874,24 @@
     {
      "type": "CORRECTIONS",
      "category": null,
-     "recent": 4,
+     "recent": 5,
      "prior": null,
-     "text": "최근 30일 정정 공시 4건 — 정정 전후는 원문 비교로 확인"
+     "text": "최근 30일 정정 공시 5건 — 정정 전후는 원문 비교로 확인"
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203800152",
+     "title": "[기재정정]주요사항보고서(자기주식처분결정)(자회사의 주요경영사항)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": true,
+     "correctionKind": "기재정정",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800152",
+     "sources": [
+      "list"
+     ],
+     "category": "buyback"
+    },
     {
      "rceptNo": "20261126000006",
      "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
@@ -91047,9 +91811,9 @@
   },
   "089970": {
    "name": "브이엠",
-   "filingCount": 14,
-   "latestReceivedOn": "2026-11-23",
-   "recentCount": 5,
+   "filingCount": 15,
+   "latestReceivedOn": "2026-12-02",
+   "recentCount": 6,
    "priorCount": 1,
    "changes": [
     {
@@ -91062,9 +91826,9 @@
     {
      "type": "NEW_CATEGORY",
      "category": "major_shareholder",
-     "recent": 2,
+     "recent": 3,
      "prior": 0,
-     "text": "최근 30일에 최대주주·대량보유 공시 2건 — 그 이전 30일에는 0건"
+     "text": "최근 30일에 최대주주·대량보유 공시 3건 — 그 이전 30일에는 0건"
     },
     {
      "type": "NEW_CATEGORY",
@@ -91089,6 +91853,18 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261202000441",
+     "title": "주식등의대량보유상황보고서(일반)",
+     "receivedOn": "2026-12-02",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000441",
+     "sources": [
+      "list"
+     ],
+     "category": "major_shareholder"
+    },
     {
      "rceptNo": "20261123900219",
      "title": "대표이사변경",
@@ -92425,9 +93201,9 @@
   },
   "093050": {
    "name": "LF",
-   "filingCount": 12,
-   "latestReceivedOn": "2026-11-25",
-   "recentCount": 7,
+   "filingCount": 14,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 9,
    "priorCount": 4,
    "changes": [
     {
@@ -92447,9 +93223,9 @@
     {
      "type": "MORE",
      "category": "major_shareholder",
-     "recent": 2,
+     "recent": 4,
      "prior": 1,
-     "text": "최대주주·대량보유 공시 2건 — 이전 30일 1건보다 늘었다"
+     "text": "최대주주·대량보유 공시 4건 — 이전 30일 1건보다 늘었다"
     },
     {
      "type": "NEW_CATEGORY",
@@ -92481,6 +93257,30 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203800630",
+     "title": "최대주주등소유주식변동신고서",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800630",
+     "sources": [
+      "list"
+     ],
+     "category": "major_shareholder"
+    },
+    {
+     "rceptNo": "20261203000432",
+     "title": "주식등의대량보유상황보고서(일반)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000432",
+     "sources": [
+      "list"
+     ],
+     "category": "major_shareholder"
+    },
     {
      "rceptNo": "20261125800573",
      "title": "기업설명회(IR)개최(안내공시)",
@@ -92924,9 +93724,9 @@
   },
   "094170": {
    "name": "동운아나텍",
-   "filingCount": 11,
-   "latestReceivedOn": "2026-11-25",
-   "recentCount": 6,
+   "filingCount": 12,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 7,
    "priorCount": 5,
    "changes": [
     {
@@ -92942,6 +93742,13 @@
      "recent": 1,
      "prior": 0,
      "text": "최근 30일에 자기주식 취득·처분 공시 1건 — 그 이전 30일에는 0건"
+    },
+    {
+     "type": "NEW_CATEGORY",
+     "category": "dividend",
+     "recent": 1,
+     "prior": 0,
+     "text": "최근 30일에 배당 공시 1건 — 그 이전 30일에는 0건"
     },
     {
      "type": "NEW_CATEGORY",
@@ -92966,6 +93773,18 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203900280",
+     "title": "주식배당결정",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900280",
+     "sources": [
+      "list"
+     ],
+     "category": "dividend"
+    },
     {
      "rceptNo": "20261125000243",
      "title": "독립이사의선임ㆍ해임또는중도퇴임에관한신고",
@@ -95183,17 +96002,17 @@
   },
   "098460": {
    "name": "고영",
-   "filingCount": 51,
-   "latestReceivedOn": "2026-12-01",
-   "recentCount": 10,
+   "filingCount": 52,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 11,
    "priorCount": 33,
    "changes": [
     {
-     "type": "FEWER",
+     "type": "SAME",
      "category": "major_shareholder",
-     "recent": 8,
+     "recent": 9,
      "prior": 9,
-     "text": "최대주주·대량보유 공시 8건 — 이전 30일 9건보다 줄었다"
+     "text": "최대주주·대량보유 공시 9건 (이전 30일과 같음)"
     },
     {
      "type": "FEWER",
@@ -95225,6 +96044,18 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000326",
+     "title": "주식등의대량보유상황보고서(약식)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000326",
+     "sources": [
+      "list"
+     ],
+     "category": "major_shareholder"
+    },
     {
      "rceptNo": "20261201000351",
      "title": "주식등의대량보유상황보고서(약식)",
@@ -95692,27 +96523,15 @@
       "list"
      ],
      "category": "ir"
-    },
-    {
-     "rceptNo": "20261016000117",
-     "title": "주식등의대량보유상황보고서(약식)",
-     "receivedOn": "2026-10-16",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261016000117",
-     "sources": [
-      "list"
-     ],
-     "category": "major_shareholder"
     }
    ],
-   "filingsTruncated": 11
+   "filingsTruncated": 12
   },
   "099190": {
    "name": "아이센스",
-   "filingCount": 8,
-   "latestReceivedOn": "2026-11-16",
-   "recentCount": 4,
+   "filingCount": 9,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 5,
    "priorCount": 0,
    "changes": [
     {
@@ -95725,9 +96544,9 @@
     {
      "type": "NEW_CATEGORY",
      "category": "insider",
-     "recent": 1,
+     "recent": 2,
      "prior": 0,
-     "text": "최근 30일에 임원·주요주주 거래 공시 1건 — 그 이전 30일에는 0건"
+     "text": "최근 30일에 임원·주요주주 거래 공시 2건 — 그 이전 30일에는 0건"
     },
     {
      "type": "NEW_CATEGORY",
@@ -95745,6 +96564,18 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000124",
+     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000124",
+     "sources": [
+      "list"
+     ],
+     "category": "insider"
+    },
     {
      "rceptNo": "20261116002097",
      "title": "분기보고서 (2026.09)",
@@ -96023,17 +96854,17 @@
   },
   "100090": {
    "name": "SK오션플랜트",
-   "filingCount": 9,
-   "latestReceivedOn": "2026-11-27",
-   "recentCount": 4,
+   "filingCount": 11,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 6,
    "priorCount": 2,
    "changes": [
     {
-     "type": "FEWER",
+     "type": "SAME",
      "category": "major_shareholder",
-     "recent": 0,
+     "recent": 2,
      "prior": 2,
-     "text": "최근 30일에 최대주주·대량보유 공시 0건 — 그 이전 30일에는 2건"
+     "text": "최대주주·대량보유 공시 2건 (이전 30일과 같음)"
     },
     {
      "type": "NEW_CATEGORY",
@@ -96062,9 +96893,40 @@
      "recent": 1,
      "prior": 0,
      "text": "최근 30일에 기업집단 공시 공시 1건 — 그 이전 30일에는 0건"
+    },
+    {
+     "type": "CORRECTIONS",
+     "category": null,
+     "recent": 1,
+     "prior": null,
+     "text": "최근 30일 정정 공시 1건 — 정정 전후는 원문 비교로 확인"
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000074",
+     "title": "[기재정정]주식등의대량보유상황보고서(일반)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": true,
+     "correctionKind": "기재정정",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000074",
+     "sources": [
+      "list"
+     ],
+     "category": "major_shareholder"
+    },
+    {
+     "rceptNo": "20261203000022",
+     "title": "주식등의대량보유상황보고서(일반)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000022",
+     "sources": [
+      "list"
+     ],
+     "category": "major_shareholder"
+    },
     {
      "rceptNo": "20261127001115",
      "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
@@ -99303,17 +100165,24 @@
   },
   "115180": {
    "name": "큐리언트",
-   "filingCount": 50,
-   "latestReceivedOn": "2026-12-01",
-   "recentCount": 31,
+   "filingCount": 56,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 37,
    "priorCount": 7,
    "changes": [
     {
      "type": "MORE",
      "category": "capital_increase",
-     "recent": 4,
+     "recent": 5,
      "prior": 3,
-     "text": "유상·무상증자 공시 4건 — 이전 30일 3건보다 늘었다"
+     "text": "유상·무상증자 공시 5건 — 이전 30일 3건보다 늘었다"
+    },
+    {
+     "type": "NEW_CATEGORY",
+     "category": "equity_linked_bond",
+     "recent": 2,
+     "prior": 0,
+     "text": "최근 30일에 전환사채 등 주식관련사채 공시 2건 — 그 이전 30일에는 0건"
     },
     {
      "type": "NEW_CATEGORY",
@@ -99339,9 +100208,9 @@
     {
      "type": "MORE",
      "category": "securities_filing",
-     "recent": 5,
+     "recent": 7,
      "prior": 2,
-     "text": "증권신고·발행 공시 5건 — 이전 30일 2건보다 늘었다"
+     "text": "증권신고·발행 공시 7건 — 이전 30일 2건보다 늘었다"
     },
     {
      "type": "FEWER",
@@ -99349,6 +100218,13 @@
      "recent": 0,
      "prior": 1,
      "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 1건"
+    },
+    {
+     "type": "NEW_CATEGORY",
+     "category": "other",
+     "recent": 1,
+     "prior": 0,
+     "text": "최근 30일에 기타 공시 1건 — 그 이전 30일에는 0건"
     },
     {
      "type": "CORRECTIONS",
@@ -99359,6 +100235,78 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203900402",
+     "title": "증권발행결과(자율공시)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900402",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000464",
+     "title": "주요사항보고서(유상증자결정)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000464",
+     "sources": [
+      "list"
+     ],
+     "category": "capital_increase"
+    },
+    {
+     "rceptNo": "20261203000460",
+     "title": "주요사항보고서(자본으로인정되는채무증권발행결정)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000460",
+     "sources": [
+      "list"
+     ],
+     "category": "other"
+    },
+    {
+     "rceptNo": "20261203000456",
+     "title": "주요사항보고서(전환사채권발행결정)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000456",
+     "sources": [
+      "list"
+     ],
+     "category": "equity_linked_bond"
+    },
+    {
+     "rceptNo": "20261203000455",
+     "title": "주요사항보고서(전환사채권발행결정)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000455",
+     "sources": [
+      "list"
+     ],
+     "category": "equity_linked_bond"
+    },
+    {
+     "rceptNo": "20261203000317",
+     "title": "증권발행실적보고서",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000317",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
     {
      "rceptNo": "20261201000372",
      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
@@ -99780,82 +100728,9 @@
       "list"
      ],
      "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261016000098",
-     "title": "[발행조건확정]증권신고서(지분증권)",
-     "receivedOn": "2026-10-16",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261016000098",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20261016000096",
-     "title": "[기재정정]주요사항보고서(유상증자결정)",
-     "receivedOn": "2026-10-16",
-     "isCorrection": true,
-     "correctionKind": "기재정정",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261016000096",
-     "sources": [
-      "list",
-      "evidence"
-     ],
-     "category": "capital_increase"
-    },
-    {
-     "rceptNo": "20261015000323",
-     "title": "임원ㆍ주요주주특정증권등거래계획보고서",
-     "receivedOn": "2026-10-15",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261015000323",
-     "sources": [
-      "list"
-     ],
-     "category": "insider"
-    },
-    {
-     "rceptNo": "20261013900228",
-     "title": "기업설명회(IR)개최",
-     "receivedOn": "2026-10-13",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261013900228",
-     "sources": [
-      "list"
-     ],
-     "category": "ir"
-    },
-    {
-     "rceptNo": "20260929100018",
-     "title": "효력발생안내( 2026.9.29. 제출 증권신고서(지분증권) )",
-     "receivedOn": "2026-09-29",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260929100018",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
-    },
-    {
-     "rceptNo": "20260929000233",
-     "title": "[기재정정]증권신고서(지분증권)",
-     "receivedOn": "2026-09-29",
-     "isCorrection": true,
-     "correctionKind": "기재정정",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260929000233",
-     "sources": [
-      "list"
-     ],
-     "category": "securities_filing"
     }
    ],
-   "filingsTruncated": 10
+   "filingsTruncated": 16
   },
   "119850": {
    "name": "지엔씨에너지",
@@ -100887,9 +101762,9 @@
   },
   "123890": {
    "name": "한국자산신탁",
-   "filingCount": 12,
-   "latestReceivedOn": "2026-11-27",
-   "recentCount": 9,
+   "filingCount": 13,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 10,
    "priorCount": 0,
    "changes": [
     {
@@ -100916,19 +101791,31 @@
     {
      "type": "NEW_CATEGORY",
      "category": "other",
-     "recent": 6,
+     "recent": 7,
      "prior": 0,
-     "text": "최근 30일에 기타 공시 6건 — 그 이전 30일에는 0건"
+     "text": "최근 30일에 기타 공시 7건 — 그 이전 30일에는 0건"
     },
     {
      "type": "CORRECTIONS",
      "category": null,
-     "recent": 5,
+     "recent": 6,
      "prior": null,
-     "text": "최근 30일 정정 공시 5건 — 정정 전후는 원문 비교로 확인"
+     "text": "최근 30일 정정 공시 6건 — 정정 전후는 원문 비교로 확인"
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203800641",
+     "title": "[기재정정]소송등의제기ㆍ신청(일정금액이상의청구)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": true,
+     "correctionKind": "기재정정",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800641",
+     "sources": [
+      "list"
+     ],
+     "category": "other"
+    },
     {
      "rceptNo": "20261127000184",
      "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
@@ -101544,9 +102431,9 @@
   },
   "126720": {
    "name": "수산인더스트리",
-   "filingCount": 13,
-   "latestReceivedOn": "2026-11-24",
-   "recentCount": 10,
+   "filingCount": 14,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 11,
    "priorCount": 0,
    "changes": [
     {
@@ -101566,9 +102453,9 @@
     {
      "type": "NEW_CATEGORY",
      "category": "contract",
-     "recent": 3,
+     "recent": 4,
      "prior": 0,
-     "text": "최근 30일에 판매·공급계약 공시 3건 — 그 이전 30일에는 0건"
+     "text": "최근 30일에 판매·공급계약 공시 4건 — 그 이전 30일에는 0건"
     },
     {
      "type": "NEW_CATEGORY",
@@ -101580,12 +102467,24 @@
     {
      "type": "CORRECTIONS",
      "category": null,
-     "recent": 5,
+     "recent": 6,
      "prior": null,
-     "text": "최근 30일 정정 공시 5건 — 정정 전후는 원문 비교로 확인"
+     "text": "최근 30일 정정 공시 6건 — 정정 전후는 원문 비교로 확인"
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203800650",
+     "title": "[기재정정]단일판매ㆍ공급계약체결",
+     "receivedOn": "2026-12-03",
+     "isCorrection": true,
+     "correctionKind": "기재정정",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800650",
+     "sources": [
+      "list"
+     ],
+     "category": "contract"
+    },
     {
      "rceptNo": "20261124800322",
      "title": "[기재정정]단일판매ㆍ공급계약체결",
@@ -113172,9 +114071,9 @@
   },
   "211050": {
    "name": "인카금융서비스",
-   "filingCount": 21,
-   "latestReceivedOn": "2026-12-01",
-   "recentCount": 6,
+   "filingCount": 23,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 8,
    "priorCount": 3,
    "changes": [
     {
@@ -113200,6 +114099,13 @@
     },
     {
      "type": "NEW_CATEGORY",
+     "category": "insider",
+     "recent": 2,
+     "prior": 0,
+     "text": "최근 30일에 임원·주요주주 거래 공시 2건 — 그 이전 30일에는 0건"
+    },
+    {
+     "type": "NEW_CATEGORY",
      "category": "periodic_report",
      "recent": 1,
      "prior": 0,
@@ -113221,6 +114127,30 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000409",
+     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000409",
+     "sources": [
+      "list"
+     ],
+     "category": "insider"
+    },
+    {
+     "rceptNo": "20261203000384",
+     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000384",
+     "sources": [
+      "list"
+     ],
+     "category": "insider"
+    },
     {
      "rceptNo": "20261201900637",
      "title": "대표이사변경",
@@ -113629,9 +114559,9 @@
   },
   "214150": {
    "name": "클래시스",
-   "filingCount": 10,
-   "latestReceivedOn": "2026-11-20",
-   "recentCount": 5,
+   "filingCount": 11,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 6,
    "priorCount": 1,
    "changes": [
     {
@@ -113651,12 +114581,24 @@
     {
      "type": "MORE",
      "category": "ir",
-     "recent": 3,
+     "recent": 4,
      "prior": 1,
-     "text": "IR·설명회 공시 3건 — 이전 30일 1건보다 늘었다"
+     "text": "IR·설명회 공시 4건 — 이전 30일 1건보다 늘었다"
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203900251",
+     "title": "기업설명회(IR)개최",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900251",
+     "sources": [
+      "list"
+     ],
+     "category": "ir"
+    },
     {
      "rceptNo": "20261120900339",
      "title": "기업설명회(IR)개최",
@@ -116175,9 +117117,9 @@
   },
   "241560": {
    "name": "두산밥캣",
-   "filingCount": 13,
-   "latestReceivedOn": "2026-11-30",
-   "recentCount": 2,
+   "filingCount": 15,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 4,
    "priorCount": 9,
    "changes": [
     {
@@ -116202,6 +117144,13 @@
      "text": "최근 30일에 정기보고서 공시 1건 — 그 이전 30일에는 0건"
     },
     {
+     "type": "NEW_CATEGORY",
+     "category": "investment",
+     "recent": 1,
+     "prior": 0,
+     "text": "최근 30일에 투자·출자 공시 1건 — 그 이전 30일에는 0건"
+    },
+    {
      "type": "FEWER",
      "category": "ir",
      "recent": 0,
@@ -116209,11 +117158,11 @@
      "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 2건"
     },
     {
-     "type": "SAME",
+     "type": "MORE",
      "category": "group",
-     "recent": 1,
+     "recent": 2,
      "prior": 1,
-     "text": "기업집단 공시 공시 1건 (이전 30일과 같음)"
+     "text": "기업집단 공시 공시 2건 — 이전 30일 1건보다 늘었다"
     },
     {
      "type": "FEWER",
@@ -116224,6 +117173,30 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203800549",
+     "title": "타법인주식및출자증권취득결정(자회사의 주요경영사항)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800549",
+     "sources": [
+      "list"
+     ],
+     "category": "investment"
+    },
+    {
+     "rceptNo": "20261203000471",
+     "title": "특수관계인에대한주식의처분",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000471",
+     "sources": [
+      "list"
+     ],
+     "category": "group"
+    },
     {
      "rceptNo": "20261130000647",
      "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
@@ -116388,9 +117361,9 @@
   },
   "241710": {
    "name": "코스메카코리아",
-   "filingCount": 23,
-   "latestReceivedOn": "2026-12-02",
-   "recentCount": 7,
+   "filingCount": 24,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 8,
    "priorCount": 7,
    "changes": [
     {
@@ -116438,12 +117411,24 @@
     {
      "type": "NEW_CATEGORY",
      "category": "ir",
-     "recent": 1,
+     "recent": 2,
      "prior": 0,
-     "text": "최근 30일에 IR·설명회 공시 1건 — 그 이전 30일에는 0건"
+     "text": "최근 30일에 IR·설명회 공시 2건 — 그 이전 30일에는 0건"
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203900519",
+     "title": "기업설명회(IR)개최",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900519",
+     "sources": [
+      "list"
+     ],
+     "category": "ir"
+    },
     {
      "rceptNo": "20261202000187",
      "title": "합병등종료보고서(합병)",
@@ -119112,9 +120097,9 @@
   },
   "267250": {
    "name": "HD현대",
-   "filingCount": 29,
-   "latestReceivedOn": "2026-12-01",
-   "recentCount": 13,
+   "filingCount": 30,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 14,
    "priorCount": 10,
    "changes": [
     {
@@ -119153,11 +120138,11 @@
      "text": "최근 30일에 임원·주요주주 거래 공시 7건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "FEWER",
+     "type": "SAME",
      "category": "contract",
-     "recent": 2,
+     "recent": 3,
      "prior": 3,
-     "text": "판매·공급계약 공시 2건 — 이전 30일 3건보다 줄었다"
+     "text": "판매·공급계약 공시 3건 (이전 30일과 같음)"
     },
     {
      "type": "FEWER",
@@ -119203,6 +120188,18 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203800487",
+     "title": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800487",
+     "sources": [
+      "list"
+     ],
+     "category": "contract"
+    },
     {
      "rceptNo": "20261201000069",
      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
@@ -120688,9 +121685,9 @@
   },
   "272210": {
    "name": "한화시스템",
-   "filingCount": 32,
-   "latestReceivedOn": "2026-11-30",
-   "recentCount": 6,
+   "filingCount": 34,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 8,
    "priorCount": 14,
    "changes": [
     {
@@ -120703,9 +121700,9 @@
     {
      "type": "NEW_CATEGORY",
      "category": "contract",
-     "recent": 2,
+     "recent": 4,
      "prior": 0,
-     "text": "최근 30일에 판매·공급계약 공시 2건 — 그 이전 30일에는 0건"
+     "text": "최근 30일에 판매·공급계약 공시 4건 — 그 이전 30일에는 0건"
     },
     {
      "type": "FEWER",
@@ -120766,12 +121763,36 @@
     {
      "type": "CORRECTIONS",
      "category": null,
-     "recent": 2,
+     "recent": 3,
      "prior": null,
-     "text": "최근 30일 정정 공시 2건 — 정정 전후는 원문 비교로 확인"
+     "text": "최근 30일 정정 공시 3건 — 정정 전후는 원문 비교로 확인"
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203800147",
+     "title": "[기재정정]단일판매ㆍ공급계약체결",
+     "receivedOn": "2026-12-03",
+     "isCorrection": true,
+     "correctionKind": "기재정정",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800147",
+     "sources": [
+      "list"
+     ],
+     "category": "contract"
+    },
+    {
+     "rceptNo": "20261203800125",
+     "title": "단일판매ㆍ공급계약체결",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800125",
+     "sources": [
+      "list"
+     ],
+     "category": "contract"
+    },
     {
      "rceptNo": "20261130800843",
      "title": "[기재정정]단일판매ㆍ공급계약체결",
@@ -121341,17 +122362,17 @@
   },
   "272450": {
    "name": "진에어",
-   "filingCount": 16,
-   "latestReceivedOn": "2026-11-30",
-   "recentCount": 11,
+   "filingCount": 17,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 12,
    "priorCount": 2,
    "changes": [
     {
      "type": "NEW_CATEGORY",
      "category": "merger_split",
-     "recent": 2,
+     "recent": 3,
      "prior": 0,
-     "text": "최근 30일에 합병·분할·양수도 공시 2건 — 그 이전 30일에는 0건"
+     "text": "최근 30일에 합병·분할·양수도 공시 3건 — 그 이전 30일에는 0건"
     },
     {
      "type": "NEW_CATEGORY",
@@ -121411,6 +122432,21 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000467",
+     "title": "증권신고서(합병)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000467",
+     "sources": [
+      "list"
+     ],
+     "category": "merger_split",
+     "categoryTags": [
+      "securities_filing"
+     ]
+    },
     {
      "rceptNo": "20261130800702",
      "title": "[기재정정]주주총회소집결의",
@@ -121672,11 +122708,18 @@
   },
   "278470": {
    "name": "에이피알",
-   "filingCount": 15,
-   "latestReceivedOn": "2026-11-26",
-   "recentCount": 4,
+   "filingCount": 16,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 5,
    "priorCount": 6,
    "changes": [
+    {
+     "type": "NEW_CATEGORY",
+     "category": "major_shareholder",
+     "recent": 1,
+     "prior": 0,
+     "text": "최근 30일에 최대주주·대량보유 공시 1건 — 그 이전 30일에는 0건"
+    },
     {
      "type": "FEWER",
      "category": "insider",
@@ -121721,6 +122764,18 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000458",
+     "title": "주식등의대량보유상황보고서(약식)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000458",
+     "sources": [
+      "list"
+     ],
+     "category": "major_shareholder"
+    },
     {
      "rceptNo": "20261126800541",
      "title": "타법인주식및출자증권취득결정",
@@ -122365,9 +123420,9 @@
   },
   "281820": {
    "name": "케이씨텍",
-   "filingCount": 7,
-   "latestReceivedOn": "2026-11-27",
-   "recentCount": 6,
+   "filingCount": 8,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 7,
    "priorCount": 0,
    "changes": [
     {
@@ -122387,9 +123442,9 @@
     {
      "type": "NEW_CATEGORY",
      "category": "contract",
-     "recent": 2,
+     "recent": 3,
      "prior": 0,
-     "text": "최근 30일에 판매·공급계약 공시 2건 — 그 이전 30일에는 0건"
+     "text": "최근 30일에 판매·공급계약 공시 3건 — 그 이전 30일에는 0건"
     },
     {
      "type": "NEW_CATEGORY",
@@ -122407,6 +123462,18 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203800461",
+     "title": "단일판매ㆍ공급계약체결",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800461",
+     "sources": [
+      "list"
+     ],
+     "category": "contract"
+    },
     {
      "rceptNo": "20261127001785",
      "title": "주식등의대량보유상황보고서(약식)",
@@ -122496,9 +123563,9 @@
   },
   "282330": {
    "name": "BGF리테일",
-   "filingCount": 12,
-   "latestReceivedOn": "2026-11-26",
-   "recentCount": 8,
+   "filingCount": 13,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 9,
    "priorCount": 1,
    "changes": [
     {
@@ -122531,6 +123598,13 @@
     },
     {
      "type": "NEW_CATEGORY",
+     "category": "shareholder_meeting",
+     "recent": 1,
+     "prior": 0,
+     "text": "최근 30일에 주주총회·기준일 공시 1건 — 그 이전 30일에는 0건"
+    },
+    {
+     "type": "NEW_CATEGORY",
      "category": "ir",
      "recent": 3,
      "prior": 0,
@@ -122545,6 +123619,18 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203800504",
+     "title": "주주명부폐쇄기간또는기준일설정",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800504",
+     "sources": [
+      "list"
+     ],
+     "category": "shareholder_meeting"
+    },
     {
      "rceptNo": "20261126000407",
      "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
@@ -126643,9 +127729,9 @@
   },
   "307950": {
    "name": "현대오토에버",
-   "filingCount": 13,
-   "latestReceivedOn": "2026-11-30",
-   "recentCount": 5,
+   "filingCount": 14,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 6,
    "priorCount": 5,
    "changes": [
     {
@@ -126691,6 +127777,13 @@
      "text": "최근 30일에 기업집단 공시 공시 1건 — 그 이전 30일에는 0건"
     },
     {
+     "type": "NEW_CATEGORY",
+     "category": "other",
+     "recent": 1,
+     "prior": 0,
+     "text": "최근 30일에 기타 공시 1건 — 그 이전 30일에는 0건"
+    },
+    {
      "type": "CORRECTIONS",
      "category": null,
      "recent": 3,
@@ -126699,6 +127792,18 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000315",
+     "title": "약관에의한금융거래시계열금융회사의거래상대방의공시",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000315",
+     "sources": [
+      "list"
+     ],
+     "category": "other"
+    },
     {
      "rceptNo": "20261130800894",
      "title": "[기재정정]단일판매ㆍ공급계약체결",
@@ -126860,9 +127965,9 @@
   },
   "310210": {
    "name": "보로노이",
-   "filingCount": 17,
-   "latestReceivedOn": "2026-12-01",
-   "recentCount": 9,
+   "filingCount": 18,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 10,
    "priorCount": 3,
    "changes": [
     {
@@ -126903,19 +128008,31 @@
     {
      "type": "MORE",
      "category": "other",
-     "recent": 4,
+     "recent": 5,
      "prior": 1,
-     "text": "기타 공시 4건 — 이전 30일 1건보다 늘었다"
+     "text": "기타 공시 5건 — 이전 30일 1건보다 늘었다"
     },
     {
      "type": "CORRECTIONS",
      "category": null,
-     "recent": 3,
+     "recent": 4,
      "prior": null,
-     "text": "최근 30일 정정 공시 3건 — 정정 전후는 원문 비교로 확인"
+     "text": "최근 30일 정정 공시 4건 — 정정 전후는 원문 비교로 확인"
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203900821",
+     "title": "[기재정정]투자판단관련주요경영사항(임상시험계획변경승인) (VRN110755의 제 1/2상 임상시험)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": true,
+     "correctionKind": "기재정정",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900821",
+     "sources": [
+      "list"
+     ],
+     "category": "other"
+    },
     {
      "rceptNo": "20261201900591",
      "title": "[기재정정]투자판단관련주요경영사항(임상시험계획변경승인신청) (VRN110755의 제 1/2상 임상시험)",
@@ -127125,9 +128242,9 @@
   },
   "316140": {
    "name": "우리금융지주",
-   "filingCount": 38,
-   "latestReceivedOn": "2026-11-23",
-   "recentCount": 9,
+   "filingCount": 40,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 11,
    "priorCount": 9,
    "changes": [
     {
@@ -127161,9 +128278,9 @@
     {
      "type": "MORE",
      "category": "securities_filing",
-     "recent": 4,
+     "recent": 6,
      "prior": 3,
-     "text": "증권신고·발행 공시 4건 — 이전 30일 3건보다 늘었다"
+     "text": "증권신고·발행 공시 6건 — 이전 30일 3건보다 늘었다"
     },
     {
      "type": "MORE",
@@ -127188,6 +128305,30 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000372",
+     "title": "투자설명서(일괄신고)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000372",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
+    {
+     "rceptNo": "20261203000367",
+     "title": "일괄신고추가서류",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000367",
+     "sources": [
+      "list"
+     ],
+     "category": "securities_filing"
+    },
     {
      "rceptNo": "20261123800471",
      "title": "기업설명회(IR)개최(안내공시)",
@@ -128451,11 +129592,18 @@
   },
   "326030": {
    "name": "SK바이오팜",
-   "filingCount": 23,
-   "latestReceivedOn": "2026-11-26",
-   "recentCount": 6,
+   "filingCount": 24,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 7,
    "priorCount": 1,
    "changes": [
+    {
+     "type": "NEW_CATEGORY",
+     "category": "merger_split",
+     "recent": 1,
+     "prior": 0,
+     "text": "최근 30일에 합병·분할·양수도 공시 1건 — 그 이전 30일에는 0건"
+    },
     {
      "type": "NEW_CATEGORY",
      "category": "earnings",
@@ -128493,6 +129641,18 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000463",
+     "title": "합병등종료보고서(자산양수도)",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000463",
+     "sources": [
+      "list"
+     ],
+     "category": "merger_split"
+    },
     {
      "rceptNo": "20261126800472",
      "title": "단기차입금증가결정",
@@ -129757,9 +130917,9 @@
   },
   "336260": {
    "name": "두산퓨얼셀",
-   "filingCount": 24,
-   "latestReceivedOn": "2026-11-30",
-   "recentCount": 9,
+   "filingCount": 25,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 10,
    "priorCount": 7,
    "changes": [
     {
@@ -129779,9 +130939,9 @@
     {
      "type": "NEW_CATEGORY",
      "category": "contract",
-     "recent": 1,
+     "recent": 2,
      "prior": 0,
-     "text": "최근 30일에 판매·공급계약 공시 1건 — 그 이전 30일에는 0건"
+     "text": "최근 30일에 판매·공급계약 공시 2건 — 그 이전 30일에는 0건"
     },
     {
      "type": "FEWER",
@@ -129827,6 +130987,18 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203800095",
+     "title": "단일판매ㆍ공급계약체결",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800095",
+     "sources": [
+      "list"
+     ],
+     "category": "contract"
+    },
     {
      "rceptNo": "20261130000498",
      "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
@@ -130321,9 +131493,9 @@
   },
   "336570": {
    "name": "원텍",
-   "filingCount": 8,
-   "latestReceivedOn": "2026-11-13",
-   "recentCount": 3,
+   "filingCount": 9,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 4,
    "priorCount": 2,
    "changes": [
     {
@@ -130342,6 +131514,13 @@
     },
     {
      "type": "NEW_CATEGORY",
+     "category": "insider",
+     "recent": 1,
+     "prior": 0,
+     "text": "최근 30일에 임원·주요주주 거래 공시 1건 — 그 이전 30일에는 0건"
+    },
+    {
+     "type": "NEW_CATEGORY",
      "category": "periodic_report",
      "recent": 1,
      "prior": 0,
@@ -130356,6 +131535,18 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000098",
+     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000098",
+     "sources": [
+      "list"
+     ],
+     "category": "insider"
+    },
     {
      "rceptNo": "20261113900639",
      "title": "주식소각결정",
@@ -131478,11 +132669,18 @@
   },
   "348340": {
    "name": "뉴로메카",
-   "filingCount": 19,
-   "latestReceivedOn": "2026-12-01",
-   "recentCount": 3,
+   "filingCount": 20,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 4,
    "priorCount": 2,
    "changes": [
+    {
+     "type": "NEW_CATEGORY",
+     "category": "equity_linked_bond",
+     "recent": 1,
+     "prior": 0,
+     "text": "최근 30일에 전환사채 등 주식관련사채 공시 1건 — 그 이전 30일에는 0건"
+    },
     {
      "type": "FEWER",
      "category": "major_shareholder",
@@ -131506,6 +132704,18 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203900446",
+     "title": "전환사채(해외전환사채포함)발행후만기전사채취득",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900446",
+     "sources": [
+      "list"
+     ],
+     "category": "equity_linked_bond"
+    },
     {
      "rceptNo": "20261201000366",
      "title": "주식등의대량보유상황보고서(약식)",
@@ -143130,11 +144340,18 @@
   },
   "477850": {
    "name": "마키나락스",
-   "filingCount": 14,
-   "latestReceivedOn": "2026-11-24",
-   "recentCount": 4,
+   "filingCount": 15,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 5,
    "priorCount": 7,
    "changes": [
+    {
+     "type": "NEW_CATEGORY",
+     "category": "contract",
+     "recent": 1,
+     "prior": 0,
+     "text": "최근 30일에 판매·공급계약 공시 1건 — 그 이전 30일에는 0건"
+    },
     {
      "type": "NEW_CATEGORY",
      "category": "periodic_report",
@@ -143158,6 +144375,18 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203900139",
+     "title": "단일판매ㆍ공급계약체결",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900139",
+     "sources": [
+      "list"
+     ],
+     "category": "contract"
+    },
     {
      "rceptNo": "20261124000517",
      "title": "독립이사의선임ㆍ해임또는중도퇴임에관한신고",
@@ -143699,9 +144928,9 @@
   },
   "484870": {
    "name": "엠앤씨솔루션",
-   "filingCount": 12,
-   "latestReceivedOn": "2026-12-01",
-   "recentCount": 5,
+   "filingCount": 13,
+   "latestReceivedOn": "2026-12-03",
+   "recentCount": 6,
    "priorCount": 1,
    "changes": [
     {
@@ -143733,6 +144962,13 @@
      "text": "최근 30일에 IR·설명회 공시 1건 — 그 이전 30일에는 0건"
     },
     {
+     "type": "NEW_CATEGORY",
+     "category": "other",
+     "recent": 1,
+     "prior": 0,
+     "text": "최근 30일에 기타 공시 1건 — 그 이전 30일에는 0건"
+    },
+    {
      "type": "CORRECTIONS",
      "category": null,
      "recent": 1,
@@ -143741,6 +144977,18 @@
     }
    ],
    "filings": [
+    {
+     "rceptNo": "20261203000077",
+     "title": "신탁계약에의한취득상황보고서",
+     "receivedOn": "2026-12-03",
+     "isCorrection": false,
+     "correctionKind": null,
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000077",
+     "sources": [
+      "list"
+     ],
+     "category": "other"
+    },
     {
      "rceptNo": "20261201800826",
      "title": "[기재정정]단일판매ㆍ공급계약체결",
