@@ -3,30 +3,30 @@
   "byKind": {
    "detail": 0,
    "financial": 0,
-   "list": 2,
-   "mapping": 0,
+   "list": 2294,
+   "mapping": 1,
    "other": 0
   },
-  "day": "2026-12-06",
+  "day": "2026-12-07",
   "deferrable_allowed": true,
   "deferrable_cutoff": 6500,
-  "deferrable_headroom": 6498,
+  "deferrable_headroom": 4205,
   "deferrable_reserve": 1500,
   "hard_limit": 10000,
   "normal_target_per_day": 500,
   "note": "10,000건은 안전 상한이지 목표가 아니다. 평상시 수백 회 수준을 지향한다.",
   "observation_notice": 4000,
-  "remaining": 9998,
-  "requests_today": 2,
-  "runs_today": 0,
+  "remaining": 7705,
+  "requests_today": 2295,
+  "runs_today": 1,
   "soft_budget": 8000,
   "status": "BUDGET_OK",
-  "usage_pct_of_hard_limit": 0.02
+  "usage_pct_of_hard_limit": 22.95
  },
  "catchUp": {
   "behindDays": 0,
   "state": "CAUGHT_UP",
-  "today": "2026-12-06"
+  "today": "2026-12-07"
  },
  "coverageNote": "NO_OFFICIAL_EVENT_DETECTED는 '뉴스 없음'이 아니다. 일반 언론뉴스 Coverage가 없어서 공식 공시만 본 결과다.",
  "coverageReasons": [],
@@ -49,14 +49,14 @@
  "eventsAcknowledged": 0,
  "eventsFound": 0,
  "eventsStored": 0,
- "finishedAt": "2026-12-05T19:12:07.991207+00:00",
+ "finishedAt": "2026-12-06T19:41:55.619676+00:00",
  "hasApiKey": true,
- "kstToday": "2026-12-06",
+ "kstToday": "2026-12-07",
  "lastComplete": {
-  "coveredUntil": "2026-12-05T19:12:07.991207+00:00",
-  "finishedAt": "2026-12-05T19:12:07.991207+00:00",
-  "windowEnd": "2026-12-06",
-  "windowStart": "2026-12-05"
+  "coveredUntil": "2026-12-06T19:41:55.619676+00:00",
+  "finishedAt": "2026-12-06T19:41:55.619676+00:00",
+  "windowEnd": "2026-12-07",
+  "windowStart": "2026-12-06"
  },
  "maintenance": [],
  "note": "DART 수집 전용. research_v1.0 / v1.1 판단에 사용하지 않는다. 최초 사용 버전은 research_v2.0이다.",
@@ -65,14 +65,14 @@
   "days": [
    {
     "coverageComplete": true,
-    "day": "2026-12-05",
+    "day": "2026-12-06",
     "incompleteReasons": [],
     "pagesFetched": 1,
     "totalPagesReported": null
    },
    {
     "coverageComplete": true,
-    "day": "2026-12-06",
+    "day": "2026-12-07",
     "incompleteReasons": [],
     "pagesFetched": 1,
     "totalPagesReported": null
@@ -86,11 +86,11 @@
  "pendingRetryNext": 0,
  "queryWindow": {
   "days": 2,
-  "end": "2026-12-06",
-  "start": "2026-12-05"
+  "end": "2026-12-07",
+  "start": "2026-12-06"
  },
- "ranAt": "2026-12-05T19:12:06.614483+00:00",
+ "ranAt": "2026-12-06T19:41:54.183155+00:00",
  "seenTotal": 12568,
- "startedAt": "2026-12-05T19:12:06.616995+00:00",
+ "startedAt": "2026-12-06T19:41:54.185118+00:00",
  "status": "OK"
 }
