@@ -3,68 +3,68 @@
   "byKind": {
    "detail": 0,
    "financial": 0,
-   "list": 1096,
+   "list": 1254,
    "mapping": 1,
    "other": 0
   },
-  "day": "2026-12-15",
+  "day": "2026-12-16",
   "deferrable_allowed": true,
   "deferrable_cutoff": 6500,
-  "deferrable_headroom": 5403,
+  "deferrable_headroom": 5245,
   "deferrable_reserve": 1500,
   "hard_limit": 10000,
   "normal_target_per_day": 500,
   "note": "10,000건은 안전 상한이지 목표가 아니다. 평상시 수백 회 수준을 지향한다.",
   "observation_notice": 4000,
-  "remaining": 8903,
-  "requests_today": 1097,
+  "remaining": 8745,
+  "requests_today": 1255,
   "runs_today": 1,
   "soft_budget": 8000,
   "status": "BUDGET_OK",
-  "usage_pct_of_hard_limit": 10.97
+  "usage_pct_of_hard_limit": 12.55
  },
  "catchUp": {
   "behindDays": 0,
   "state": "CAUGHT_UP",
-  "today": "2026-12-15"
+  "today": "2026-12-16"
  },
  "coverageNote": "NO_OFFICIAL_EVENT_DETECTED는 '뉴스 없음'이 아니다. 일반 언론뉴스 Coverage가 없어서 공식 공시만 본 결과다.",
  "coverageReasons": [],
  "efficiency": {
   "api_errors": 0,
-  "bytes_received": 391683,
+  "bytes_received": 365259,
   "detail_requests": 0,
-  "duplicate_skipped": 204,
-  "list_requests": 17,
-  "matched_gaeo_filings": 119,
-  "new_filings_detected": 1553,
-  "no_data_responses": 0,
-  "pages_fetched": 17,
+  "duplicate_skipped": 119,
+  "list_requests": 16,
+  "matched_gaeo_filings": 217,
+  "new_filings_detected": 1447,
+  "no_data_responses": 1,
+  "pages_fetched": 16,
   "processing_duration_sec": null,
-  "requests_per_run": 17,
-  "unmatched_filings": 1230
+  "requests_per_run": 16,
+  "unmatched_filings": 1111
  },
  "errors": [],
  "eventState": "EVENT_DETECTED",
- "eventsAcknowledged": 119,
- "eventsFound": 119,
- "eventsStored": 119,
- "finishedAt": "2026-12-15T05:33:35.721670+00:00",
+ "eventsAcknowledged": 217,
+ "eventsFound": 217,
+ "eventsStored": 217,
+ "finishedAt": "2026-12-15T16:33:24.790829+00:00",
  "hasApiKey": true,
- "kstToday": "2026-12-15",
+ "kstToday": "2026-12-16",
  "lastComplete": {
-  "coveredUntil": "2026-12-15T05:33:35.721670+00:00",
-  "finishedAt": "2026-12-15T05:33:35.721670+00:00",
-  "windowEnd": "2026-12-15",
-  "windowStart": "2026-12-14"
+  "coveredUntil": "2026-12-15T16:33:24.790829+00:00",
+  "finishedAt": "2026-12-15T16:33:24.790829+00:00",
+  "windowEnd": "2026-12-16",
+  "windowStart": "2026-12-15"
  },
  "maintenance": [
   {
-   "compressedBytes": 7106,
-   "compressionRatio": 0.0581,
-   "day": "2026-12-14",
-   "rawBytes": 122355,
-   "recordCount": 205,
+   "compressedBytes": 4016,
+   "compressionRatio": 0.0572,
+   "day": "2026-12-15",
+   "rawBytes": 70210,
+   "recordCount": 119,
    "status": "OK"
   }
  ],
@@ -74,32 +74,32 @@
   "days": [
    {
     "coverageComplete": true,
-    "day": "2026-12-14",
+    "day": "2026-12-15",
     "incompleteReasons": [],
-    "pagesFetched": 10,
-    "totalPagesReported": 10
+    "pagesFetched": 15,
+    "totalPagesReported": 15
    },
    {
     "coverageComplete": true,
-    "day": "2026-12-15",
+    "day": "2026-12-16",
     "incompleteReasons": [],
-    "pagesFetched": 7,
-    "totalPagesReported": 7
+    "pagesFetched": 1,
+    "totalPagesReported": null
    }
   ],
   "incomplete_reasons": [],
   "page_limit": 30,
-  "pages_fetched": 17,
+  "pages_fetched": 16,
   "total_pages_reported": null
  },
  "pendingRetryNext": 0,
  "queryWindow": {
   "days": 2,
-  "end": "2026-12-15",
-  "start": "2026-12-14"
+  "end": "2026-12-16",
+  "start": "2026-12-15"
  },
- "ranAt": "2026-12-15T05:32:55.221577+00:00",
- "seenTotal": 13882,
- "startedAt": "2026-12-15T05:32:55.224809+00:00",
+ "ranAt": "2026-12-15T16:32:50.070633+00:00",
+ "seenTotal": 14099,
+ "startedAt": "2026-12-15T16:32:50.072376+00:00",
  "status": "OK"
 }
