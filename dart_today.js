@@ -1,12 +1,210 @@
 // 자동 생성: build_dart_today.py · 홈 '오늘의 공시' 위젯 전용 소형 스냅샷 (네트워크 0)
 // 원천: collect_dart.py 가 남긴 research_archive/dart/seen_rcept.json (OpenDART 공시 목록)
 const DART_TODAY = {
- "generatedAt": "2026-12-17 04:23",
- "priceLabel": "공시 접수일 2026-12-10~2026-12-16 기준 · 시세 자료 공급 종료(2026-09-24)",
- "count": 972,
- "coverageState": "NO_EVENT",
+ "generatedAt": "2026-12-17 11:46",
+ "priceLabel": "공시 접수일 2026-12-11~2026-12-17 기준 · 시세 자료 공급 종료(2026-09-24)",
+ "count": 878,
+ "coverageState": "EVENT_DETECTED",
  "note": "금융감독원 전자공시(DART) 자동 수집(하루 2회 · corporate-action-evidence.yml). 참고 정보이며 점수·판단에는 쓰지 않는다.",
  "items": [
+  {
+   "code": "001500",
+   "name": "현대차증권",
+   "title": "증권발행실적보고서",
+   "receiptDate": "20261217",
+   "detectedAt": "2026-12-17T02:46:10.662113+00:00",
+   "isCorrection": false,
+   "rceptNo": "20261217000177"
+  },
+  {
+   "code": "001500",
+   "name": "현대차증권",
+   "title": "증권발행실적보고서",
+   "receiptDate": "20261217",
+   "detectedAt": "2026-12-17T02:46:10.662113+00:00",
+   "isCorrection": false,
+   "rceptNo": "20261217000175"
+  },
+  {
+   "code": "048410",
+   "name": "현대바이오",
+   "title": "투자판단관련주요경영사항 (거세저항성 전립선암 환자 대상 CPPCA07의 소규모 치료목적 사용승인 신청)",
+   "receiptDate": "20261217",
+   "detectedAt": "2026-12-17T02:46:10.662113+00:00",
+   "isCorrection": false,
+   "rceptNo": "20261217900202"
+  },
+  {
+   "code": "000880",
+   "name": "한화",
+   "title": "약관에의한금융거래시계열금융회사의거래상대방의공시",
+   "receiptDate": "20261217",
+   "detectedAt": "2026-12-17T02:46:10.662113+00:00",
+   "isCorrection": false,
+   "rceptNo": "20261217000129"
+  },
+  {
+   "code": "105630",
+   "name": "한세실업",
+   "title": "[기재정정]증권대여결정",
+   "receiptDate": "20261217",
+   "detectedAt": "2026-12-17T02:46:10.662113+00:00",
+   "isCorrection": true,
+   "rceptNo": "20261217800210"
+  },
+  {
+   "code": "089030",
+   "name": "테크윙",
+   "title": "주요사항보고서(자기주식취득신탁계약체결결정)",
+   "receiptDate": "20261217",
+   "detectedAt": "2026-12-17T02:46:10.662113+00:00",
+   "isCorrection": false,
+   "rceptNo": "20261217000192"
+  },
+  {
+   "code": "039490",
+   "name": "키움증권",
+   "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+   "receiptDate": "20261217",
+   "detectedAt": "2026-12-17T02:46:10.662113+00:00",
+   "isCorrection": false,
+   "rceptNo": "20261217000167"
+  },
+  {
+   "code": "323410",
+   "name": "카카오뱅크",
+   "title": "[기재정정]타법인주식및출자증권취득결정(자율공시)",
+   "receiptDate": "20261217",
+   "detectedAt": "2026-12-17T02:46:10.662113+00:00",
+   "isCorrection": true,
+   "rceptNo": "20261217800181"
+  },
+  {
+   "code": "001200",
+   "name": "유진투자증권",
+   "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+   "receiptDate": "20261217",
+   "detectedAt": "2026-12-17T02:46:10.662113+00:00",
+   "isCorrection": false,
+   "rceptNo": "20261217000164"
+  },
+  {
+   "code": "014830",
+   "name": "유니드",
+   "title": "기타경영사항(자율공시) (배당기준일 안내 )",
+   "receiptDate": "20261217",
+   "detectedAt": "2026-12-17T02:46:10.662113+00:00",
+   "isCorrection": false,
+   "rceptNo": "20261217800136"
+  },
+  {
+   "code": "290650",
+   "name": "엘앤씨바이오",
+   "title": "주식등의대량보유상황보고서(약식)",
+   "receiptDate": "20261217",
+   "detectedAt": "2026-12-17T02:46:10.662113+00:00",
+   "isCorrection": false,
+   "rceptNo": "20261217000003"
+  },
+  {
+   "code": "099190",
+   "name": "아이센스",
+   "title": "주식소각결정",
+   "receiptDate": "20261217",
+   "detectedAt": "2026-12-17T02:46:10.662113+00:00",
+   "isCorrection": false,
+   "rceptNo": "20261217900166"
+  },
+  {
+   "code": "099190",
+   "name": "아이센스",
+   "title": "자기주식취득결과보고서",
+   "receiptDate": "20261217",
+   "detectedAt": "2026-12-17T02:46:10.662113+00:00",
+   "isCorrection": false,
+   "rceptNo": "20261217000140"
+  },
+  {
+   "code": "006800",
+   "name": "미래에셋증권",
+   "title": "투자설명서(일괄신고)",
+   "receiptDate": "20261217",
+   "detectedAt": "2026-12-17T02:46:10.662113+00:00",
+   "isCorrection": false,
+   "rceptNo": "20261217000180"
+  },
+  {
+   "code": "006800",
+   "name": "미래에셋증권",
+   "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+   "receiptDate": "20261217",
+   "detectedAt": "2026-12-17T02:46:10.662113+00:00",
+   "isCorrection": false,
+   "rceptNo": "20261217000163"
+  },
+  {
+   "code": "032350",
+   "name": "롯데관광개발",
+   "title": "주식등의대량보유상황보고서(일반)",
+   "receiptDate": "20261216",
+   "detectedAt": "2026-12-17T02:46:10.662113+00:00",
+   "isCorrection": false,
+   "rceptNo": "20261216000470"
+  },
+  {
+   "code": "030610",
+   "name": "교보증권",
+   "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+   "receiptDate": "20261217",
+   "detectedAt": "2026-12-17T02:46:10.662113+00:00",
+   "isCorrection": false,
+   "rceptNo": "20261217000170"
+  },
+  {
+   "code": "030610",
+   "name": "교보증권",
+   "title": "투자설명서(일괄신고)",
+   "receiptDate": "20261217",
+   "detectedAt": "2026-12-17T02:46:10.662113+00:00",
+   "isCorrection": false,
+   "rceptNo": "20261217000112"
+  },
+  {
+   "code": "030610",
+   "name": "교보증권",
+   "title": "투자설명서(일괄신고)",
+   "receiptDate": "20261217",
+   "detectedAt": "2026-12-17T02:46:10.662113+00:00",
+   "isCorrection": false,
+   "rceptNo": "20261217000110"
+  },
+  {
+   "code": "079550",
+   "name": "LIG디펜스앤에어로스페이스",
+   "title": "단일판매ㆍ공급계약체결",
+   "receiptDate": "20261217",
+   "detectedAt": "2026-12-17T02:46:10.662113+00:00",
+   "isCorrection": false,
+   "rceptNo": "20261217800076"
+  },
+  {
+   "code": "195940",
+   "name": "HK이노엔",
+   "title": "투자판단관련주요경영사항 (케이캡(tegoprazan) 유럽 기술수출 계약 체결)",
+   "receiptDate": "20261217",
+   "detectedAt": "2026-12-17T02:46:10.662113+00:00",
+   "isCorrection": false,
+   "rceptNo": "20261217900104"
+  },
+  {
+   "code": "016610",
+   "name": "DB증권",
+   "title": "일괄신고추가서류(기타파생결합사채)",
+   "receiptDate": "20261217",
+   "detectedAt": "2026-12-17T02:46:10.662113+00:00",
+   "isCorrection": false,
+   "rceptNo": "20261217000161"
+  },
   {
    "code": "145020",
    "name": "휴젤",
@@ -42,24 +240,6 @@ const DART_TODAY = {
    "detectedAt": "2026-12-16T10:21:14.122184+00:00",
    "isCorrection": false,
    "rceptNo": "20261216000257"
-  },
-  {
-   "code": "001500",
-   "name": "현대차증권",
-   "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
-   "receiptDate": "20261216",
-   "detectedAt": "2026-12-16T10:21:14.122184+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261216000254"
-  },
-  {
-   "code": "001500",
-   "name": "현대차증권",
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "receiptDate": "20261216",
-   "detectedAt": "2026-12-16T10:21:14.122184+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261216800855"
   },
   {
    "code": "004020",
@@ -494,15 +674,6 @@ const DART_TODAY = {
    "rceptNo": "20261216000212"
   },
   {
-   "code": "089030",
-   "name": "테크윙",
-   "title": "신탁계약에의한취득상황보고서",
-   "receiptDate": "20261216",
-   "detectedAt": "2026-12-16T10:21:14.122184+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261216000181"
-  },
-  {
    "code": "009410",
    "name": "태영건설",
    "title": "[기재정정]단일판매ㆍ공급계약체결",
@@ -546,15 +717,6 @@ const DART_TODAY = {
    "detectedAt": "2026-12-16T10:21:14.122184+00:00",
    "isCorrection": false,
    "rceptNo": "20261216000397"
-  },
-  {
-   "code": "039490",
-   "name": "키움증권",
-   "title": "증권발행실적보고서",
-   "receiptDate": "20261216",
-   "detectedAt": "2026-12-16T10:21:14.122184+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261216000392"
   },
   {
    "code": "024720",
@@ -798,15 +960,6 @@ const DART_TODAY = {
    "detectedAt": "2026-12-16T10:21:14.122184+00:00",
    "isCorrection": false,
    "rceptNo": "20261216801447"
-  },
-  {
-   "code": "001200",
-   "name": "유진투자증권",
-   "title": "증권발행실적보고서",
-   "receiptDate": "20261216",
-   "detectedAt": "2026-12-16T10:21:14.122184+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261216000272"
   },
   {
    "code": "056080",
@@ -1511,15 +1664,6 @@ const DART_TODAY = {
    "rceptNo": "20261216000466"
   },
   {
-   "code": "032350",
-   "name": "롯데관광개발",
-   "title": "최대주주등소유주식변동신고서",
-   "receiptDate": "20261216",
-   "detectedAt": "2026-12-16T10:21:14.122184+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261216801938"
-  },
-  {
    "code": "376900",
    "name": "로킷헬스케어",
    "title": "주주명부폐쇄기간또는기준일설정",
@@ -1860,33 +2004,6 @@ const DART_TODAY = {
    "detectedAt": "2026-12-16T10:21:14.122184+00:00",
    "isCorrection": false,
    "rceptNo": "20261216800839"
-  },
-  {
-   "code": "030610",
-   "name": "교보증권",
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "receiptDate": "20261216",
-   "detectedAt": "2026-12-16T10:21:14.122184+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261216801121"
-  },
-  {
-   "code": "030610",
-   "name": "교보증권",
-   "title": "증권발행실적보고서",
-   "receiptDate": "20261216",
-   "detectedAt": "2026-12-16T10:21:14.122184+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261216000229"
-  },
-  {
-   "code": "030610",
-   "name": "교보증권",
-   "title": "증권발행실적보고서",
-   "receiptDate": "20261216",
-   "detectedAt": "2026-12-16T10:21:14.122184+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261216000226"
   },
   {
    "code": "098460",
@@ -2942,24 +3059,6 @@ const DART_TODAY = {
    "rceptNo": "20261216900243"
   },
   {
-   "code": "006800",
-   "name": "미래에셋증권",
-   "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
-   "receiptDate": "20261216",
-   "detectedAt": "2026-12-16T04:15:22.864555+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261216000151"
-  },
-  {
-   "code": "006800",
-   "name": "미래에셋증권",
-   "title": "투자설명서(일괄신고)",
-   "receiptDate": "20261216",
-   "detectedAt": "2026-12-16T04:15:22.864555+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261216000140"
-  },
-  {
    "code": "058470",
    "name": "리노공업",
    "title": "주주명부폐쇄기간또는기준일설정",
@@ -3381,15 +3480,6 @@ const DART_TODAY = {
    "detectedAt": "2026-12-16T04:15:22.864555+00:00",
    "isCorrection": false,
    "rceptNo": "20261216800091"
-  },
-  {
-   "code": "016610",
-   "name": "DB증권",
-   "title": "투자설명서(일괄신고)",
-   "receiptDate": "20261216",
-   "detectedAt": "2026-12-16T04:15:22.864555+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261216000149"
   },
   {
    "code": "090710",
@@ -6461,15 +6551,6 @@ const DART_TODAY = {
    "rceptNo": "20261214901003"
   },
   {
-   "code": "195940",
-   "name": "HK이노엔",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "receiptDate": "20261214",
-   "detectedAt": "2026-12-14T10:27:38.617375+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261214000349"
-  },
-  {
    "code": "097230",
    "name": "HJ중공업",
    "title": "단일판매ㆍ공급계약체결",
@@ -7827,933 +7908,6 @@ const DART_TODAY = {
    "detectedAt": "2026-12-11T02:02:28.475888+00:00",
    "isCorrection": false,
    "rceptNo": "20261211900187"
-  },
-  {
-   "code": "000490",
-   "name": "대동",
-   "title": "정정신고서제출요구( 2026.11.27. 제출 증권신고서(지분증권) )",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-11T02:02:07.153543+00:00",
-   "isCorrection": true,
-   "rceptNo": "20261210100108"
-  },
-  {
-   "code": "460930",
-   "name": "현대힘스",
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210900376"
-  },
-  {
-   "code": "011210",
-   "name": "현대위아",
-   "title": "[기재정정]의결권대리행사권유참고서류",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": true,
-   "rceptNo": "20261210000574"
-  },
-  {
-   "code": "042660",
-   "name": "한화오션",
-   "title": "단일판매ㆍ공급계약체결",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210800145"
-  },
-  {
-   "code": "452260",
-   "name": "한화갤러리아",
-   "title": "타법인주식및출자증권처분결정",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210800564"
-  },
-  {
-   "code": "051600",
-   "name": "한전KPS",
-   "title": "단일판매ㆍ공급계약체결",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210800462"
-  },
-  {
-   "code": "004710",
-   "name": "한솔테크닉스",
-   "title": "[기재정정]유상증자결정(종속회사의주요경영사항)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": true,
-   "rceptNo": "20261210800443"
-  },
-  {
-   "code": "105630",
-   "name": "한세실업",
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210800402"
-  },
-  {
-   "code": "161890",
-   "name": "한국콜마",
-   "title": "최대주주등소유주식변동신고서",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210800806"
-  },
-  {
-   "code": "161890",
-   "name": "한국콜마",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000589"
-  },
-  {
-   "code": "036460",
-   "name": "한국가스공사",
-   "title": "영업(잠정)실적(공정공시)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210800127"
-  },
-  {
-   "code": "103140",
-   "name": "풍산",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000627"
-  },
-  {
-   "code": "263750",
-   "name": "펄어비스",
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210900640"
-  },
-  {
-   "code": "263750",
-   "name": "펄어비스",
-   "title": "신탁계약해지결과보고서",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000501"
-  },
-  {
-   "code": "440110",
-   "name": "파두",
-   "title": "주식등의대량보유상황보고서(약식)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000626"
-  },
-  {
-   "code": "214150",
-   "name": "클래시스",
-   "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210900324"
-  },
-  {
-   "code": "021240",
-   "name": "코웨이",
-   "title": "타인에대한채무보증결정",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210800985"
-  },
-  {
-   "code": "021240",
-   "name": "코웨이",
-   "title": "타인에대한채무보증결정",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210800971"
-  },
-  {
-   "code": "021240",
-   "name": "코웨이",
-   "title": "타인에대한채무보증결정",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210800955"
-  },
-  {
-   "code": "120110",
-   "name": "코오롱인더",
-   "title": "기타경영사항(자율공시)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210800975"
-  },
-  {
-   "code": "120110",
-   "name": "코오롱인더",
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210800968"
-  },
-  {
-   "code": "120110",
-   "name": "코오롱인더",
-   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000739"
-  },
-  {
-   "code": "241710",
-   "name": "코스메카코리아",
-   "title": "주식등의대량보유상황보고서(일반)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000168"
-  },
-  {
-   "code": "183300",
-   "name": "코미코",
-   "title": "주식등의대량보유상황보고서(약식)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000402"
-  },
-  {
-   "code": "214370",
-   "name": "케어젠",
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210900455"
-  },
-  {
-   "code": "214370",
-   "name": "케어젠",
-   "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210900459"
-  },
-  {
-   "code": "033100",
-   "name": "제룡전기",
-   "title": "수시공시의무관련사항(공정공시) (2026년 사업년도(제41기) 현금배당 계획)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210900337"
-  },
-  {
-   "code": "033100",
-   "name": "제룡전기",
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210900349"
-  },
-  {
-   "code": "189300",
-   "name": "인텔리안테크",
-   "title": "자기주식처분결과보고서",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000486"
-  },
-  {
-   "code": "189300",
-   "name": "인텔리안테크",
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210900503"
-  },
-  {
-   "code": "041830",
-   "name": "인바디",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000409"
-  },
-  {
-   "code": "139480",
-   "name": "이마트",
-   "title": "[기재정정]수시공시의무관련사항(공정공시)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": true,
-   "rceptNo": "20261210800380"
-  },
-  {
-   "code": "139480",
-   "name": "이마트",
-   "title": "[기재정정]기업가치제고계획(자율공시)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": true,
-   "rceptNo": "20261210800363"
-  },
-  {
-   "code": "000100",
-   "name": "유한양행",
-   "title": "주식등의대량보유상황보고서(약식)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000552"
-  },
-  {
-   "code": "000100",
-   "name": "유한양행",
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210800581"
-  },
-  {
-   "code": "033270",
-   "name": "유나이티드제약",
-   "title": "주식등의대량보유상황보고서(일반)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000675"
-  },
-  {
-   "code": "033270",
-   "name": "유나이티드제약",
-   "title": "최대주주등소유주식변동신고서",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210800852"
-  },
-  {
-   "code": "316140",
-   "name": "우리금융지주",
-   "title": "증권발행실적보고서",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000353"
-  },
-  {
-   "code": "122870",
-   "name": "와이지엔터테인먼트",
-   "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210900621"
-  },
-  {
-   "code": "122870",
-   "name": "와이지엔터테인먼트",
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210900611"
-  },
-  {
-   "code": "039200",
-   "name": "오스코텍",
-   "title": "주식등의대량보유상황보고서(약식)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000471"
-  },
-  {
-   "code": "001800",
-   "name": "오리온홀딩스",
-   "title": "주식등의대량보유상황보고서(일반)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000481"
-  },
-  {
-   "code": "271560",
-   "name": "오리온",
-   "title": "주식등의대량보유상황보고서(일반)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000496"
-  },
-  {
-   "code": "271560",
-   "name": "오리온",
-   "title": "연결재무제표기준영업(잠정)실적(공정공시)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210800165"
-  },
-  {
-   "code": "290650",
-   "name": "엘앤씨바이오",
-   "title": "주식등의대량보유상황보고서(약식)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000546"
-  },
-  {
-   "code": "450080",
-   "name": "에코프로머티",
-   "title": "주식등의대량보유상황보고서(일반)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000550"
-  },
-  {
-   "code": "237690",
-   "name": "에스티팜",
-   "title": "기업설명회(IR)개최",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210900345"
-  },
-  {
-   "code": "137310",
-   "name": "에스디바이오센서",
-   "title": "소송등의판결ㆍ결정(일정금액이상의청구)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210801004"
-  },
-  {
-   "code": "029530",
-   "name": "신도리코",
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210800236"
-  },
-  {
-   "code": "036830",
-   "name": "솔브레인홀딩스",
-   "title": "타인에대한채무보증결정(자회사의 주요경영사항)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210900442"
-  },
-  {
-   "code": "357780",
-   "name": "솔브레인",
-   "title": "타인에대한채무보증결정",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210900441"
-  },
-  {
-   "code": "357780",
-   "name": "솔브레인",
-   "title": "주식등의대량보유상황보고서(일반)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000342"
-  },
-  {
-   "code": "046890",
-   "name": "서울반도체",
-   "title": "독립이사의선임ㆍ해임또는중도퇴임에관한신고",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000690"
-  },
-  {
-   "code": "437730",
-   "name": "삼현",
-   "title": "주식등의대량보유상황보고서(약식)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000299"
-  },
-  {
-   "code": "029780",
-   "name": "삼성카드",
-   "title": "증권발행실적보고서",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000719"
-  },
-  {
-   "code": "003850",
-   "name": "보령",
-   "title": "자기주식처분결과보고서",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000275"
-  },
-  {
-   "code": "377740",
-   "name": "바이오노트",
-   "title": "독립이사의선임ㆍ해임또는중도퇴임에관한신고",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000638"
-  },
-  {
-   "code": "377740",
-   "name": "바이오노트",
-   "title": "임시주주총회결과",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210800755"
-  },
-  {
-   "code": "011170",
-   "name": "롯데케미칼",
-   "title": "투자판단관련주요경영사항",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210800962"
-  },
-  {
-   "code": "004990",
-   "name": "롯데지주",
-   "title": "투자판단관련주요경영사항(자회사의 주요경영사항)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210800982"
-  },
-  {
-   "code": "003160",
-   "name": "디아이",
-   "title": "주식등의대량보유상황보고서(약식)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000530"
-  },
-  {
-   "code": "005880",
-   "name": "대한해운",
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210800647"
-  },
-  {
-   "code": "005880",
-   "name": "대한해운",
-   "title": "기업설명회(IR)개최(안내공시)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210800606"
-  },
-  {
-   "code": "084010",
-   "name": "대한제강",
-   "title": "기타경영사항(자율공시) (배당기준일 안내)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210800447"
-  },
-  {
-   "code": "084010",
-   "name": "대한제강",
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210800223"
-  },
-  {
-   "code": "001440",
-   "name": "대한전선",
-   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000132"
-  },
-  {
-   "code": "078600",
-   "name": "대주전자재료",
-   "title": "[기재정정]신규시설투자등",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": true,
-   "rceptNo": "20261210900687"
-  },
-  {
-   "code": "078600",
-   "name": "대주전자재료",
-   "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210900677"
-  },
-  {
-   "code": "008060",
-   "name": "대덕",
-   "title": "[기재정정]타인에대한채무보증결정(자회사의 주요경영사항)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": true,
-   "rceptNo": "20261210800537"
-  },
-  {
-   "code": "483650",
-   "name": "달바글로벌",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000416"
-  },
-  {
-   "code": "023590",
-   "name": "다우기술",
-   "title": "주식등의대량보유상황보고서(약식)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000571"
-  },
-  {
-   "code": "004370",
-   "name": "농심",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000156"
-  },
-  {
-   "code": "002990",
-   "name": "금호건설",
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": true,
-   "rceptNo": "20261210800925"
-  },
-  {
-   "code": "037710",
-   "name": "광주신세계",
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210800711"
-  },
-  {
-   "code": "037710",
-   "name": "광주신세계",
-   "title": "투자판단관련주요경영사항",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210800707"
-  },
-  {
-   "code": "009290",
-   "name": "광동제약",
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210800906"
-  },
-  {
-   "code": "399720",
-   "name": "가온칩스",
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": true,
-   "rceptNo": "20261210900351"
-  },
-  {
-   "code": "077970",
-   "name": "STX엔진",
-   "title": "단일판매ㆍ공급계약체결",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210800360"
-  },
-  {
-   "code": "067160",
-   "name": "SOOP",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000474"
-  },
-  {
-   "code": "036530",
-   "name": "SNT홀딩스",
-   "title": "주요사항보고서(자기주식취득신탁계약해지결정)(자회사의 주요경영사항)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210800737"
-  },
-  {
-   "code": "036530",
-   "name": "SNT홀딩스",
-   "title": "주요사항보고서(자기주식취득신탁계약해지결정)(자회사의 주요경영사항)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210800732"
-  },
-  {
-   "code": "064960",
-   "name": "SNT모티브",
-   "title": "주요사항보고서(자기주식취득신탁계약해지결정)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000529"
-  },
-  {
-   "code": "003570",
-   "name": "SNT다이내믹스",
-   "title": "주요사항보고서(자기주식취득신탁계약해지결정)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000557"
-  },
-  {
-   "code": "000660",
-   "name": "SK하이닉스",
-   "title": "주요사항보고서(자기주식처분결정)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000762"
-  },
-  {
-   "code": "096770",
-   "name": "SK이노베이션",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000143"
-  },
-  {
-   "code": "402340",
-   "name": "SK스퀘어",
-   "title": "주요사항보고서(자기주식처분결정)(자회사의 주요경영사항)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210801005"
-  },
-  {
-   "code": "210980",
-   "name": "SK디앤디",
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210800094"
-  },
-  {
-   "code": "011790",
-   "name": "SKC",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000572"
-  },
-  {
-   "code": "010060",
-   "name": "OCI홀딩스",
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210800937"
-  },
-  {
-   "code": "010060",
-   "name": "OCI홀딩스",
-   "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210800942"
-  },
-  {
-   "code": "030190",
-   "name": "NICE평가정보",
-   "title": "주식등의대량보유상황보고서(약식)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000273"
-  },
-  {
-   "code": "034220",
-   "name": "LG디스플레이",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000187"
-  },
-  {
-   "code": "011200",
-   "name": "HMM",
-   "title": "공정거래자율준수프로그램운영현황(안내공시)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210800792"
-  },
-  {
-   "code": "007070",
-   "name": "GS리테일",
-   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000453"
-  },
-  {
-   "code": "007070",
-   "name": "GS리테일",
-   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000448"
-  },
-  {
-   "code": "083450",
-   "name": "GST",
-   "title": "주식등의대량보유상황보고서(약식)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000204"
-  },
-  {
-   "code": "017940",
-   "name": "E1",
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210800880"
-  },
-  {
-   "code": "375500",
-   "name": "DL이앤씨",
-   "title": "특수관계인에대한자산양도",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000146"
-  },
-  {
-   "code": "035760",
-   "name": "CJ ENM",
-   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000633"
-  },
-  {
-   "code": "035760",
-   "name": "CJ ENM",
-   "title": "특수관계인에대한증여",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000622"
-  },
-  {
-   "code": "079160",
-   "name": "CJ CGV",
-   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000750"
-  },
-  {
-   "code": "079160",
-   "name": "CJ CGV",
-   "title": "주요사항보고서(전환사채권발행결정)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-10T10:49:33.266390+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210000721"
-  },
-  {
-   "code": "096770",
-   "name": "SK이노베이션",
-   "title": "풍문또는보도에대한해명(미확정)",
-   "receiptDate": "20261210",
-   "detectedAt": "2026-12-09T23:53:57.995783+00:00",
-   "isCorrection": false,
-   "rceptNo": "20261210800049"
   }
  ]
 };
