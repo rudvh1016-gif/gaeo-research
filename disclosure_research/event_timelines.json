@@ -2,7 +2,7 @@
  "schemaVersion": "gaeo_disclosure_research_v1",
  "contractVersion": "disclosure-research-public-v1",
  "kind": "event_timelines",
- "generatedAt": "2026-12-17T15:32:07Z",
+ "generatedAt": "2026-12-18T01:59:18Z",
  "source": {
   "provider": "opendart",
   "dataset": "공시 목록(list.json) 제목·접수번호·접수일",
@@ -296,8 +296,8 @@
    "list": {
     "label": "공시 목록(list.json) 전수 · 추적 종목",
     "from": "2026-08-14",
-    "to": "2026-12-17",
-    "count": 14690
+    "to": "2026-12-18",
+    "count": 14732
    },
    "evidence": {
     "label": "기업행사 증거(종목별 list.json 365일 · 관련 제목만 보존)",
@@ -2813,6 +2813,19 @@
        "sources": [
         "list"
        ]
+      },
+      {
+       "stage": "REPORTED",
+       "stageLabel": "발행 결과",
+       "rceptNo": "20261218000016",
+       "title": "증권발행실적보고서",
+       "receivedOn": "2026-12-18",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000016",
+       "sources": [
+        "list"
+       ]
       }
      ],
      "stagesSeen": [
@@ -2833,7 +2846,7 @@
       }
      ],
      "latestStage": "REPORTED",
-     "latestReceivedOn": "2026-12-17",
+     "latestReceivedOn": "2026-12-18",
      "note": "결정 뒤 신고·확정·결과 공시를 찾지 못한 것은 \"미실행\" 이 아니다. 철회·정정도 공시로 나오므로 정정 표시를 함께 본다."
     }
    ]
@@ -20309,6 +20322,19 @@
        "sources": [
         "list"
        ]
+      },
+      {
+       "stage": "PLANNED",
+       "stageLabel": "처분 결정",
+       "rceptNo": "20261218000058",
+       "title": "주요사항보고서(자기주식처분결정)",
+       "receivedOn": "2026-12-18",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000058",
+       "sources": [
+        "list"
+       ]
       }
      ],
      "stagesSeen": [
@@ -20316,8 +20342,8 @@
       "REPORTED"
      ],
      "stagesNotFound": [],
-     "latestStage": "REPORTED",
-     "latestReceivedOn": "2026-11-30",
+     "latestStage": "PLANNED",
+     "latestReceivedOn": "2026-12-18",
      "note": "처분 결과 보고를 찾지 못한 것은 \"미실행\" 이 아니다."
     },
     {
@@ -20351,6 +20377,19 @@
         "list",
         "evidence"
        ]
+      },
+      {
+       "stage": "PLANNED",
+       "stageLabel": "분할 결정",
+       "rceptNo": "20261218000022",
+       "title": "[기재정정]주요사항보고서(회사분할결정)",
+       "receivedOn": "2026-12-18",
+       "isCorrection": true,
+       "correctionKind": "기재정정",
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000022",
+       "sources": [
+        "list"
+       ]
       }
      ],
      "stagesSeen": [
@@ -20365,7 +20404,7 @@
       }
      ],
      "latestStage": "PLANNED",
-     "latestReceivedOn": "2026-10-28",
+     "latestReceivedOn": "2026-12-18",
      "note": "종료 보고서를 찾지 못한 것은 \"미실행\" 이 아니다."
     }
    ]
@@ -32641,6 +32680,32 @@
        "sources": [
         "list"
        ]
+      },
+      {
+       "stage": "REPORTED",
+       "stageLabel": "발행 결과",
+       "rceptNo": "20261218000036",
+       "title": "증권발행실적보고서",
+       "receivedOn": "2026-12-18",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000036",
+       "sources": [
+        "list"
+       ]
+      },
+      {
+       "stage": "REPORTED",
+       "stageLabel": "발행 결과",
+       "rceptNo": "20261218000039",
+       "title": "증권발행실적보고서",
+       "receivedOn": "2026-12-18",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000039",
+       "sources": [
+        "list"
+       ]
       }
      ],
      "stagesSeen": [
@@ -32661,7 +32726,7 @@
       }
      ],
      "latestStage": "REPORTED",
-     "latestReceivedOn": "2026-12-16",
+     "latestReceivedOn": "2026-12-18",
      "note": "결정 뒤 신고·확정·결과 공시를 찾지 못한 것은 \"미실행\" 이 아니다. 철회·정정도 공시로 나오므로 정정 표시를 함께 본다."
     }
    ]
@@ -42056,45 +42121,6 @@
    "name": "한국타이어앤테크놀로지",
    "timelines": [
     {
-     "chain": "capital_increase",
-     "label": "유상증자 결정 → 증권신고·발행가 확정 → 발행 결과",
-     "items": [
-      {
-       "stage": "PLANNED",
-       "stageLabel": "증자 결정",
-       "rceptNo": "20251217800192",
-       "title": "[기재정정]유상증자결정(종속회사의주요경영사항)",
-       "receivedOn": "2025-12-17",
-       "isCorrection": true,
-       "correctionKind": "기재정정",
-       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251217800192",
-       "sources": [
-        "evidence"
-       ]
-      }
-     ],
-     "stagesSeen": [
-      "PLANNED"
-     ],
-     "stagesNotFound": [
-      {
-       "stage": "FILED",
-       "stageLabel": "증권신고서·발행가 확정",
-       "state": "NOT_FOUND",
-       "meaning": "후속 공시를 찾지 못함 — 미실행이 아니다"
-      },
-      {
-       "stage": "REPORTED",
-       "stageLabel": "발행 결과",
-       "state": "NOT_FOUND",
-       "meaning": "후속 공시를 찾지 못함 — 미실행이 아니다"
-      }
-     ],
-     "latestStage": "PLANNED",
-     "latestReceivedOn": "2025-12-17",
-     "note": "결정 뒤 신고·확정·결과 공시를 찾지 못한 것은 \"미실행\" 이 아니다. 철회·정정도 공시로 나오므로 정정 표시를 함께 본다."
-    },
-    {
      "chain": "merger",
      "label": "합병 결정 → 합병 종료 보고",
      "items": [
@@ -47065,7 +47091,8 @@
        "correctionKind": null,
        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800595",
        "sources": [
-        "list"
+        "list",
+        "evidence"
        ]
       }
      ],
