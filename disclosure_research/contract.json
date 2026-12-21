@@ -1,13 +1,13 @@
 {
  "schemaVersion": "gaeo_disclosure_research_v1",
  "contractVersion": "disclosure-research-public-v1",
- "generatedAt": "2026-12-20T16:36:20Z",
+ "generatedAt": "2026-12-21T01:43:10Z",
  "asOf": "2026-12-21",
- "builtAt": "2026-12-20T16:36:21Z",
+ "builtAt": "2026-12-21T01:43:10Z",
  "inputs": {
   "list": {
-   "checkedAt": "2026-12-20T16:36:20.909132+00:00",
-   "coveredUntil": "2026-12-20T16:36:20.909132+00:00",
+   "checkedAt": "2026-12-21T01:43:10.022866+00:00",
+   "coveredUntil": "2026-12-21T01:43:10.022866+00:00",
    "window": {
     "from": "2026-12-20",
     "to": "2026-12-21"
@@ -18,26 +18,26 @@
     "today": "2026-12-21"
    },
    "latestRun": {
-    "ranAt": "2026-12-20T16:36:19.246642+00:00",
+    "ranAt": "2026-12-21T01:43:06.156654+00:00",
     "state": "EVENT_DETECTED",
     "complete": true
    }
   },
   "evidence": {
-   "generatedAt": "2026-12-20T16:06:17.782286+00:00",
+   "generatedAt": "2026-12-21T01:13:05.023541+00:00",
    "universeMapped": 2600,
-   "succeeded": 1022,
+   "succeeded": 1051,
    "runComplete": false,
    "stoppedBy": "deadline_reached",
    "cycle": {
-    "attempted": 1022,
+    "attempted": 2073,
     "completedStartedAt": null,
     "lastCompletedAt": "2026-12-18T14:57:27.687563+00:00",
-    "progressPct": 39,
+    "progressPct": 80,
     "resumesNextRun": true,
     "startedAt": "2026-12-20T16:06:17.782286+00:00",
     "universe": 2600,
-    "verified": 1022
+    "verified": 2073
    }
   }
  },
@@ -50,29 +50,29 @@
   {
    "file": "disclosure_research/disclosure_changes.json",
    "kind": "disclosure_changes",
-   "sha256": "6e1f0aa63df13b5796b5b04dda7ac7a555c32ebd75a9af9f5c29a48af20e8fa4",
-   "bytes": 4761969,
-   "generatedAt": "2026-12-20T16:36:20Z",
+   "sha256": "71846f5012f3c5498dd1946162dbb67952e2ca2e038da762622737a585524a40",
+   "bytes": 4763617,
+   "generatedAt": "2026-12-21T01:43:10Z",
    "companies": 598,
-   "recordId": "disclosure-research-public-v1:disclosure_changes:6e1f0aa63df13b57"
+   "recordId": "disclosure-research-public-v1:disclosure_changes:71846f5012f3c549"
   },
   {
    "file": "disclosure_research/financial_changes.json",
    "kind": "financial_changes",
-   "sha256": "c4e3957c1a072ac190b246817c75586b149735198990a7be16d45eab7fe7b49b",
+   "sha256": "ddec0ba5cacc50f67b887cb27d135affad5d44c192deb3669a00aac70f8bb674",
    "bytes": 5438515,
-   "generatedAt": "2026-12-20T16:36:20Z",
+   "generatedAt": "2026-12-21T01:43:10Z",
    "companies": 596,
-   "recordId": "disclosure-research-public-v1:financial_changes:c4e3957c1a072ac1"
+   "recordId": "disclosure-research-public-v1:financial_changes:ddec0ba5cacc50f6"
   },
   {
    "file": "disclosure_research/event_timelines.json",
    "kind": "event_timelines",
-   "sha256": "532da2b04c3f1c0babc5c9a85e821aec593f59c90beaad633ee801bd3e643230",
-   "bytes": 1614266,
-   "generatedAt": "2026-12-20T16:36:20Z",
+   "sha256": "48ed51e1d5b87b566a60d741635cee417e330401978733cd7586a1d86a54f9ac",
+   "bytes": 1611451,
+   "generatedAt": "2026-12-21T01:43:10Z",
    "companies": 374,
-   "recordId": "disclosure-research-public-v1:event_timelines:532da2b04c3f1c0b"
+   "recordId": "disclosure-research-public-v1:event_timelines:48ed51e1d5b87b56"
   }
  ],
  "publicFieldPolicy": "공시 사실만 — 시세·점수·판단·수급·컨센서스·개인 자료는 키 자체가 없다(test_disclosure_research.PublicFieldPolicy 가 고정)",
