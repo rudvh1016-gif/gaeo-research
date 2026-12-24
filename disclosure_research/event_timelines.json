@@ -2,7 +2,7 @@
  "schemaVersion": "gaeo_disclosure_research_v1",
  "contractVersion": "disclosure-research-public-v1",
  "kind": "event_timelines",
- "generatedAt": "2026-12-24T02:56:55Z",
+ "generatedAt": "2026-12-24T15:39:43Z",
  "source": {
   "provider": "opendart",
   "dataset": "공시 목록(list.json) 제목·접수번호·접수일",
@@ -291,13 +291,13 @@
  },
  "coverage": {
   "trackedCompanies": 600,
-  "companiesWithTimelines": 379,
+  "companiesWithTimelines": 380,
   "sources": {
    "list": {
     "label": "공시 목록(list.json) 전수 · 추적 종목",
     "from": "2026-08-14",
     "to": "2026-12-24",
-    "count": 15500
+    "count": 15689
    },
    "evidence": {
     "label": "기업행사 증거(종목별 list.json 365일 · 관련 제목만 보존)",
@@ -687,6 +687,76 @@
      "latestStage": "PLANNED",
      "latestReceivedOn": "2026-12-11",
      "note": "종료 보고서를 찾지 못한 것은 \"미실행\" 이 아니다."
+    }
+   ]
+  },
+  "000250": {
+   "name": "삼천당제약",
+   "timelines": [
+    {
+     "chain": "equity_linked_bond",
+     "label": "주식관련사채 발행 결정 → 발행 결과 → 전환·행사",
+     "items": [
+      {
+       "stage": "PLANNED",
+       "stageLabel": "발행 결정",
+       "rceptNo": "20261224000520",
+       "title": "주요사항보고서(전환사채권발행결정)",
+       "receivedOn": "2026-12-24",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000520",
+       "sources": [
+        "list"
+       ]
+      },
+      {
+       "stage": "PLANNED",
+       "stageLabel": "발행 결정",
+       "rceptNo": "20261224000523",
+       "title": "주요사항보고서(신주인수권부사채권발행결정)",
+       "receivedOn": "2026-12-24",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000523",
+       "sources": [
+        "list"
+       ]
+      },
+      {
+       "stage": "PLANNED",
+       "stageLabel": "발행 결정",
+       "rceptNo": "20261224000530",
+       "title": "주요사항보고서(신주인수권부사채권발행결정)",
+       "receivedOn": "2026-12-24",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000530",
+       "sources": [
+        "list"
+       ]
+      }
+     ],
+     "stagesSeen": [
+      "PLANNED"
+     ],
+     "stagesNotFound": [
+      {
+       "stage": "REPORTED",
+       "stageLabel": "발행 결과",
+       "state": "NOT_FOUND",
+       "meaning": "후속 공시를 찾지 못함 — 미실행이 아니다"
+      },
+      {
+       "stage": "IN_PROGRESS",
+       "stageLabel": "전환·행사 청구",
+       "state": "NOT_FOUND",
+       "meaning": "후속 공시를 찾지 못함 — 미실행이 아니다"
+      }
+     ],
+     "latestStage": "PLANNED",
+     "latestReceivedOn": "2026-12-24",
+     "note": "발행 결정은 발행 완료가 아니고, 전환·행사는 사채권자의 선택이라 이 자료가 예측하지 않는다."
     }
    ]
   },
@@ -2912,6 +2982,19 @@
        "sources": [
         "list"
        ]
+      },
+      {
+       "stage": "REPORTED",
+       "stageLabel": "발행 결과",
+       "rceptNo": "20261224000479",
+       "title": "증권발행실적보고서",
+       "receivedOn": "2026-12-24",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000479",
+       "sources": [
+        "list"
+       ]
       }
      ],
      "stagesSeen": [
@@ -2932,7 +3015,7 @@
       }
      ],
      "latestStage": "REPORTED",
-     "latestReceivedOn": "2026-12-21",
+     "latestReceivedOn": "2026-12-24",
      "note": "결정 뒤 신고·확정·결과 공시를 찾지 못한 것은 \"미실행\" 이 아니다. 철회·정정도 공시로 나오므로 정정 표시를 함께 본다."
     }
    ]
@@ -4440,6 +4523,19 @@
        "sources": [
         "list"
        ]
+      },
+      {
+       "stage": "REPORTED",
+       "stageLabel": "발행 결과",
+       "rceptNo": "20261224000357",
+       "title": "증권발행실적보고서",
+       "receivedOn": "2026-12-24",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000357",
+       "sources": [
+        "list"
+       ]
       }
      ],
      "stagesSeen": [
@@ -4460,7 +4556,7 @@
       }
      ],
      "latestStage": "REPORTED",
-     "latestReceivedOn": "2026-12-22",
+     "latestReceivedOn": "2026-12-24",
      "note": "결정 뒤 신고·확정·결과 공시를 찾지 못한 것은 \"미실행\" 이 아니다. 철회·정정도 공시로 나오므로 정정 표시를 함께 본다."
     }
    ]
@@ -4816,6 +4912,19 @@
        "sources": [
         "list"
        ]
+      },
+      {
+       "stage": "REPORTED",
+       "stageLabel": "발행 결과",
+       "rceptNo": "20261224000423",
+       "title": "증권발행실적보고서",
+       "receivedOn": "2026-12-24",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000423",
+       "sources": [
+        "list"
+       ]
       }
      ],
      "stagesSeen": [
@@ -4836,7 +4945,7 @@
       }
      ],
      "latestStage": "REPORTED",
-     "latestReceivedOn": "2026-12-22",
+     "latestReceivedOn": "2026-12-24",
      "note": "결정 뒤 신고·확정·결과 공시를 찾지 못한 것은 \"미실행\" 이 아니다. 철회·정정도 공시로 나오므로 정정 표시를 함께 본다."
     }
    ]
@@ -6097,6 +6206,19 @@
        "sources": [
         "list"
        ]
+      },
+      {
+       "stage": "REPORTED",
+       "stageLabel": "발행 결과",
+       "rceptNo": "20261224000361",
+       "title": "증권발행실적보고서",
+       "receivedOn": "2026-12-24",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000361",
+       "sources": [
+        "list"
+       ]
       }
      ],
      "stagesSeen": [
@@ -6112,7 +6234,7 @@
       }
      ],
      "latestStage": "REPORTED",
-     "latestReceivedOn": "2026-12-23",
+     "latestReceivedOn": "2026-12-24",
      "note": "결정 뒤 신고·확정·결과 공시를 찾지 못한 것은 \"미실행\" 이 아니다. 철회·정정도 공시로 나오므로 정정 표시를 함께 본다."
     }
    ]
@@ -8175,6 +8297,32 @@
        "sources": [
         "list"
        ]
+      },
+      {
+       "stage": "REPORTED",
+       "stageLabel": "발행 결과",
+       "rceptNo": "20261224000195",
+       "title": "증권발행실적보고서",
+       "receivedOn": "2026-12-24",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000195",
+       "sources": [
+        "list"
+       ]
+      },
+      {
+       "stage": "REPORTED",
+       "stageLabel": "발행 결과",
+       "rceptNo": "20261224000347",
+       "title": "증권발행실적보고서",
+       "receivedOn": "2026-12-24",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000347",
+       "sources": [
+        "list"
+       ]
       }
      ],
      "stagesSeen": [
@@ -8195,7 +8343,7 @@
       }
      ],
      "latestStage": "REPORTED",
-     "latestReceivedOn": "2026-12-23",
+     "latestReceivedOn": "2026-12-24",
      "note": "결정 뒤 신고·확정·결과 공시를 찾지 못한 것은 \"미실행\" 이 아니다. 철회·정정도 공시로 나오므로 정정 표시를 함께 본다."
     }
    ]
@@ -10549,6 +10697,19 @@
        "sources": [
         "list"
        ]
+      },
+      {
+       "stage": "REPORTED",
+       "stageLabel": "발행 결과",
+       "rceptNo": "20261224000545",
+       "title": "증권발행실적보고서",
+       "receivedOn": "2026-12-24",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000545",
+       "sources": [
+        "list"
+       ]
       }
      ],
      "stagesSeen": [
@@ -10564,7 +10725,7 @@
       }
      ],
      "latestStage": "REPORTED",
-     "latestReceivedOn": "2026-12-18",
+     "latestReceivedOn": "2026-12-24",
      "note": "결정 뒤 신고·확정·결과 공시를 찾지 못한 것은 \"미실행\" 이 아니다. 철회·정정도 공시로 나오므로 정정 표시를 함께 본다."
     },
     {
@@ -11766,6 +11927,32 @@
        "sources": [
         "list"
        ]
+      },
+      {
+       "stage": "REPORTED",
+       "stageLabel": "발행 결과",
+       "rceptNo": "20261224000355",
+       "title": "증권발행실적보고서",
+       "receivedOn": "2026-12-24",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000355",
+       "sources": [
+        "list"
+       ]
+      },
+      {
+       "stage": "REPORTED",
+       "stageLabel": "발행 결과",
+       "rceptNo": "20261224000571",
+       "title": "증권발행실적보고서",
+       "receivedOn": "2026-12-24",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000571",
+       "sources": [
+        "list"
+       ]
       }
      ],
      "stagesSeen": [
@@ -11786,7 +11973,7 @@
       }
      ],
      "latestStage": "REPORTED",
-     "latestReceivedOn": "2026-12-23",
+     "latestReceivedOn": "2026-12-24",
      "note": "결정 뒤 신고·확정·결과 공시를 찾지 못한 것은 \"미실행\" 이 아니다. 철회·정정도 공시로 나오므로 정정 표시를 함께 본다."
     }
    ]
@@ -13626,21 +13813,28 @@
        "sources": [
         "list"
        ]
-      }
-     ],
-     "stagesSeen": [
-      "PLANNED"
-     ],
-     "stagesNotFound": [
+      },
       {
        "stage": "REPORTED",
        "stageLabel": "처분 결과 보고",
-       "state": "NOT_FOUND",
-       "meaning": "후속 공시를 찾지 못함 — 미실행이 아니다"
+       "rceptNo": "20261224000475",
+       "title": "자기주식처분결과보고서",
+       "receivedOn": "2026-12-24",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000475",
+       "sources": [
+        "list"
+       ]
       }
      ],
-     "latestStage": "PLANNED",
-     "latestReceivedOn": "2026-12-14",
+     "stagesSeen": [
+      "PLANNED",
+      "REPORTED"
+     ],
+     "stagesNotFound": [],
+     "latestStage": "REPORTED",
+     "latestReceivedOn": "2026-12-24",
      "note": "처분 결과 보고를 찾지 못한 것은 \"미실행\" 이 아니다."
     }
    ]
@@ -16418,6 +16612,19 @@
        "sources": [
         "list"
        ]
+      },
+      {
+       "stage": "REPORTED",
+       "stageLabel": "발행 결과",
+       "rceptNo": "20261224000414",
+       "title": "증권발행실적보고서",
+       "receivedOn": "2026-12-24",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000414",
+       "sources": [
+        "list"
+       ]
       }
      ],
      "stagesSeen": [
@@ -16433,7 +16640,7 @@
       }
      ],
      "latestStage": "REPORTED",
-     "latestReceivedOn": "2026-12-22",
+     "latestReceivedOn": "2026-12-24",
      "note": "결정 뒤 신고·확정·결과 공시를 찾지 못한 것은 \"미실행\" 이 아니다. 철회·정정도 공시로 나오므로 정정 표시를 함께 본다."
     }
    ]
@@ -18474,6 +18681,19 @@
        "sources": [
         "list"
        ]
+      },
+      {
+       "stage": "REPORTED",
+       "stageLabel": "발행 결과",
+       "rceptNo": "20261224000417",
+       "title": "증권발행실적보고서",
+       "receivedOn": "2026-12-24",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000417",
+       "sources": [
+        "list"
+       ]
       }
      ],
      "stagesSeen": [
@@ -18494,7 +18714,7 @@
       }
      ],
      "latestStage": "REPORTED",
-     "latestReceivedOn": "2026-12-23",
+     "latestReceivedOn": "2026-12-24",
      "note": "결정 뒤 신고·확정·결과 공시를 찾지 못한 것은 \"미실행\" 이 아니다. 철회·정정도 공시로 나오므로 정정 표시를 함께 본다."
     }
    ]
@@ -22628,6 +22848,19 @@
        "sources": [
         "list"
        ]
+      },
+      {
+       "stage": "REPORTED",
+       "stageLabel": "발행 결과",
+       "rceptNo": "20261224000401",
+       "title": "증권발행실적보고서",
+       "receivedOn": "2026-12-24",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000401",
+       "sources": [
+        "list"
+       ]
       }
      ],
      "stagesSeen": [
@@ -22648,7 +22881,7 @@
       }
      ],
      "latestStage": "REPORTED",
-     "latestReceivedOn": "2026-12-23",
+     "latestReceivedOn": "2026-12-24",
      "note": "결정 뒤 신고·확정·결과 공시를 찾지 못한 것은 \"미실행\" 이 아니다. 철회·정정도 공시로 나오므로 정정 표시를 함께 본다."
     }
    ]
@@ -23959,6 +24192,97 @@
        "sources": [
         "list"
        ]
+      },
+      {
+       "stage": "REPORTED",
+       "stageLabel": "발행 결과",
+       "rceptNo": "20261224000216",
+       "title": "증권발행실적보고서",
+       "receivedOn": "2026-12-24",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000216",
+       "sources": [
+        "list"
+       ]
+      },
+      {
+       "stage": "REPORTED",
+       "stageLabel": "발행 결과",
+       "rceptNo": "20261224000227",
+       "title": "증권발행실적보고서",
+       "receivedOn": "2026-12-24",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000227",
+       "sources": [
+        "list"
+       ]
+      },
+      {
+       "stage": "REPORTED",
+       "stageLabel": "발행 결과",
+       "rceptNo": "20261224000230",
+       "title": "증권발행실적보고서",
+       "receivedOn": "2026-12-24",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000230",
+       "sources": [
+        "list"
+       ]
+      },
+      {
+       "stage": "REPORTED",
+       "stageLabel": "발행 결과",
+       "rceptNo": "20261224000243",
+       "title": "증권발행실적보고서",
+       "receivedOn": "2026-12-24",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000243",
+       "sources": [
+        "list"
+       ]
+      },
+      {
+       "stage": "REPORTED",
+       "stageLabel": "발행 결과",
+       "rceptNo": "20261224000381",
+       "title": "증권발행실적보고서",
+       "receivedOn": "2026-12-24",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000381",
+       "sources": [
+        "list"
+       ]
+      },
+      {
+       "stage": "REPORTED",
+       "stageLabel": "발행 결과",
+       "rceptNo": "20261224000392",
+       "title": "증권발행실적보고서",
+       "receivedOn": "2026-12-24",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000392",
+       "sources": [
+        "list"
+       ]
+      },
+      {
+       "stage": "REPORTED",
+       "stageLabel": "발행 결과",
+       "rceptNo": "20261224000395",
+       "title": "증권발행실적보고서",
+       "receivedOn": "2026-12-24",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000395",
+       "sources": [
+        "list"
+       ]
       }
      ],
      "stagesSeen": [
@@ -23979,7 +24303,7 @@
       }
      ],
      "latestStage": "REPORTED",
-     "latestReceivedOn": "2026-12-21",
+     "latestReceivedOn": "2026-12-24",
      "note": "결정 뒤 신고·확정·결과 공시를 찾지 못한 것은 \"미실행\" 이 아니다. 철회·정정도 공시로 나오므로 정정 표시를 함께 본다."
     }
    ]
@@ -26732,6 +27056,19 @@
        "sources": [
         "list"
        ]
+      },
+      {
+       "stage": "REPORTED",
+       "stageLabel": "발행 결과",
+       "rceptNo": "20261224000426",
+       "title": "증권발행실적보고서",
+       "receivedOn": "2026-12-24",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000426",
+       "sources": [
+        "list"
+       ]
       }
      ],
      "stagesSeen": [
@@ -26752,7 +27089,7 @@
       }
      ],
      "latestStage": "REPORTED",
-     "latestReceivedOn": "2026-12-18",
+     "latestReceivedOn": "2026-12-24",
      "note": "결정 뒤 신고·확정·결과 공시를 찾지 못한 것은 \"미실행\" 이 아니다. 철회·정정도 공시로 나오므로 정정 표시를 함께 본다."
     }
    ]
@@ -29998,6 +30335,71 @@
        "sources": [
         "list"
        ]
+      },
+      {
+       "stage": "REPORTED",
+       "stageLabel": "발행 결과",
+       "rceptNo": "20261224000380",
+       "title": "증권발행실적보고서",
+       "receivedOn": "2026-12-24",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000380",
+       "sources": [
+        "list"
+       ]
+      },
+      {
+       "stage": "REPORTED",
+       "stageLabel": "발행 결과",
+       "rceptNo": "20261224000391",
+       "title": "증권발행실적보고서",
+       "receivedOn": "2026-12-24",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000391",
+       "sources": [
+        "list"
+       ]
+      },
+      {
+       "stage": "REPORTED",
+       "stageLabel": "발행 결과",
+       "rceptNo": "20261224000468",
+       "title": "증권발행실적보고서",
+       "receivedOn": "2026-12-24",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000468",
+       "sources": [
+        "list"
+       ]
+      },
+      {
+       "stage": "REPORTED",
+       "stageLabel": "발행 결과",
+       "rceptNo": "20261224000474",
+       "title": "증권발행실적보고서",
+       "receivedOn": "2026-12-24",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000474",
+       "sources": [
+        "list"
+       ]
+      },
+      {
+       "stage": "REPORTED",
+       "stageLabel": "발행 결과",
+       "rceptNo": "20261224000476",
+       "title": "증권발행실적보고서",
+       "receivedOn": "2026-12-24",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000476",
+       "sources": [
+        "list"
+       ]
       }
      ],
      "stagesSeen": [
@@ -30013,7 +30415,7 @@
       }
      ],
      "latestStage": "REPORTED",
-     "latestReceivedOn": "2026-12-23",
+     "latestReceivedOn": "2026-12-24",
      "note": "결정 뒤 신고·확정·결과 공시를 찾지 못한 것은 \"미실행\" 이 아니다. 철회·정정도 공시로 나오므로 정정 표시를 함께 본다."
     }
    ]
@@ -32274,6 +32676,19 @@
        "sources": [
         "list"
        ]
+      },
+      {
+       "stage": "PLANNED",
+       "stageLabel": "처분 결정",
+       "rceptNo": "20261224000172",
+       "title": "주요사항보고서(자기주식처분결정)",
+       "receivedOn": "2026-12-24",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000172",
+       "sources": [
+        "list"
+       ]
       }
      ],
      "stagesSeen": [
@@ -32281,8 +32696,8 @@
       "REPORTED"
      ],
      "stagesNotFound": [],
-     "latestStage": "REPORTED",
-     "latestReceivedOn": "2026-09-30",
+     "latestStage": "PLANNED",
+     "latestReceivedOn": "2026-12-24",
      "note": "처분 결과 보고를 찾지 못한 것은 \"미실행\" 이 아니다."
     },
     {
@@ -32315,6 +32730,19 @@
         "list",
         "evidence"
        ]
+      },
+      {
+       "stage": "PLANNED",
+       "stageLabel": "배당 결정",
+       "rceptNo": "20261224900306",
+       "title": "[기재정정]주식배당결정",
+       "receivedOn": "2026-12-24",
+       "isCorrection": true,
+       "correctionKind": "기재정정",
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900306",
+       "sources": [
+        "list"
+       ]
       }
      ],
      "stagesSeen": [
@@ -32322,7 +32750,7 @@
      ],
      "stagesNotFound": [],
      "latestStage": "PLANNED",
-     "latestReceivedOn": "2026-12-18",
+     "latestReceivedOn": "2026-12-24",
      "note": "배당 결정 공시는 지급 완료가 아니다. 지급 여부·지급일은 원문의 기준일·지급 예정일로 확인한다(이 자료는 지급을 추적하지 않는다)."
     },
     {
@@ -34187,6 +34615,58 @@
        "sources": [
         "list"
        ]
+      },
+      {
+       "stage": "REPORTED",
+       "stageLabel": "발행 결과",
+       "rceptNo": "20261224000337",
+       "title": "증권발행실적보고서",
+       "receivedOn": "2026-12-24",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000337",
+       "sources": [
+        "list"
+       ]
+      },
+      {
+       "stage": "REPORTED",
+       "stageLabel": "발행 결과",
+       "rceptNo": "20261224000551",
+       "title": "증권발행실적보고서",
+       "receivedOn": "2026-12-24",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000551",
+       "sources": [
+        "list"
+       ]
+      },
+      {
+       "stage": "REPORTED",
+       "stageLabel": "발행 결과",
+       "rceptNo": "20261224000553",
+       "title": "증권발행실적보고서",
+       "receivedOn": "2026-12-24",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000553",
+       "sources": [
+        "list"
+       ]
+      },
+      {
+       "stage": "REPORTED",
+       "stageLabel": "발행 결과",
+       "rceptNo": "20261224000557",
+       "title": "증권발행실적보고서",
+       "receivedOn": "2026-12-24",
+       "isCorrection": false,
+       "correctionKind": null,
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000557",
+       "sources": [
+        "list"
+       ]
       }
      ],
      "stagesSeen": [
@@ -34207,7 +34687,7 @@
       }
      ],
      "latestStage": "REPORTED",
-     "latestReceivedOn": "2026-12-23",
+     "latestReceivedOn": "2026-12-24",
      "note": "결정 뒤 신고·확정·결과 공시를 찾지 못한 것은 \"미실행\" 이 아니다. 철회·정정도 공시로 나오므로 정정 표시를 함께 본다."
     }
    ]
@@ -40015,6 +40495,19 @@
         "list",
         "evidence"
        ]
+      },
+      {
+       "stage": "PLANNED",
+       "stageLabel": "배당 결정",
+       "rceptNo": "20261224900211",
+       "title": "[기재정정]주식배당결정",
+       "receivedOn": "2026-12-24",
+       "isCorrection": true,
+       "correctionKind": "기재정정",
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900211",
+       "sources": [
+        "list"
+       ]
       }
      ],
      "stagesSeen": [
@@ -40022,7 +40515,7 @@
      ],
      "stagesNotFound": [],
      "latestStage": "PLANNED",
-     "latestReceivedOn": "2026-12-03",
+     "latestReceivedOn": "2026-12-24",
      "note": "배당 결정 공시는 지급 완료가 아니다. 지급 여부·지급일은 원문의 기준일·지급 예정일로 확인한다(이 자료는 지급을 추적하지 않는다)."
     }
    ]
