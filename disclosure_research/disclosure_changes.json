@@ -2,8 +2,8 @@
  "schemaVersion": "gaeo_disclosure_research_v1",
  "contractVersion": "disclosure-research-public-v1",
  "kind": "disclosure_changes",
- "generatedAt": "2026-12-25T02:25:54Z",
- "asOf": "2026-12-25",
+ "generatedAt": "2026-12-25T15:39:42Z",
+ "asOf": "2026-12-26",
  "source": {
   "provider": "opendart",
   "dataset": "공시 목록(list.json) — 접수번호·보고서명·접수일·회사 고유번호",
@@ -17,13 +17,13 @@
  },
  "windows": {
   "recent": {
-   "from": "2026-11-26",
-   "to": "2026-12-25",
+   "from": "2026-11-27",
+   "to": "2026-12-26",
    "days": 30
   },
   "prior": {
-   "from": "2026-10-27",
-   "to": "2026-11-25",
+   "from": "2026-10-28",
+   "to": "2026-11-26",
    "days": 30,
    "fullyCovered": true
   },
@@ -754,7 +754,7 @@
    "filingCount": 18,
    "latestReceivedOn": "2026-12-10",
    "recentCount": 2,
-   "priorCount": 6,
+   "priorCount": 5,
    "changes": [
     {
      "type": "SAME",
@@ -788,8 +788,8 @@
      "type": "FEWER",
      "category": "ir",
      "recent": 0,
-     "prior": 3,
-     "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 3건"
+     "prior": 2,
+     "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 2건"
     }
    ],
    "filings": [
@@ -1017,7 +1017,7 @@
    "filingCount": 28,
    "latestReceivedOn": "2026-12-22",
    "recentCount": 12,
-   "priorCount": 11,
+   "priorCount": 9,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -1044,8 +1044,8 @@
      "type": "FEWER",
      "category": "earnings",
      "recent": 0,
-     "prior": 2,
-     "text": "최근 30일에 실적 공시 공시 0건 — 그 이전 30일에는 2건"
+     "prior": 1,
+     "text": "최근 30일에 실적 공시 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "FEWER",
@@ -1062,11 +1062,11 @@
      "text": "주주총회·기준일 공시 1건 — 이전 30일 3건보다 줄었다"
     },
     {
-     "type": "FEWER",
+     "type": "SAME",
      "category": "ir",
      "recent": 1,
-     "prior": 2,
-     "text": "IR·설명회 공시 1건 — 이전 30일 2건보다 줄었다"
+     "prior": 1,
+     "text": "IR·설명회 공시 1건 (이전 30일과 같음)"
     },
     {
      "type": "NEW_CATEGORY",
@@ -1430,8 +1430,8 @@
    "name": "두산",
    "filingCount": 30,
    "latestReceivedOn": "2026-12-16",
-   "recentCount": 10,
-   "priorCount": 6,
+   "recentCount": 9,
+   "priorCount": 7,
    "changes": [
     {
      "type": "FEWER",
@@ -1497,11 +1497,11 @@
      "text": "기업집단 공시 공시 2건 — 이전 30일 1건보다 늘었다"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "other",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 기타 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 기타 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "CORRECTIONS",
@@ -1890,7 +1890,7 @@
    "filingCount": 50,
    "latestReceivedOn": "2026-12-24",
    "recentCount": 21,
-   "priorCount": 15,
+   "priorCount": 13,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -1910,8 +1910,8 @@
      "type": "MORE",
      "category": "contract",
      "recent": 7,
-     "prior": 3,
-     "text": "판매·공급계약 공시 7건 — 이전 30일 3건보다 늘었다"
+     "prior": 2,
+     "text": "판매·공급계약 공시 7건 — 이전 30일 2건보다 늘었다"
     },
     {
      "type": "FEWER",
@@ -1954,13 +1954,6 @@
      "recent": 0,
      "prior": 1,
      "text": "최근 30일에 풍문·조회공시 공시 0건 — 그 이전 30일에는 1건"
-    },
-    {
-     "type": "FEWER",
-     "category": "ir",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "SAME",
@@ -4220,7 +4213,7 @@
    "filingCount": 32,
    "latestReceivedOn": "2026-12-24",
    "recentCount": 16,
-   "priorCount": 3,
+   "priorCount": 2,
    "changes": [
     {
      "type": "MORE",
@@ -4228,13 +4221,6 @@
      "recent": 2,
      "prior": 1,
      "text": "유상·무상증자 공시 2건 — 이전 30일 1건보다 늘었다"
-    },
-    {
-     "type": "FEWER",
-     "category": "equity_linked_bond",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 전환사채 등 주식관련사채 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "FEWER",
@@ -5015,7 +5001,7 @@
    "filingCount": 60,
    "latestReceivedOn": "2026-12-24",
    "recentCount": 15,
-   "priorCount": 12,
+   "priorCount": 10,
    "changes": [
     {
      "type": "SAME",
@@ -5040,13 +5026,6 @@
     },
     {
      "type": "FEWER",
-     "category": "earnings",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 실적 공시 공시 0건 — 그 이전 30일에는 1건"
-    },
-    {
-     "type": "FEWER",
      "category": "periodic_report",
      "recent": 0,
      "prior": 1,
@@ -5067,11 +5046,11 @@
      "text": "투자·출자 공시 2건 — 이전 30일 1건보다 늘었다"
     },
     {
-     "type": "SAME",
+     "type": "NEW_CATEGORY",
      "category": "ir",
      "recent": 1,
-     "prior": 1,
-     "text": "IR·설명회 공시 1건 (이전 30일과 같음)"
+     "prior": 0,
+     "text": "최근 30일에 IR·설명회 공시 1건 — 그 이전 30일에는 0건"
     },
     {
      "type": "FEWER",
@@ -6333,8 +6312,8 @@
    "name": "현대건설",
    "filingCount": 79,
    "latestReceivedOn": "2026-12-24",
-   "recentCount": 25,
-   "priorCount": 19,
+   "recentCount": 24,
+   "priorCount": 20,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -6407,11 +6386,11 @@
      "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 5건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "MORE",
      "category": "group",
-     "recent": 4,
-     "prior": 0,
-     "text": "최근 30일에 기업집단 공시 공시 4건 — 그 이전 30일에는 0건"
+     "recent": 3,
+     "prior": 1,
+     "text": "기업집단 공시 공시 3건 — 이전 30일 1건보다 늘었다"
     },
     {
      "type": "MORE",
@@ -8927,8 +8906,8 @@
    "name": "유진투자증권",
    "filingCount": 172,
    "latestReceivedOn": "2026-12-24",
-   "recentCount": 66,
-   "priorCount": 34,
+   "recentCount": 62,
+   "priorCount": 37,
    "changes": [
     {
      "type": "FEWER",
@@ -8954,9 +8933,9 @@
     {
      "type": "MORE",
      "category": "securities_filing",
-     "recent": 61,
-     "prior": 32,
-     "text": "증권신고·발행 공시 61건 — 이전 30일 32건보다 늘었다"
+     "recent": 57,
+     "prior": 35,
+     "text": "증권신고·발행 공시 57건 — 이전 30일 35건보다 늘었다"
     },
     {
      "type": "NEW_CATEGORY",
@@ -9468,8 +9447,8 @@
    "name": "동국홀딩스",
    "filingCount": 21,
    "latestReceivedOn": "2026-12-16",
-   "recentCount": 4,
-   "priorCount": 5,
+   "recentCount": 3,
+   "priorCount": 6,
    "changes": [
     {
      "type": "FEWER",
@@ -9514,11 +9493,11 @@
      "text": "최근 30일에 채무보증·담보 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "group",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 기업집단 공시 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 기업집단 공시 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "NEW_CATEGORY",
@@ -10607,14 +10586,14 @@
    "filingCount": 23,
    "latestReceivedOn": "2026-12-22",
    "recentCount": 3,
-   "priorCount": 6,
+   "priorCount": 5,
    "changes": [
     {
      "type": "FEWER",
      "category": "contract",
      "recent": 0,
-     "prior": 2,
-     "text": "최근 30일에 판매·공급계약 공시 0건 — 그 이전 30일에는 2건"
+     "prior": 1,
+     "text": "최근 30일에 판매·공급계약 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "FEWER",
@@ -10937,7 +10916,7 @@
    "filingCount": 24,
    "latestReceivedOn": "2026-12-15",
    "recentCount": 8,
-   "priorCount": 9,
+   "priorCount": 8,
    "changes": [
     {
      "type": "FEWER",
@@ -10973,13 +10952,6 @@
      "recent": 1,
      "prior": 0,
      "text": "최근 30일에 주주총회·기준일 공시 1건 — 그 이전 30일에는 0건"
-    },
-    {
-     "type": "FEWER",
-     "category": "ir",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "SAME",
@@ -11295,7 +11267,7 @@
    "name": "현대차증권",
    "filingCount": 300,
    "latestReceivedOn": "2026-12-24",
-   "recentCount": 76,
+   "recentCount": 74,
    "priorCount": 61,
    "changes": [
     {
@@ -11329,9 +11301,9 @@
     {
      "type": "MORE",
      "category": "securities_filing",
-     "recent": 66,
+     "recent": 64,
      "prior": 58,
-     "text": "증권신고·발행 공시 66건 — 이전 30일 58건보다 늘었다"
+     "text": "증권신고·발행 공시 64건 — 이전 30일 58건보다 늘었다"
     },
     {
      "type": "NEW_CATEGORY",
@@ -11843,8 +11815,8 @@
    "name": "SK증권",
    "filingCount": 85,
    "latestReceivedOn": "2026-12-24",
-   "recentCount": 26,
-   "priorCount": 17,
+   "recentCount": 22,
+   "priorCount": 21,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -11861,11 +11833,11 @@
      "text": "최근 30일에 정기보고서 공시 0건 — 그 이전 30일에는 1건"
     },
     {
-     "type": "MORE",
+     "type": "SAME",
      "category": "securities_filing",
-     "recent": 24,
-     "prior": 16,
-     "text": "증권신고·발행 공시 24건 — 이전 30일 16건보다 늘었다"
+     "recent": 20,
+     "prior": 20,
+     "text": "증권신고·발행 공시 20건 (이전 30일과 같음)"
     },
     {
      "type": "NEW_CATEGORY",
@@ -13011,7 +12983,7 @@
    "filingCount": 6,
    "latestReceivedOn": "2026-12-16",
    "recentCount": 2,
-   "priorCount": 2,
+   "priorCount": 1,
    "changes": [
     {
      "type": "FEWER",
@@ -13028,11 +13000,11 @@
      "text": "최근 30일에 주주총회·기준일 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "SAME",
+     "type": "NEW_CATEGORY",
      "category": "other",
      "recent": 1,
-     "prior": 1,
-     "text": "기타 공시 1건 (이전 30일과 같음)"
+     "prior": 0,
+     "text": "최근 30일에 기타 공시 1건 — 그 이전 30일에는 0건"
     }
    ],
    "filings": [
@@ -13115,8 +13087,8 @@
    "name": "신영증권",
    "filingCount": 218,
    "latestReceivedOn": "2026-12-24",
-   "recentCount": 55,
-   "priorCount": 70,
+   "recentCount": 53,
+   "priorCount": 72,
    "changes": [
     {
      "type": "FEWER",
@@ -13128,9 +13100,9 @@
     {
      "type": "FEWER",
      "category": "securities_filing",
-     "recent": 55,
-     "prior": 69,
-     "text": "증권신고·발행 공시 55건 — 이전 30일 69건보다 줄었다"
+     "recent": 53,
+     "prior": 71,
+     "text": "증권신고·발행 공시 53건 — 이전 30일 71건보다 줄었다"
     }
    ],
    "filings": [
@@ -14529,8 +14501,8 @@
    "name": "코오롱",
    "filingCount": 59,
    "latestReceivedOn": "2026-12-23",
-   "recentCount": 23,
-   "priorCount": 11,
+   "recentCount": 21,
+   "priorCount": 13,
    "changes": [
     {
      "type": "FEWER",
@@ -14563,9 +14535,9 @@
     {
      "type": "MORE",
      "category": "contract",
-     "recent": 15,
-     "prior": 3,
-     "text": "판매·공급계약 공시 15건 — 이전 30일 3건보다 늘었다"
+     "recent": 14,
+     "prior": 4,
+     "text": "판매·공급계약 공시 14건 — 이전 30일 4건보다 늘었다"
     },
     {
      "type": "FEWER",
@@ -14589,11 +14561,11 @@
      "text": "투자·출자 공시 1건 (이전 30일과 같음)"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "MORE",
      "category": "group",
-     "recent": 3,
-     "prior": 0,
-     "text": "최근 30일에 기업집단 공시 공시 3건 — 그 이전 30일에는 0건"
+     "recent": 2,
+     "prior": 1,
+     "text": "기업집단 공시 공시 2건 — 이전 30일 1건보다 늘었다"
     },
     {
      "type": "FEWER",
@@ -14605,9 +14577,9 @@
     {
      "type": "CORRECTIONS",
      "category": null,
-     "recent": 14,
+     "recent": 13,
      "prior": null,
-     "text": "최근 30일 정정 공시 14건 — 정정 전후는 원문 비교로 확인"
+     "text": "최근 30일 정정 공시 13건 — 정정 전후는 원문 비교로 확인"
     }
    ],
    "filings": [
@@ -16302,29 +16274,29 @@
    "name": "KCC",
    "filingCount": 29,
    "latestReceivedOn": "2026-12-18",
-   "recentCount": 10,
-   "priorCount": 10,
+   "recentCount": 6,
+   "priorCount": 14,
    "changes": [
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "share_cancel",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 주식 소각 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 주식 소각 공시 0건 — 그 이전 30일에는 1건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "buyback",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 자기주식 취득·처분 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 자기주식 취득·처분 공시 0건 — 그 이전 30일에는 1건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "merger_split",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 합병·분할·양수도 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 합병·분할·양수도 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "SAME",
@@ -16376,18 +16348,18 @@
      "text": "최근 30일에 기업집단 공시 공시 2건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "MORE",
      "category": "other",
-     "recent": 3,
-     "prior": 0,
-     "text": "최근 30일에 기타 공시 3건 — 그 이전 30일에는 0건"
+     "recent": 2,
+     "prior": 1,
+     "text": "기타 공시 2건 — 이전 30일 1건보다 늘었다"
     },
     {
      "type": "CORRECTIONS",
      "category": null,
-     "recent": 2,
+     "recent": 1,
      "prior": null,
-     "text": "최근 30일 정정 공시 2건 — 정정 전후는 원문 비교로 확인"
+     "text": "최근 30일 정정 공시 1건 — 정정 전후는 원문 비교로 확인"
     }
    ],
    "filings": [
@@ -18785,8 +18757,8 @@
    "name": "코오롱글로벌",
    "filingCount": 53,
    "latestReceivedOn": "2026-12-23",
-   "recentCount": 24,
-   "priorCount": 11,
+   "recentCount": 23,
+   "priorCount": 12,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -18798,9 +18770,9 @@
     {
      "type": "MORE",
      "category": "contract",
-     "recent": 17,
-     "prior": 3,
-     "text": "판매·공급계약 공시 17건 — 이전 30일 3건보다 늘었다"
+     "recent": 16,
+     "prior": 4,
+     "text": "판매·공급계약 공시 16건 — 이전 30일 4건보다 늘었다"
     },
     {
      "type": "FEWER",
@@ -18847,9 +18819,9 @@
     {
      "type": "CORRECTIONS",
      "category": null,
-     "recent": 16,
+     "recent": 15,
      "prior": null,
-     "text": "최근 30일 정정 공시 16건 — 정정 전후는 원문 비교로 확인"
+     "text": "최근 30일 정정 공시 15건 — 정정 전후는 원문 비교로 확인"
     }
    ],
    "filings": [
@@ -19703,15 +19675,15 @@
    "name": "일신방직",
    "filingCount": 7,
    "latestReceivedOn": "2026-12-14",
-   "recentCount": 4,
-   "priorCount": 1,
+   "recentCount": 3,
+   "priorCount": 2,
    "changes": [
     {
-     "type": "NEW_CATEGORY",
+     "type": "SAME",
      "category": "major_shareholder",
-     "recent": 2,
-     "prior": 0,
-     "text": "최근 30일에 최대주주·대량보유 공시 2건 — 그 이전 30일에는 0건"
+     "recent": 1,
+     "prior": 1,
+     "text": "최대주주·대량보유 공시 1건 (이전 30일과 같음)"
     },
     {
      "type": "FEWER",
@@ -20142,8 +20114,8 @@
    "name": "태광산업",
    "filingCount": 18,
    "latestReceivedOn": "2026-12-22",
-   "recentCount": 7,
-   "priorCount": 4,
+   "recentCount": 5,
+   "priorCount": 6,
    "changes": [
     {
      "type": "FEWER",
@@ -20160,11 +20132,11 @@
      "text": "최근 30일에 주주총회·기준일 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "investment",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 투자·출자 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 투자·출자 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "NEW_CATEGORY",
@@ -20174,11 +20146,11 @@
      "text": "최근 30일에 풍문·조회공시 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "ir",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 IR·설명회 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "FEWER",
@@ -20193,13 +20165,6 @@
      "recent": 2,
      "prior": 0,
      "text": "최근 30일에 기타 공시 2건 — 그 이전 30일에는 0건"
-    },
-    {
-     "type": "CORRECTIONS",
-     "category": null,
-     "recent": 1,
-     "prior": null,
-     "text": "최근 30일 정정 공시 1건 — 정정 전후는 원문 비교로 확인"
     }
    ],
    "filings": [
@@ -20777,8 +20742,8 @@
    "name": "하림지주",
    "filingCount": 19,
    "latestReceivedOn": "2026-12-18",
-   "recentCount": 11,
-   "priorCount": 3,
+   "recentCount": 9,
+   "priorCount": 5,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -20816,18 +20781,18 @@
      "text": "최근 30일에 주주총회·기준일 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "MORE",
      "category": "investment",
-     "recent": 3,
-     "prior": 0,
-     "text": "최근 30일에 투자·출자 공시 3건 — 그 이전 30일에는 0건"
+     "recent": 2,
+     "prior": 1,
+     "text": "투자·출자 공시 2건 — 이전 30일 1건보다 늘었다"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "MORE",
      "category": "group",
-     "recent": 3,
-     "prior": 0,
-     "text": "최근 30일에 기업집단 공시 공시 3건 — 그 이전 30일에는 0건"
+     "recent": 2,
+     "prior": 1,
+     "text": "기업집단 공시 공시 2건 — 이전 30일 1건보다 늘었다"
     },
     {
      "type": "NEW_CATEGORY",
@@ -20835,13 +20800,6 @@
      "recent": 1,
      "prior": 0,
      "text": "최근 30일에 기타 공시 1건 — 그 이전 30일에는 0건"
-    },
-    {
-     "type": "CORRECTIONS",
-     "category": null,
-     "recent": 1,
-     "prior": null,
-     "text": "최근 30일 정정 공시 1건 — 정정 전후는 원문 비교로 확인"
     }
    ],
    "filings": [
@@ -21092,22 +21050,22 @@
    "name": "유안타증권",
    "filingCount": 200,
    "latestReceivedOn": "2026-12-24",
-   "recentCount": 67,
-   "priorCount": 64,
+   "recentCount": 65,
+   "priorCount": 61,
    "changes": [
     {
      "type": "FEWER",
      "category": "major_shareholder",
-     "recent": 10,
-     "prior": 19,
-     "text": "최대주주·대량보유 공시 10건 — 이전 30일 19건보다 줄었다"
+     "recent": 9,
+     "prior": 20,
+     "text": "최대주주·대량보유 공시 9건 — 이전 30일 20건보다 줄었다"
     },
     {
      "type": "FEWER",
      "category": "insider",
-     "recent": 5,
+     "recent": 4,
      "prior": 9,
-     "text": "임원·주요주주 거래 공시 5건 — 이전 30일 9건보다 줄었다"
+     "text": "임원·주요주주 거래 공시 4건 — 이전 30일 9건보다 줄었다"
     },
     {
      "type": "FEWER",
@@ -21127,8 +21085,8 @@
      "type": "MORE",
      "category": "securities_filing",
      "recent": 50,
-     "prior": 35,
-     "text": "증권신고·발행 공시 50건 — 이전 30일 35건보다 늘었다"
+     "prior": 31,
+     "text": "증권신고·발행 공시 50건 — 이전 30일 31건보다 늘었다"
     },
     {
      "type": "NEW_CATEGORY",
@@ -22203,8 +22161,8 @@
    "name": "한화투자증권",
    "filingCount": 562,
    "latestReceivedOn": "2026-12-24",
-   "recentCount": 150,
-   "priorCount": 142,
+   "recentCount": 142,
+   "priorCount": 148,
    "changes": [
     {
      "type": "SAME",
@@ -22228,11 +22186,11 @@
      "text": "최근 30일에 주주총회·기준일 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "MORE",
+     "type": "FEWER",
      "category": "securities_filing",
-     "recent": 146,
-     "prior": 138,
-     "text": "증권신고·발행 공시 146건 — 이전 30일 138건보다 늘었다"
+     "recent": 138,
+     "prior": 144,
+     "text": "증권신고·발행 공시 138건 — 이전 30일 144건보다 줄었다"
     },
     {
      "type": "NEW_CATEGORY",
@@ -22744,8 +22702,8 @@
    "name": "대신증권",
    "filingCount": 337,
    "latestReceivedOn": "2026-12-24",
-   "recentCount": 117,
-   "priorCount": 90,
+   "recentCount": 108,
+   "priorCount": 95,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -22771,9 +22729,9 @@
     {
      "type": "MORE",
      "category": "major_shareholder",
-     "recent": 8,
-     "prior": 5,
-     "text": "최대주주·대량보유 공시 8건 — 이전 30일 5건보다 늘었다"
+     "recent": 7,
+     "prior": 6,
+     "text": "최대주주·대량보유 공시 7건 — 이전 30일 6건보다 늘었다"
     },
     {
      "type": "FEWER",
@@ -22806,9 +22764,9 @@
     {
      "type": "MORE",
      "category": "securities_filing",
-     "recent": 104,
-     "prior": 75,
-     "text": "증권신고·발행 공시 104건 — 이전 30일 75건보다 늘었다"
+     "recent": 96,
+     "prior": 79,
+     "text": "증권신고·발행 공시 96건 — 이전 30일 79건보다 늘었다"
     },
     {
      "type": "FEWER",
@@ -27877,7 +27835,7 @@
    "name": "효성",
    "filingCount": 34,
    "latestReceivedOn": "2026-12-22",
-   "recentCount": 8,
+   "recentCount": 7,
    "priorCount": 15,
    "changes": [
     {
@@ -27895,11 +27853,11 @@
      "text": "최근 30일에 임원·주요주주 거래 공시 0건 — 그 이전 30일에는 1건"
     },
     {
-     "type": "FEWER",
+     "type": "SAME",
      "category": "contract",
      "recent": 2,
-     "prior": 3,
-     "text": "판매·공급계약 공시 2건 — 이전 30일 3건보다 줄었다"
+     "prior": 2,
+     "text": "판매·공급계약 공시 2건 (이전 30일과 같음)"
     },
     {
      "type": "FEWER",
@@ -27939,9 +27897,9 @@
     {
      "type": "FEWER",
      "category": "group",
-     "recent": 1,
-     "prior": 4,
-     "text": "기업집단 공시 공시 1건 — 이전 30일 4건보다 줄었다"
+     "recent": 0,
+     "prior": 5,
+     "text": "최근 30일에 기업집단 공시 공시 0건 — 그 이전 30일에는 5건"
     },
     {
      "type": "FEWER",
@@ -28496,15 +28454,15 @@
    "name": "롯데지주",
    "filingCount": 36,
    "latestReceivedOn": "2026-12-21",
-   "recentCount": 11,
-   "priorCount": 7,
+   "recentCount": 9,
+   "priorCount": 9,
    "changes": [
     {
-     "type": "MORE",
+     "type": "FEWER",
      "category": "major_shareholder",
-     "recent": 3,
-     "prior": 2,
-     "text": "최대주주·대량보유 공시 3건 — 이전 30일 2건보다 늘었다"
+     "recent": 2,
+     "prior": 3,
+     "text": "최대주주·대량보유 공시 2건 — 이전 30일 3건보다 줄었다"
     },
     {
      "type": "NEW_CATEGORY",
@@ -28549,11 +28507,11 @@
      "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 1건"
     },
     {
-     "type": "MORE",
+     "type": "FEWER",
      "category": "group",
-     "recent": 2,
-     "prior": 1,
-     "text": "기업집단 공시 공시 2건 — 이전 30일 1건보다 늘었다"
+     "recent": 1,
+     "prior": 2,
+     "text": "기업집단 공시 공시 1건 — 이전 30일 2건보다 줄었다"
     },
     {
      "type": "SAME",
@@ -31366,8 +31324,8 @@
    "name": "현대지에프홀딩스",
    "filingCount": 41,
    "latestReceivedOn": "2026-12-24",
-   "recentCount": 10,
-   "priorCount": 11,
+   "recentCount": 9,
+   "priorCount": 12,
    "changes": [
     {
      "type": "FEWER",
@@ -31419,11 +31377,11 @@
      "text": "최근 30일에 주주총회·기준일 공시 2건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "MORE",
+     "type": "FEWER",
      "category": "investment",
-     "recent": 2,
-     "prior": 1,
-     "text": "투자·출자 공시 2건 — 이전 30일 1건보다 늘었다"
+     "recent": 1,
+     "prior": 2,
+     "text": "투자·출자 공시 1건 — 이전 30일 2건보다 줄었다"
     },
     {
      "type": "FEWER",
@@ -31449,9 +31407,9 @@
     {
      "type": "CORRECTIONS",
      "category": null,
-     "recent": 3,
+     "recent": 2,
      "prior": null,
-     "text": "최근 30일 정정 공시 3건 — 정정 전후는 원문 비교로 확인"
+     "text": "최근 30일 정정 공시 2건 — 정정 전후는 원문 비교로 확인"
     }
    ],
    "filings": [
@@ -33392,7 +33350,7 @@
    "filingCount": 36,
    "latestReceivedOn": "2026-12-24",
    "recentCount": 14,
-   "priorCount": 11,
+   "priorCount": 9,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -33405,8 +33363,8 @@
      "type": "FEWER",
      "category": "major_shareholder",
      "recent": 2,
-     "prior": 6,
-     "text": "최대주주·대량보유 공시 2건 — 이전 30일 6건보다 줄었다"
+     "prior": 4,
+     "text": "최대주주·대량보유 공시 2건 — 이전 30일 4건보다 줄었다"
     },
     {
      "type": "NEW_CATEGORY",
@@ -34010,8 +33968,8 @@
    "name": "대한해운",
    "filingCount": 19,
    "latestReceivedOn": "2026-12-11",
-   "recentCount": 4,
-   "priorCount": 8,
+   "recentCount": 3,
+   "priorCount": 9,
    "changes": [
     {
      "type": "FEWER",
@@ -34049,11 +34007,11 @@
      "text": "IR·설명회 공시 1건 (이전 30일과 같음)"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "group",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 기업집단 공시 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 기업집단 공시 공시 0건 — 그 이전 30일에는 1건"
     }
    ],
    "filings": [
@@ -34292,8 +34250,8 @@
    "name": "삼성전자",
    "filingCount": 160,
    "latestReceivedOn": "2026-12-18",
-   "recentCount": 90,
-   "priorCount": 40,
+   "recentCount": 89,
+   "priorCount": 41,
    "changes": [
     {
      "type": "FEWER",
@@ -34326,9 +34284,9 @@
     {
      "type": "MORE",
      "category": "insider",
-     "recent": 74,
-     "prior": 17,
-     "text": "임원·주요주주 거래 공시 74건 — 이전 30일 17건보다 늘었다"
+     "recent": 73,
+     "prior": 18,
+     "text": "임원·주요주주 거래 공시 73건 — 이전 30일 18건보다 늘었다"
     },
     {
      "type": "FEWER",
@@ -34877,7 +34835,7 @@
    "filingCount": 472,
    "latestReceivedOn": "2026-12-24",
    "recentCount": 102,
-   "priorCount": 146,
+   "priorCount": 145,
    "changes": [
     {
      "type": "SAME",
@@ -34911,8 +34869,8 @@
      "type": "FEWER",
      "category": "securities_filing",
      "recent": 92,
-     "prior": 133,
-     "text": "증권신고·발행 공시 92건 — 이전 30일 133건보다 줄었다"
+     "prior": 132,
+     "text": "증권신고·발행 공시 92건 — 이전 30일 132건보다 줄었다"
     },
     {
      "type": "FEWER",
@@ -37767,8 +37725,8 @@
    "name": "GS건설",
    "filingCount": 49,
    "latestReceivedOn": "2026-12-24",
-   "recentCount": 18,
-   "priorCount": 14,
+   "recentCount": 17,
+   "priorCount": 15,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -37813,11 +37771,11 @@
      "text": "최근 30일에 투자·출자 공시 0건 — 그 이전 30일에는 1건"
     },
     {
-     "type": "SAME",
+     "type": "FEWER",
      "category": "guarantee",
-     "recent": 1,
-     "prior": 1,
-     "text": "채무보증·담보 공시 1건 (이전 30일과 같음)"
+     "recent": 0,
+     "prior": 2,
+     "text": "최근 30일에 채무보증·담보 공시 0건 — 그 이전 30일에는 2건"
     },
     {
      "type": "FEWER",
@@ -37843,9 +37801,9 @@
     {
      "type": "CORRECTIONS",
      "category": null,
-     "recent": 3,
+     "recent": 2,
      "prior": null,
-     "text": "최근 30일 정정 공시 3건 — 정정 전후는 원문 비교로 확인"
+     "text": "최근 30일 정정 공시 2건 — 정정 전후는 원문 비교로 확인"
     }
    ],
    "filings": [
@@ -38394,15 +38352,15 @@
    "name": "삼성SDI",
    "filingCount": 22,
    "latestReceivedOn": "2026-12-08",
-   "recentCount": 7,
-   "priorCount": 7,
+   "recentCount": 5,
+   "priorCount": 9,
    "changes": [
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "share_cancel",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 주식 소각 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 주식 소각 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "SAME",
@@ -38414,9 +38372,9 @@
     {
      "type": "MORE",
      "category": "insider",
-     "recent": 4,
-     "prior": 1,
-     "text": "임원·주요주주 거래 공시 4건 — 이전 30일 1건보다 늘었다"
+     "recent": 3,
+     "prior": 2,
+     "text": "임원·주요주주 거래 공시 3건 — 이전 30일 2건보다 늘었다"
     },
     {
      "type": "FEWER",
@@ -38901,8 +38859,8 @@
    "name": "서부T&D",
    "filingCount": 25,
    "latestReceivedOn": "2026-12-22",
-   "recentCount": 10,
-   "priorCount": 7,
+   "recentCount": 8,
+   "priorCount": 9,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -38921,9 +38879,9 @@
     {
      "type": "FEWER",
      "category": "insider",
-     "recent": 2,
-     "prior": 3,
-     "text": "임원·주요주주 거래 공시 2건 — 이전 30일 3건보다 줄었다"
+     "recent": 0,
+     "prior": 5,
+     "text": "최근 30일에 임원·주요주주 거래 공시 0건 — 그 이전 30일에는 5건"
     },
     {
      "type": "FEWER",
@@ -39284,7 +39242,7 @@
    "name": "미래에셋증권",
    "filingCount": 424,
    "latestReceivedOn": "2026-12-24",
-   "recentCount": 110,
+   "recentCount": 108,
    "priorCount": 95,
    "changes": [
     {
@@ -39332,9 +39290,9 @@
     {
      "type": "MORE",
      "category": "securities_filing",
-     "recent": 96,
+     "recent": 94,
      "prior": 73,
-     "text": "증권신고·발행 공시 96건 — 이전 30일 73건보다 늘었다"
+     "text": "증권신고·발행 공시 94건 — 이전 30일 73건보다 늘었다"
     },
     {
      "type": "FEWER",
@@ -40087,8 +40045,8 @@
    "name": "오뚜기",
    "filingCount": 13,
    "latestReceivedOn": "2026-12-23",
-   "recentCount": 10,
-   "priorCount": 2,
+   "recentCount": 9,
+   "priorCount": 3,
    "changes": [
     {
      "type": "FEWER",
@@ -40105,11 +40063,11 @@
      "text": "최근 30일에 배당 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "MORE",
      "category": "major_shareholder",
-     "recent": 9,
-     "prior": 0,
-     "text": "최근 30일에 최대주주·대량보유 공시 9건 — 그 이전 30일에는 0건"
+     "recent": 8,
+     "prior": 1,
+     "text": "최대주주·대량보유 공시 8건 — 이전 30일 1건보다 늘었다"
     },
     {
      "type": "FEWER",
@@ -40283,8 +40241,8 @@
    "name": "DN오토모티브",
    "filingCount": 10,
    "latestReceivedOn": "2026-12-21",
-   "recentCount": 5,
-   "priorCount": 2,
+   "recentCount": 4,
+   "priorCount": 3,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -40322,11 +40280,11 @@
      "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 1건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "group",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 기업집단 공시 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 기업집단 공시 공시 0건 — 그 이전 30일에는 1건"
     }
    ],
    "filings": [
@@ -40817,14 +40775,14 @@
    "filingCount": 10,
    "latestReceivedOn": "2026-12-16",
    "recentCount": 1,
-   "priorCount": 5,
+   "priorCount": 4,
    "changes": [
     {
      "type": "FEWER",
      "category": "capital_increase",
      "recent": 0,
-     "prior": 2,
-     "text": "최근 30일에 유상·무상증자 공시 0건 — 그 이전 30일에는 2건"
+     "prior": 1,
+     "text": "최근 30일에 유상·무상증자 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "FEWER",
@@ -41498,8 +41456,8 @@
    "name": "율촌화학",
    "filingCount": 12,
    "latestReceivedOn": "2026-12-16",
-   "recentCount": 2,
-   "priorCount": 6,
+   "recentCount": 1,
+   "priorCount": 7,
    "changes": [
     {
      "type": "FEWER",
@@ -41523,11 +41481,11 @@
      "text": "최근 30일에 주주총회·기준일 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "group",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 기업집단 공시 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 기업집단 공시 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "FEWER",
@@ -41979,14 +41937,14 @@
    "filingCount": 42,
    "latestReceivedOn": "2026-12-24",
    "recentCount": 11,
-   "priorCount": 15,
+   "priorCount": 12,
    "changes": [
     {
      "type": "FEWER",
      "category": "share_cancel",
      "recent": 0,
-     "prior": 3,
-     "text": "최근 30일에 주식 소각 공시 0건 — 그 이전 30일에는 3건"
+     "prior": 1,
+     "text": "최근 30일에 주식 소각 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "FEWER",
@@ -42001,13 +41959,6 @@
      "recent": 3,
      "prior": 3,
      "text": "임원·주요주주 거래 공시 3건 (이전 30일과 같음)"
-    },
-    {
-     "type": "FEWER",
-     "category": "earnings",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 실적 공시 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "FEWER",
@@ -42951,8 +42902,8 @@
    "name": "SIMPAC",
    "filingCount": 27,
    "latestReceivedOn": "2026-12-23",
-   "recentCount": 14,
-   "priorCount": 8,
+   "recentCount": 12,
+   "priorCount": 10,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -42976,11 +42927,11 @@
      "text": "최근 30일에 최대주주·대량보유 공시 2건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "MORE",
+     "type": "FEWER",
      "category": "insider",
-     "recent": 5,
-     "prior": 4,
-     "text": "임원·주요주주 거래 공시 5건 — 이전 30일 4건보다 늘었다"
+     "recent": 4,
+     "prior": 5,
+     "text": "임원·주요주주 거래 공시 4건 — 이전 30일 5건보다 줄었다"
     },
     {
      "type": "FEWER",
@@ -42990,11 +42941,11 @@
      "text": "최근 30일에 정기보고서 공시 0건 — 그 이전 30일에는 1건"
     },
     {
-     "type": "MORE",
+     "type": "FEWER",
      "category": "shareholder_meeting",
-     "recent": 3,
-     "prior": 2,
-     "text": "주주총회·기준일 공시 3건 — 이전 30일 2건보다 늘었다"
+     "recent": 2,
+     "prior": 3,
+     "text": "주주총회·기준일 공시 2건 — 이전 30일 3건보다 줄었다"
     },
     {
      "type": "FEWER",
@@ -43621,7 +43572,7 @@
    "filingCount": 44,
    "latestReceivedOn": "2026-12-24",
    "recentCount": 22,
-   "priorCount": 9,
+   "priorCount": 8,
    "changes": [
     {
      "type": "MORE",
@@ -43634,8 +43585,8 @@
      "type": "MORE",
      "category": "contract",
      "recent": 9,
-     "prior": 2,
-     "text": "판매·공급계약 공시 9건 — 이전 30일 2건보다 늘었다"
+     "prior": 1,
+     "text": "판매·공급계약 공시 9건 — 이전 30일 1건보다 늘었다"
     },
     {
      "type": "SAME",
@@ -44404,8 +44355,8 @@
    "name": "HD한국조선해양",
    "filingCount": 59,
    "latestReceivedOn": "2026-12-24",
-   "recentCount": 12,
-   "priorCount": 21,
+   "recentCount": 11,
+   "priorCount": 22,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -44464,11 +44415,11 @@
      "text": "최근 30일에 풍문·조회공시 공시 0건 — 그 이전 30일에는 1건"
     },
     {
-     "type": "MORE",
+     "type": "FEWER",
      "category": "group",
-     "recent": 2,
-     "prior": 1,
-     "text": "기업집단 공시 공시 2건 — 이전 30일 1건보다 늘었다"
+     "recent": 1,
+     "prior": 2,
+     "text": "기업집단 공시 공시 1건 — 이전 30일 2건보다 줄었다"
     },
     {
      "type": "NEW_CATEGORY",
@@ -45685,7 +45636,7 @@
    "filingCount": 9,
    "latestReceivedOn": "2026-12-15",
    "recentCount": 2,
-   "priorCount": 4,
+   "priorCount": 3,
    "changes": [
     {
      "type": "FEWER",
@@ -45714,13 +45665,6 @@
      "recent": 1,
      "prior": 0,
      "text": "최근 30일에 주주총회·기준일 공시 1건 — 그 이전 30일에는 0건"
-    },
-    {
-     "type": "FEWER",
-     "category": "other",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 기타 공시 0건 — 그 이전 30일에는 1건"
     }
    ],
    "filings": [
@@ -46182,8 +46126,8 @@
    "name": "LS일렉트릭",
    "filingCount": 27,
    "latestReceivedOn": "2026-12-23",
-   "recentCount": 6,
-   "priorCount": 6,
+   "recentCount": 5,
+   "priorCount": 7,
    "changes": [
     {
      "type": "FEWER",
@@ -46235,11 +46179,11 @@
      "text": "최근 30일에 투자·출자 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "group",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 기업집단 공시 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 기업집단 공시 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "FEWER",
@@ -47177,7 +47121,7 @@
    "filingCount": 32,
    "latestReceivedOn": "2026-12-15",
    "recentCount": 14,
-   "priorCount": 8,
+   "priorCount": 7,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -47194,11 +47138,11 @@
      "text": "최대주주·대량보유 공시 1건 — 이전 30일 2건보다 줄었다"
     },
     {
-     "type": "SAME",
+     "type": "MORE",
      "category": "insider",
      "recent": 2,
-     "prior": 2,
-     "text": "임원·주요주주 거래 공시 2건 (이전 30일과 같음)"
+     "prior": 1,
+     "text": "임원·주요주주 거래 공시 2건 — 이전 30일 1건보다 늘었다"
     },
     {
      "type": "MORE",
@@ -47635,15 +47579,15 @@
    "name": "대한광통신",
    "filingCount": 14,
    "latestReceivedOn": "2026-12-15",
-   "recentCount": 2,
-   "priorCount": 6,
+   "recentCount": 1,
+   "priorCount": 7,
    "changes": [
     {
      "type": "FEWER",
      "category": "merger_split",
-     "recent": 1,
-     "prior": 3,
-     "text": "합병·분할·양수도 공시 1건 — 이전 30일 3건보다 줄었다"
+     "recent": 0,
+     "prior": 4,
+     "text": "최근 30일에 합병·분할·양수도 공시 0건 — 그 이전 30일에는 4건"
     },
     {
      "type": "FEWER",
@@ -47665,13 +47609,6 @@
      "recent": 0,
      "prior": 1,
      "text": "최근 30일에 기타 공시 0건 — 그 이전 30일에는 1건"
-    },
-    {
-     "type": "CORRECTIONS",
-     "category": null,
-     "recent": 1,
-     "prior": null,
-     "text": "최근 30일 정정 공시 1건 — 정정 전후는 원문 비교로 확인"
     }
    ],
    "filings": [
@@ -47994,8 +47931,8 @@
    "name": "아이에스동서",
    "filingCount": 33,
    "latestReceivedOn": "2026-12-23",
-   "recentCount": 8,
-   "priorCount": 7,
+   "recentCount": 7,
+   "priorCount": 8,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -48033,11 +47970,11 @@
      "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 2건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "group",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 기업집단 공시 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 기업집단 공시 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "MORE",
@@ -48807,7 +48744,7 @@
    "filingCount": 21,
    "latestReceivedOn": "2026-12-16",
    "recentCount": 5,
-   "priorCount": 12,
+   "priorCount": 11,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -48829,13 +48766,6 @@
      "recent": 0,
      "prior": 3,
      "text": "최근 30일에 임원·주요주주 거래 공시 0건 — 그 이전 30일에는 3건"
-    },
-    {
-     "type": "FEWER",
-     "category": "earnings",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 실적 공시 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "FEWER",
@@ -49797,7 +49727,7 @@
    "filingCount": 26,
    "latestReceivedOn": "2026-12-21",
    "recentCount": 10,
-   "priorCount": 7,
+   "priorCount": 5,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -49814,11 +49744,11 @@
      "text": "최근 30일에 합병·분할·양수도 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "FEWER",
+     "type": "SAME",
      "category": "earnings",
      "recent": 1,
-     "prior": 2,
-     "text": "실적 공시 공시 1건 — 이전 30일 2건보다 줄었다"
+     "prior": 1,
+     "text": "실적 공시 공시 1건 (이전 30일과 같음)"
     },
     {
      "type": "FEWER",
@@ -49833,13 +49763,6 @@
      "recent": 3,
      "prior": 1,
      "text": "주주총회·기준일 공시 3건 — 이전 30일 1건보다 늘었다"
-    },
-    {
-     "type": "FEWER",
-     "category": "ir",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "NEW_CATEGORY",
@@ -50949,8 +50872,8 @@
    "name": "SKC",
    "filingCount": 32,
    "latestReceivedOn": "2026-12-10",
-   "recentCount": 2,
-   "priorCount": 4,
+   "recentCount": 1,
+   "priorCount": 5,
    "changes": [
     {
      "type": "SAME",
@@ -50981,11 +50904,11 @@
      "text": "최근 30일에 풍문·조회공시 공시 0건 — 그 이전 30일에는 1건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "group",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 기업집단 공시 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 기업집단 공시 공시 0건 — 그 이전 30일에는 1건"
     }
    ],
    "filings": [
@@ -51949,8 +51872,8 @@
    "name": "현대모비스",
    "filingCount": 41,
    "latestReceivedOn": "2026-12-21",
-   "recentCount": 12,
-   "priorCount": 15,
+   "recentCount": 9,
+   "priorCount": 18,
    "changes": [
     {
      "type": "MORE",
@@ -51988,11 +51911,11 @@
      "text": "최근 30일에 정기보고서 공시 0건 — 그 이전 30일에는 1건"
     },
     {
-     "type": "MORE",
+     "type": "FEWER",
      "category": "shareholder_meeting",
-     "recent": 3,
-     "prior": 2,
-     "text": "주주총회·기준일 공시 3건 — 이전 30일 2건보다 늘었다"
+     "recent": 1,
+     "prior": 4,
+     "text": "주주총회·기준일 공시 1건 — 이전 30일 4건보다 줄었다"
     },
     {
      "type": "FEWER",
@@ -52011,9 +51934,9 @@
     {
      "type": "FEWER",
      "category": "other",
-     "recent": 1,
-     "prior": 3,
-     "text": "기타 공시 1건 — 이전 30일 3건보다 줄었다"
+     "recent": 0,
+     "prior": 4,
+     "text": "최근 30일에 기타 공시 0건 — 그 이전 30일에는 4건"
     },
     {
      "type": "CORRECTIONS",
@@ -53100,7 +53023,7 @@
    "filingCount": 44,
    "latestReceivedOn": "2026-12-24",
    "recentCount": 14,
-   "priorCount": 10,
+   "priorCount": 9,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -53120,8 +53043,8 @@
      "type": "FEWER",
      "category": "earnings",
      "recent": 0,
-     "prior": 2,
-     "text": "최근 30일에 실적 공시 공시 0건 — 그 이전 30일에는 2건"
+     "prior": 1,
+     "text": "최근 30일에 실적 공시 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "FEWER",
@@ -54838,8 +54761,8 @@
    "name": "INVENI",
    "filingCount": 45,
    "latestReceivedOn": "2026-12-21",
-   "recentCount": 9,
-   "priorCount": 22,
+   "recentCount": 8,
+   "priorCount": 23,
    "changes": [
     {
      "type": "FEWER",
@@ -54870,11 +54793,11 @@
      "text": "최근 30일에 주주총회·기준일 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "group",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 기업집단 공시 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 기업집단 공시 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "SAME",
@@ -56188,7 +56111,7 @@
    "filingCount": 53,
    "latestReceivedOn": "2026-12-15",
    "recentCount": 9,
-   "priorCount": 8,
+   "priorCount": 7,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -56245,13 +56168,6 @@
      "recent": 0,
      "prior": 1,
      "text": "최근 30일에 채무보증·담보 공시 0건 — 그 이전 30일에는 1건"
-    },
-    {
-     "type": "FEWER",
-     "category": "ir",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "NEW_CATEGORY",
@@ -56884,8 +56800,8 @@
    "name": "DB증권",
    "filingCount": 370,
    "latestReceivedOn": "2026-12-24",
-   "recentCount": 97,
-   "priorCount": 61,
+   "recentCount": 91,
+   "priorCount": 66,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -56905,8 +56821,8 @@
      "type": "FEWER",
      "category": "insider",
      "recent": 5,
-     "prior": 10,
-     "text": "임원·주요주주 거래 공시 5건 — 이전 30일 10건보다 줄었다"
+     "prior": 9,
+     "text": "임원·주요주주 거래 공시 5건 — 이전 30일 9건보다 줄었다"
     },
     {
      "type": "FEWER",
@@ -56925,9 +56841,9 @@
     {
      "type": "MORE",
      "category": "securities_filing",
-     "recent": 84,
-     "prior": 46,
-     "text": "증권신고·발행 공시 84건 — 이전 30일 46건보다 늘었다"
+     "recent": 78,
+     "prior": 52,
+     "text": "증권신고·발행 공시 78건 — 이전 30일 52건보다 늘었다"
     },
     {
      "type": "FEWER",
@@ -58759,8 +58675,8 @@
    "name": "E1",
    "filingCount": 9,
    "latestReceivedOn": "2026-12-10",
-   "recentCount": 2,
-   "priorCount": 3,
+   "recentCount": 1,
+   "priorCount": 4,
    "changes": [
     {
      "type": "FEWER",
@@ -58784,11 +58700,11 @@
      "text": "최근 30일에 주주총회·기준일 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "group",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 기업집단 공시 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 기업집단 공시 공시 0건 — 그 이전 30일에는 1건"
     }
    ],
    "filings": [
@@ -59488,7 +59404,7 @@
    "filingCount": 26,
    "latestReceivedOn": "2026-12-16",
    "recentCount": 10,
-   "priorCount": 6,
+   "priorCount": 4,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -59536,8 +59452,8 @@
      "type": "FEWER",
      "category": "ir",
      "recent": 0,
-     "prior": 3,
-     "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 3건"
+     "prior": 1,
+     "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "MORE",
@@ -60962,15 +60878,15 @@
    "name": "와이지-원",
    "filingCount": 26,
    "latestReceivedOn": "2026-12-22",
-   "recentCount": 12,
-   "priorCount": 11,
+   "recentCount": 11,
+   "priorCount": 12,
    "changes": [
     {
-     "type": "MORE",
+     "type": "SAME",
      "category": "major_shareholder",
-     "recent": 5,
-     "prior": 3,
-     "text": "최대주주·대량보유 공시 5건 — 이전 30일 3건보다 늘었다"
+     "recent": 4,
+     "prior": 4,
+     "text": "최대주주·대량보유 공시 4건 (이전 30일과 같음)"
     },
     {
      "type": "SAME",
@@ -62476,8 +62392,8 @@
    "name": "코웨이",
    "filingCount": 36,
    "latestReceivedOn": "2026-12-10",
-   "recentCount": 11,
-   "priorCount": 12,
+   "recentCount": 9,
+   "priorCount": 14,
    "changes": [
     {
      "type": "FEWER",
@@ -62496,16 +62412,16 @@
     {
      "type": "MORE",
      "category": "major_shareholder",
-     "recent": 4,
-     "prior": 1,
-     "text": "최대주주·대량보유 공시 4건 — 이전 30일 1건보다 늘었다"
+     "recent": 3,
+     "prior": 2,
+     "text": "최대주주·대량보유 공시 3건 — 이전 30일 2건보다 늘었다"
     },
     {
-     "type": "MORE",
+     "type": "SAME",
      "category": "insider",
-     "recent": 3,
-     "prior": 1,
-     "text": "임원·주요주주 거래 공시 3건 — 이전 30일 1건보다 늘었다"
+     "recent": 2,
+     "prior": 2,
+     "text": "임원·주요주주 거래 공시 2건 (이전 30일과 같음)"
     },
     {
      "type": "FEWER",
@@ -64368,8 +64284,8 @@
    "name": "콜마홀딩스",
    "filingCount": 19,
    "latestReceivedOn": "2026-12-21",
-   "recentCount": 7,
-   "priorCount": 7,
+   "recentCount": 6,
+   "priorCount": 8,
    "changes": [
     {
      "type": "FEWER",
@@ -64379,11 +64295,11 @@
      "text": "최근 30일에 합병·분할·양수도 공시 0건 — 그 이전 30일에는 1건"
     },
     {
-     "type": "MORE",
+     "type": "FEWER",
      "category": "major_shareholder",
-     "recent": 3,
-     "prior": 2,
-     "text": "최대주주·대량보유 공시 3건 — 이전 30일 2건보다 늘었다"
+     "recent": 2,
+     "prior": 3,
+     "text": "최대주주·대량보유 공시 2건 — 이전 30일 3건보다 줄었다"
     },
     {
      "type": "FEWER",
@@ -64739,8 +64655,8 @@
    "name": "남해화학",
    "filingCount": 9,
    "latestReceivedOn": "2026-11-26",
-   "recentCount": 3,
-   "priorCount": 1,
+   "recentCount": 0,
+   "priorCount": 4,
    "changes": [
     {
      "type": "FEWER",
@@ -64750,18 +64666,18 @@
      "text": "최근 30일에 정기보고서 공시 0건 — 그 이전 30일에는 1건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "group",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 기업집단 공시 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 기업집단 공시 공시 0건 — 그 이전 30일에는 1건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "other",
-     "recent": 2,
-     "prior": 0,
-     "text": "최근 30일에 기타 공시 2건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 2,
+     "text": "최근 30일에 기타 공시 0건 — 그 이전 30일에는 2건"
     }
    ],
    "filings": [
@@ -64881,15 +64797,8 @@
    "filingCount": 9,
    "latestReceivedOn": "2026-12-15",
    "recentCount": 4,
-   "priorCount": 2,
+   "priorCount": 1,
    "changes": [
-    {
-     "type": "FEWER",
-     "category": "major_shareholder",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 최대주주·대량보유 공시 0건 — 그 이전 30일에는 1건"
-    },
     {
      "type": "SAME",
      "category": "periodic_report",
@@ -65501,8 +65410,8 @@
    "name": "삼성E&A",
    "filingCount": 43,
    "latestReceivedOn": "2026-12-16",
-   "recentCount": 13,
-   "priorCount": 12,
+   "recentCount": 12,
+   "priorCount": 13,
    "changes": [
     {
      "type": "SAME",
@@ -65512,11 +65421,11 @@
      "text": "최대주주·대량보유 공시 1건 (이전 30일과 같음)"
     },
     {
-     "type": "MORE",
+     "type": "FEWER",
      "category": "insider",
-     "recent": 3,
-     "prior": 2,
-     "text": "임원·주요주주 거래 공시 3건 — 이전 30일 2건보다 늘었다"
+     "recent": 2,
+     "prior": 3,
+     "text": "임원·주요주주 거래 공시 2건 — 이전 30일 3건보다 줄었다"
     },
     {
      "type": "MORE",
@@ -67456,8 +67365,8 @@
    "name": "삼성카드",
    "filingCount": 56,
    "latestReceivedOn": "2026-12-24",
-   "recentCount": 22,
-   "priorCount": 7,
+   "recentCount": 21,
+   "priorCount": 4,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -67472,13 +67381,6 @@
      "recent": 2,
      "prior": 0,
      "text": "최근 30일에 최대주주·대량보유 공시 2건 — 그 이전 30일에는 0건"
-    },
-    {
-     "type": "FEWER",
-     "category": "earnings",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 실적 공시 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "FEWER",
@@ -67498,8 +67400,8 @@
      "type": "MORE",
      "category": "securities_filing",
      "recent": 9,
-     "prior": 4,
-     "text": "증권신고·발행 공시 9건 — 이전 30일 4건보다 늘었다"
+     "prior": 2,
+     "text": "증권신고·발행 공시 9건 — 이전 30일 2건보다 늘었다"
     },
     {
      "type": "NEW_CATEGORY",
@@ -67509,18 +67411,18 @@
      "text": "최근 30일에 풍문·조회공시 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "MORE",
+     "type": "NEW_CATEGORY",
      "category": "group",
      "recent": 7,
-     "prior": 1,
-     "text": "기업집단 공시 공시 7건 — 이전 30일 1건보다 늘었다"
+     "prior": 0,
+     "text": "최근 30일에 기업집단 공시 공시 7건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "other",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 기타 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 기타 공시 0건 — 그 이전 30일에는 1건"
     }
    ],
    "filings": [
@@ -68516,8 +68418,8 @@
    "name": "KT",
    "filingCount": 50,
    "latestReceivedOn": "2026-12-16",
-   "recentCount": 34,
-   "priorCount": 8,
+   "recentCount": 32,
+   "priorCount": 9,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -68576,25 +68478,18 @@
      "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 1건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "group",
-     "recent": 2,
-     "prior": 0,
-     "text": "최근 30일에 기업집단 공시 공시 2건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 2,
+     "text": "최근 30일에 기업집단 공시 공시 0건 — 그 이전 30일에는 2건"
     },
     {
      "type": "FEWER",
      "category": "other",
      "recent": 0,
-     "prior": 2,
-     "text": "최근 30일에 기타 공시 0건 — 그 이전 30일에는 2건"
-    },
-    {
-     "type": "CORRECTIONS",
-     "category": null,
-     "recent": 1,
-     "prior": null,
-     "text": "최근 30일 정정 공시 1건 — 정정 전후는 원문 비교로 확인"
+     "prior": 1,
+     "text": "최근 30일에 기타 공시 0건 — 그 이전 30일에는 1건"
     }
    ],
    "filings": [
@@ -69728,8 +69623,8 @@
    "name": "교보증권",
    "filingCount": 709,
    "latestReceivedOn": "2026-12-24",
-   "recentCount": 163,
-   "priorCount": 154,
+   "recentCount": 159,
+   "priorCount": 152,
    "changes": [
     {
      "type": "FEWER",
@@ -69748,9 +69643,9 @@
     {
      "type": "MORE",
      "category": "securities_filing",
-     "recent": 159,
-     "prior": 153,
-     "text": "증권신고·발행 공시 159건 — 이전 30일 153건보다 늘었다"
+     "recent": 155,
+     "prior": 151,
+     "text": "증권신고·발행 공시 155건 — 이전 30일 151건보다 늘었다"
     },
     {
      "type": "NEW_CATEGORY",
@@ -71938,8 +71833,8 @@
    "name": "LG유플러스",
    "filingCount": 28,
    "latestReceivedOn": "2026-12-15",
-   "recentCount": 5,
-   "priorCount": 12,
+   "recentCount": 4,
+   "priorCount": 13,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -71993,16 +71888,9 @@
     {
      "type": "FEWER",
      "category": "other",
-     "recent": 2,
-     "prior": 3,
-     "text": "기타 공시 2건 — 이전 30일 3건보다 줄었다"
-    },
-    {
-     "type": "CORRECTIONS",
-     "category": null,
      "recent": 1,
-     "prior": null,
-     "text": "최근 30일 정정 공시 1건 — 정정 전후는 원문 비교로 확인"
+     "prior": 4,
+     "text": "기타 공시 1건 — 이전 30일 4건보다 줄었다"
     }
    ],
    "filings": [
@@ -72644,7 +72532,7 @@
    "filingCount": 31,
    "latestReceivedOn": "2026-12-21",
    "recentCount": 7,
-   "priorCount": 11,
+   "priorCount": 10,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -72708,13 +72596,6 @@
      "recent": 3,
      "prior": 5,
      "text": "기업집단 공시 공시 3건 — 이전 30일 5건보다 줄었다"
-    },
-    {
-     "type": "FEWER",
-     "category": "other",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 기타 공시 0건 — 그 이전 30일에는 1건"
     }
    ],
    "filings": [
@@ -73302,22 +73183,22 @@
    "name": "유나이티드제약",
    "filingCount": 17,
    "latestReceivedOn": "2026-12-24",
-   "recentCount": 11,
-   "priorCount": 6,
+   "recentCount": 9,
+   "priorCount": 8,
    "changes": [
     {
      "type": "MORE",
      "category": "major_shareholder",
-     "recent": 9,
-     "prior": 1,
-     "text": "최대주주·대량보유 공시 9건 — 이전 30일 1건보다 늘었다"
+     "recent": 8,
+     "prior": 2,
+     "text": "최대주주·대량보유 공시 8건 — 이전 30일 2건보다 늘었다"
     },
     {
      "type": "FEWER",
      "category": "insider",
-     "recent": 1,
-     "prior": 2,
-     "text": "임원·주요주주 거래 공시 1건 — 이전 30일 2건보다 줄었다"
+     "recent": 0,
+     "prior": 3,
+     "text": "최근 30일에 임원·주요주주 거래 공시 0건 — 그 이전 30일에는 3건"
     },
     {
      "type": "FEWER",
@@ -73560,15 +73441,15 @@
    "name": "동성화인텍",
    "filingCount": 4,
    "latestReceivedOn": "2026-12-16",
-   "recentCount": 2,
-   "priorCount": 2,
+   "recentCount": 1,
+   "priorCount": 3,
    "changes": [
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "buyback",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 자기주식 취득·처분 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 자기주식 취득·처분 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "FEWER",
@@ -73808,8 +73689,8 @@
    "name": "KT&G",
    "filingCount": 14,
    "latestReceivedOn": "2026-12-24",
-   "recentCount": 5,
-   "priorCount": 4,
+   "recentCount": 4,
+   "priorCount": 5,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -73847,11 +73728,11 @@
      "text": "최근 30일에 주주총회·기준일 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "group",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 기업집단 공시 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 기업집단 공시 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "FEWER",
@@ -74045,7 +73926,7 @@
    "filingCount": 32,
    "latestReceivedOn": "2026-12-23",
    "recentCount": 9,
-   "priorCount": 9,
+   "priorCount": 8,
    "changes": [
     {
      "type": "SAME",
@@ -74097,11 +73978,11 @@
      "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 2건"
     },
     {
-     "type": "MORE",
+     "type": "NEW_CATEGORY",
      "category": "group",
      "recent": 4,
-     "prior": 1,
-     "text": "기업집단 공시 공시 4건 — 이전 30일 1건보다 늘었다"
+     "prior": 0,
+     "text": "최근 30일에 기업집단 공시 공시 4건 — 그 이전 30일에는 0건"
     },
     {
      "type": "CORRECTIONS",
@@ -75635,8 +75516,8 @@
    "name": "SK",
    "filingCount": 98,
    "latestReceivedOn": "2026-12-23",
-   "recentCount": 40,
-   "priorCount": 24,
+   "recentCount": 39,
+   "priorCount": 25,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -75711,9 +75592,9 @@
     {
      "type": "MORE",
      "category": "group",
-     "recent": 13,
-     "prior": 3,
-     "text": "기업집단 공시 공시 13건 — 이전 30일 3건보다 늘었다"
+     "recent": 12,
+     "prior": 4,
+     "text": "기업집단 공시 공시 12건 — 이전 30일 4건보다 늘었다"
     },
     {
      "type": "FEWER",
@@ -77028,7 +76909,7 @@
    "filingCount": 59,
    "latestReceivedOn": "2026-12-17",
    "recentCount": 18,
-   "priorCount": 17,
+   "priorCount": 14,
    "changes": [
     {
      "type": "FEWER",
@@ -77059,11 +76940,11 @@
      "text": "최근 30일에 정기보고서 공시 0건 — 그 이전 30일에는 1건"
     },
     {
-     "type": "SAME",
+     "type": "NEW_CATEGORY",
      "category": "guarantee",
      "recent": 1,
-     "prior": 1,
-     "text": "채무보증·담보 공시 1건 (이전 30일과 같음)"
+     "prior": 0,
+     "text": "최근 30일에 채무보증·담보 공시 1건 — 그 이전 30일에는 0건"
     },
     {
      "type": "SAME",
@@ -77076,15 +76957,15 @@
      "type": "FEWER",
      "category": "group",
      "recent": 1,
-     "prior": 3,
-     "text": "기업집단 공시 공시 1건 — 이전 30일 3건보다 줄었다"
+     "prior": 2,
+     "text": "기업집단 공시 공시 1건 — 이전 30일 2건보다 줄었다"
     },
     {
      "type": "MORE",
      "category": "other",
      "recent": 7,
-     "prior": 2,
-     "text": "기타 공시 7건 — 이전 30일 2건보다 늘었다"
+     "prior": 1,
+     "text": "기타 공시 7건 — 이전 30일 1건보다 늘었다"
     },
     {
      "type": "CORRECTIONS",
@@ -78472,15 +78353,15 @@
    "name": "JYP Ent.",
    "filingCount": 11,
    "latestReceivedOn": "2026-12-14",
-   "recentCount": 2,
+   "recentCount": 1,
    "priorCount": 7,
    "changes": [
     {
-     "type": "SAME",
+     "type": "FEWER",
      "category": "major_shareholder",
-     "recent": 1,
-     "prior": 1,
-     "text": "최대주주·대량보유 공시 1건 (이전 30일과 같음)"
+     "recent": 0,
+     "prior": 2,
+     "text": "최근 30일에 최대주주·대량보유 공시 0건 — 그 이전 30일에는 2건"
     },
     {
      "type": "FEWER",
@@ -78507,8 +78388,8 @@
      "type": "FEWER",
      "category": "rumor",
      "recent": 0,
-     "prior": 2,
-     "text": "최근 30일에 풍문·조회공시 공시 0건 — 그 이전 30일에는 2건"
+     "prior": 1,
+     "text": "최근 30일에 풍문·조회공시 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "FEWER",
@@ -80191,8 +80072,8 @@
    "name": "에프에스티",
    "filingCount": 32,
    "latestReceivedOn": "2026-12-24",
-   "recentCount": 7,
-   "priorCount": 4,
+   "recentCount": 5,
+   "priorCount": 6,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -80209,11 +80090,11 @@
      "text": "최근 30일에 배당 공시 2건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "major_shareholder",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 최대주주·대량보유 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 최대주주·대량보유 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "FEWER",
@@ -80223,11 +80104,11 @@
      "text": "최근 30일에 정기보고서 공시 0건 — 그 이전 30일에는 1건"
     },
     {
-     "type": "MORE",
+     "type": "FEWER",
      "category": "shareholder_meeting",
-     "recent": 3,
-     "prior": 2,
-     "text": "주주총회·기준일 공시 3건 — 이전 30일 2건보다 늘었다"
+     "recent": 2,
+     "prior": 3,
+     "text": "주주총회·기준일 공시 2건 — 이전 30일 3건보다 줄었다"
     },
     {
      "type": "FEWER",
@@ -80637,15 +80518,15 @@
    "name": "솔브레인홀딩스",
    "filingCount": 33,
    "latestReceivedOn": "2026-12-21",
-   "recentCount": 19,
-   "priorCount": 4,
+   "recentCount": 16,
+   "priorCount": 7,
    "changes": [
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "buyback",
-     "recent": 3,
-     "prior": 0,
-     "text": "최근 30일에 자기주식 취득·처분 공시 3건 — 그 이전 30일에는 0건"
+     "recent": 1,
+     "prior": 2,
+     "text": "자기주식 취득·처분 공시 1건 — 이전 30일 2건보다 줄었다"
     },
     {
      "type": "SAME",
@@ -80676,11 +80557,11 @@
      "text": "최근 30일에 정기보고서 공시 0건 — 그 이전 30일에는 1건"
     },
     {
-     "type": "MORE",
+     "type": "FEWER",
      "category": "shareholder_meeting",
-     "recent": 2,
-     "prior": 1,
-     "text": "주주총회·기준일 공시 2건 — 이전 30일 1건보다 늘었다"
+     "recent": 1,
+     "prior": 2,
+     "text": "주주총회·기준일 공시 1건 — 이전 30일 2건보다 줄었다"
     },
     {
      "type": "NEW_CATEGORY",
@@ -81937,14 +81818,14 @@
    "filingCount": 7,
    "latestReceivedOn": "2026-11-16",
    "recentCount": 0,
-   "priorCount": 4,
+   "priorCount": 2,
    "changes": [
     {
      "type": "FEWER",
      "category": "earnings",
      "recent": 0,
-     "prior": 2,
-     "text": "최근 30일에 실적 공시 공시 0건 — 그 이전 30일에는 2건"
+     "prior": 1,
+     "text": "최근 30일에 실적 공시 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "FEWER",
@@ -81952,13 +81833,6 @@
      "recent": 0,
      "prior": 1,
      "text": "최근 30일에 정기보고서 공시 0건 — 그 이전 30일에는 1건"
-    },
-    {
-     "type": "FEWER",
-     "category": "ir",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 1건"
     }
    ],
    "filings": [
@@ -82053,8 +81927,8 @@
    "name": "오스코텍",
    "filingCount": 22,
    "latestReceivedOn": "2026-12-24",
-   "recentCount": 9,
-   "priorCount": 8,
+   "recentCount": 8,
+   "priorCount": 9,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -82094,9 +81968,9 @@
     {
      "type": "FEWER",
      "category": "other",
-     "recent": 2,
-     "prior": 4,
-     "text": "기타 공시 2건 — 이전 30일 4건보다 줄었다"
+     "recent": 1,
+     "prior": 5,
+     "text": "기타 공시 1건 — 이전 30일 5건보다 줄었다"
     },
     {
      "type": "CORRECTIONS",
@@ -82378,8 +82252,8 @@
    "name": "키움증권",
    "filingCount": 422,
    "latestReceivedOn": "2026-12-24",
-   "recentCount": 127,
-   "priorCount": 98,
+   "recentCount": 124,
+   "priorCount": 99,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -82426,16 +82300,9 @@
     {
      "type": "MORE",
      "category": "securities_filing",
-     "recent": 118,
-     "prior": 90,
-     "text": "증권신고·발행 공시 118건 — 이전 30일 90건보다 늘었다"
-    },
-    {
-     "type": "FEWER",
-     "category": "rumor",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 풍문·조회공시 공시 0건 — 그 이전 30일에는 1건"
+     "recent": 115,
+     "prior": 93,
+     "text": "증권신고·발행 공시 115건 — 이전 30일 93건보다 늘었다"
     },
     {
      "type": "FEWER",
@@ -82452,18 +82319,18 @@
      "text": "기업집단 공시 공시 3건 — 이전 30일 1건보다 늘었다"
     },
     {
-     "type": "SAME",
+     "type": "NEW_CATEGORY",
      "category": "other",
      "recent": 1,
-     "prior": 1,
-     "text": "기타 공시 1건 (이전 30일과 같음)"
+     "prior": 0,
+     "text": "최근 30일에 기타 공시 1건 — 그 이전 30일에는 0건"
     },
     {
      "type": "CORRECTIONS",
      "category": null,
-     "recent": 4,
+     "recent": 3,
      "prior": null,
-     "text": "최근 30일 정정 공시 4건 — 정정 전후는 원문 비교로 확인"
+     "text": "최근 30일 정정 공시 3건 — 정정 전후는 원문 비교로 확인"
     }
    ],
    "filings": [
@@ -83366,15 +83233,8 @@
    "filingCount": 4,
    "latestReceivedOn": "2026-12-16",
    "recentCount": 1,
-   "priorCount": 3,
+   "priorCount": 2,
    "changes": [
-    {
-     "type": "FEWER",
-     "category": "insider",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 임원·주요주주 거래 공시 0건 — 그 이전 30일에는 1건"
-    },
     {
      "type": "FEWER",
      "category": "contract",
@@ -83454,7 +83314,7 @@
    "filingCount": 59,
    "latestReceivedOn": "2026-12-23",
    "recentCount": 14,
-   "priorCount": 10,
+   "priorCount": 9,
    "changes": [
     {
      "type": "MORE",
@@ -83490,13 +83350,6 @@
      "recent": 2,
      "prior": 2,
      "text": "판매·공급계약 공시 2건 (이전 30일과 같음)"
-    },
-    {
-     "type": "FEWER",
-     "category": "earnings",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 실적 공시 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "FEWER",
@@ -85238,7 +85091,7 @@
    "name": "대우건설",
    "filingCount": 43,
    "latestReceivedOn": "2026-12-24",
-   "recentCount": 10,
+   "recentCount": 9,
    "priorCount": 13,
    "changes": [
     {
@@ -85247,13 +85100,6 @@
      "recent": 5,
      "prior": 4,
      "text": "판매·공급계약 공시 5건 — 이전 30일 4건보다 늘었다"
-    },
-    {
-     "type": "FEWER",
-     "category": "earnings",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 실적 공시 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "FEWER",
@@ -85284,11 +85130,11 @@
      "text": "최근 30일에 풍문·조회공시 공시 0건 — 그 이전 30일에는 2건"
     },
     {
-     "type": "SAME",
+     "type": "FEWER",
      "category": "group",
-     "recent": 1,
-     "prior": 1,
-     "text": "기업집단 공시 공시 1건 (이전 30일과 같음)"
+     "recent": 0,
+     "prior": 2,
+     "text": "최근 30일에 기업집단 공시 공시 0건 — 그 이전 30일에는 2건"
     },
     {
      "type": "SAME",
@@ -85793,8 +85639,8 @@
    "name": "포스코인터내셔널",
    "filingCount": 23,
    "latestReceivedOn": "2026-12-23",
-   "recentCount": 7,
-   "priorCount": 3,
+   "recentCount": 6,
+   "priorCount": 4,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -85832,11 +85678,11 @@
      "text": "IR·설명회 공시 1건 (이전 30일과 같음)"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "MORE",
      "category": "group",
-     "recent": 3,
-     "prior": 0,
-     "text": "최근 30일에 기업집단 공시 공시 3건 — 그 이전 30일에는 0건"
+     "recent": 2,
+     "prior": 1,
+     "text": "기업집단 공시 공시 2건 — 이전 30일 1건보다 늘었다"
     }
    ],
    "filings": [
@@ -86853,7 +86699,7 @@
    "filingCount": 11,
    "latestReceivedOn": "2026-12-15",
    "recentCount": 3,
-   "priorCount": 8,
+   "priorCount": 6,
    "changes": [
     {
      "type": "FEWER",
@@ -86871,13 +86717,6 @@
     },
     {
      "type": "FEWER",
-     "category": "capital_reduction",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 감자·액면 공시 0건 — 그 이전 30일에는 1건"
-    },
-    {
-     "type": "FEWER",
      "category": "major_shareholder",
      "recent": 0,
      "prior": 1,
@@ -86889,13 +86728,6 @@
      "recent": 0,
      "prior": 1,
      "text": "최근 30일에 임원·주요주주 거래 공시 0건 — 그 이전 30일에는 1건"
-    },
-    {
-     "type": "FEWER",
-     "category": "contract",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 판매·공급계약 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "FEWER",
@@ -87068,7 +86900,7 @@
    "filingCount": 22,
    "latestReceivedOn": "2026-12-10",
    "recentCount": 4,
-   "priorCount": 8,
+   "priorCount": 7,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -87090,13 +86922,6 @@
      "recent": 0,
      "prior": 1,
      "text": "최근 30일에 정기보고서 공시 0건 — 그 이전 30일에는 1건"
-    },
-    {
-     "type": "FEWER",
-     "category": "shareholder_meeting",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 주주총회·기준일 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "SAME",
@@ -89064,30 +88889,9 @@
    "name": "신한지주",
    "filingCount": 51,
    "latestReceivedOn": "2026-12-24",
-   "recentCount": 7,
-   "priorCount": 20,
+   "recentCount": 6,
+   "priorCount": 14,
    "changes": [
-    {
-     "type": "FEWER",
-     "category": "share_cancel",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 주식 소각 공시 0건 — 그 이전 30일에는 1건"
-    },
-    {
-     "type": "FEWER",
-     "category": "buyback",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 자기주식 취득·처분 공시 0건 — 그 이전 30일에는 1건"
-    },
-    {
-     "type": "FEWER",
-     "category": "dividend",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 배당 공시 0건 — 그 이전 30일에는 1건"
-    },
     {
      "type": "FEWER",
      "category": "major_shareholder",
@@ -89101,13 +88905,6 @@
      "recent": 0,
      "prior": 3,
      "text": "최근 30일에 임원·주요주주 거래 공시 0건 — 그 이전 30일에는 3건"
-    },
-    {
-     "type": "FEWER",
-     "category": "earnings",
-     "recent": 0,
-     "prior": 4,
-     "text": "최근 30일에 실적 공시 공시 0건 — 그 이전 30일에는 4건"
     },
     {
      "type": "FEWER",
@@ -89138,11 +88935,11 @@
      "text": "IR·설명회 공시 1건 — 이전 30일 4건보다 줄었다"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "MORE",
      "category": "other",
-     "recent": 4,
-     "prior": 0,
-     "text": "최근 30일에 기타 공시 4건 — 그 이전 30일에는 0건"
+     "recent": 3,
+     "prior": 1,
+     "text": "기타 공시 3건 — 이전 30일 1건보다 늘었다"
     }
    ],
    "filings": [
@@ -89636,15 +89433,15 @@
    "name": "유진로봇",
    "filingCount": 19,
    "latestReceivedOn": "2026-12-22",
-   "recentCount": 8,
-   "priorCount": 3,
+   "recentCount": 7,
+   "priorCount": 4,
    "changes": [
     {
-     "type": "MORE",
+     "type": "SAME",
      "category": "major_shareholder",
-     "recent": 4,
-     "prior": 2,
-     "text": "최대주주·대량보유 공시 4건 — 이전 30일 2건보다 늘었다"
+     "recent": 3,
+     "prior": 3,
+     "text": "최대주주·대량보유 공시 3건 (이전 30일과 같음)"
     },
     {
      "type": "NEW_CATEGORY",
@@ -90170,7 +89967,7 @@
    "filingCount": 10,
    "latestReceivedOn": "2026-12-24",
    "recentCount": 2,
-   "priorCount": 5,
+   "priorCount": 4,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -90199,13 +89996,6 @@
      "recent": 1,
      "prior": 0,
      "text": "최근 30일에 주주총회·기준일 공시 1건 — 그 이전 30일에는 0건"
-    },
-    {
-     "type": "FEWER",
-     "category": "ir",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "FEWER",
@@ -91808,8 +91598,8 @@
    "name": "HL홀딩스",
    "filingCount": 23,
    "latestReceivedOn": "2026-12-24",
-   "recentCount": 12,
-   "priorCount": 3,
+   "recentCount": 11,
+   "priorCount": 4,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -91833,11 +91623,11 @@
      "text": "최근 30일에 정기보고서 공시 0건 — 그 이전 30일에는 1건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "MORE",
      "category": "guarantee",
-     "recent": 3,
-     "prior": 0,
-     "text": "최근 30일에 채무보증·담보 공시 3건 — 그 이전 30일에는 0건"
+     "recent": 2,
+     "prior": 1,
+     "text": "채무보증·담보 공시 2건 — 이전 30일 1건보다 늘었다"
     },
     {
      "type": "FEWER",
@@ -92146,7 +91936,7 @@
    "filingCount": 14,
    "latestReceivedOn": "2026-12-18",
    "recentCount": 4,
-   "priorCount": 7,
+   "priorCount": 6,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -92173,8 +91963,8 @@
      "type": "FEWER",
      "category": "earnings",
      "recent": 0,
-     "prior": 3,
-     "text": "최근 30일에 실적 공시 공시 0건 — 그 이전 30일에는 3건"
+     "prior": 2,
+     "text": "최근 30일에 실적 공시 공시 0건 — 그 이전 30일에는 2건"
     },
     {
      "type": "FEWER",
@@ -94413,8 +94203,8 @@
    "name": "엘앤에프",
    "filingCount": 36,
    "latestReceivedOn": "2026-12-22",
-   "recentCount": 18,
-   "priorCount": 10,
+   "recentCount": 13,
+   "priorCount": 14,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -94424,11 +94214,11 @@
      "text": "최근 30일에 유상·무상증자 공시 5건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "MORE",
+     "type": "SAME",
      "category": "equity_linked_bond",
-     "recent": 8,
-     "prior": 2,
-     "text": "전환사채 등 주식관련사채 공시 8건 — 이전 30일 2건보다 늘었다"
+     "recent": 5,
+     "prior": 5,
+     "text": "전환사채 등 주식관련사채 공시 5건 (이전 30일과 같음)"
     },
     {
      "type": "FEWER",
@@ -94474,24 +94264,17 @@
     },
     {
      "type": "FEWER",
-     "category": "ir",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 1건"
-    },
-    {
-     "type": "MORE",
      "category": "other",
-     "recent": 3,
-     "prior": 1,
-     "text": "기타 공시 3건 — 이전 30일 1건보다 늘었다"
+     "recent": 1,
+     "prior": 3,
+     "text": "기타 공시 1건 — 이전 30일 3건보다 줄었다"
     },
     {
      "type": "CORRECTIONS",
      "category": null,
-     "recent": 5,
+     "recent": 3,
      "prior": null,
-     "text": "최근 30일 정정 공시 5건 — 정정 전후는 원문 비교로 확인"
+     "text": "최근 30일 정정 공시 3건 — 정정 전후는 원문 비교로 확인"
     }
    ],
    "filings": [
@@ -95382,7 +95165,7 @@
    "filingCount": 37,
    "latestReceivedOn": "2026-12-18",
    "recentCount": 5,
-   "priorCount": 11,
+   "priorCount": 9,
    "changes": [
     {
      "type": "FEWER",
@@ -95393,24 +95176,10 @@
     },
     {
      "type": "FEWER",
-     "category": "major_shareholder",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 최대주주·대량보유 공시 0건 — 그 이전 30일에는 1건"
-    },
-    {
-     "type": "FEWER",
      "category": "insider",
      "recent": 2,
      "prior": 6,
      "text": "임원·주요주주 거래 공시 2건 — 이전 30일 6건보다 줄었다"
-    },
-    {
-     "type": "FEWER",
-     "category": "earnings",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 실적 공시 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "FEWER",
@@ -95893,8 +95662,8 @@
    "name": "셀트리온제약",
    "filingCount": 9,
    "latestReceivedOn": "2026-12-22",
-   "recentCount": 5,
-   "priorCount": 3,
+   "recentCount": 4,
+   "priorCount": 4,
    "changes": [
     {
      "type": "FEWER",
@@ -95911,11 +95680,11 @@
      "text": "최근 30일에 배당 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "SAME",
      "category": "insider",
-     "recent": 2,
-     "prior": 0,
-     "text": "최근 30일에 임원·주요주주 거래 공시 2건 — 그 이전 30일에는 0건"
+     "recent": 1,
+     "prior": 1,
+     "text": "임원·주요주주 거래 공시 1건 (이전 30일과 같음)"
     },
     {
      "type": "FEWER",
@@ -96866,8 +96635,8 @@
    "name": "한국금융지주",
    "filingCount": 34,
    "latestReceivedOn": "2026-12-16",
-   "recentCount": 12,
-   "priorCount": 9,
+   "recentCount": 11,
+   "priorCount": 10,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -96884,11 +96653,11 @@
      "text": "최근 30일에 유상·무상증자 공시 0건 — 그 이전 30일에는 1건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "insider",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 임원·주요주주 거래 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 임원·주요주주 거래 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "FEWER",
@@ -97365,7 +97134,7 @@
    "filingCount": 26,
    "latestReceivedOn": "2026-12-24",
    "recentCount": 5,
-   "priorCount": 10,
+   "priorCount": 9,
    "changes": [
     {
      "type": "FEWER",
@@ -97399,8 +97168,8 @@
      "type": "FEWER",
      "category": "securities_filing",
      "recent": 1,
-     "prior": 5,
-     "text": "증권신고·발행 공시 1건 — 이전 30일 5건보다 줄었다"
+     "prior": 4,
+     "text": "증권신고·발행 공시 1건 — 이전 30일 4건보다 줄었다"
     },
     {
      "type": "FEWER",
@@ -97737,8 +97506,8 @@
    "name": "롯데하이마트",
    "filingCount": 8,
    "latestReceivedOn": "2026-12-15",
-   "recentCount": 2,
-   "priorCount": 5,
+   "recentCount": 1,
+   "priorCount": 6,
    "changes": [
     {
      "type": "FEWER",
@@ -97776,11 +97545,11 @@
      "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 1건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "group",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 기업집단 공시 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 기업집단 공시 공시 0건 — 그 이전 30일에는 1건"
     }
    ],
    "filings": [
@@ -97887,8 +97656,8 @@
    "name": "HD현대마린엔진",
    "filingCount": 12,
    "latestReceivedOn": "2026-12-02",
-   "recentCount": 2,
-   "priorCount": 4,
+   "recentCount": 1,
+   "priorCount": 5,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -97926,11 +97695,11 @@
      "text": "최근 30일에 정기보고서 공시 0건 — 그 이전 30일에는 1건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "group",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 기업집단 공시 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 기업집단 공시 공시 0건 — 그 이전 30일에는 1건"
     }
    ],
    "filings": [
@@ -98085,8 +97854,8 @@
    "name": "농심홀딩스",
    "filingCount": 14,
    "latestReceivedOn": "2026-12-17",
-   "recentCount": 6,
-   "priorCount": 5,
+   "recentCount": 5,
+   "priorCount": 6,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -98124,11 +97893,11 @@
      "text": "최근 30일에 주주총회·기준일 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "group",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 기업집단 공시 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 기업집단 공시 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "FEWER",
@@ -98322,7 +98091,7 @@
    "filingCount": 11,
    "latestReceivedOn": "2026-12-22",
    "recentCount": 2,
-   "priorCount": 6,
+   "priorCount": 5,
    "changes": [
     {
      "type": "FEWER",
@@ -98356,8 +98125,8 @@
      "type": "FEWER",
      "category": "other",
      "recent": 0,
-     "prior": 3,
-     "text": "최근 30일에 기타 공시 0건 — 그 이전 30일에는 3건"
+     "prior": 2,
+     "text": "최근 30일에 기타 공시 0건 — 그 이전 30일에는 2건"
     },
     {
      "type": "CORRECTIONS",
@@ -98880,7 +98649,7 @@
    "filingCount": 10,
    "latestReceivedOn": "2026-12-10",
    "recentCount": 2,
-   "priorCount": 3,
+   "priorCount": 2,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -98909,13 +98678,6 @@
      "recent": 1,
      "prior": 0,
      "text": "최근 30일에 투자·출자 공시 1건 — 그 이전 30일에는 0건"
-    },
-    {
-     "type": "FEWER",
-     "category": "other",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 기타 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "CORRECTIONS",
@@ -99056,15 +98818,15 @@
    "name": "GS",
    "filingCount": 35,
    "latestReceivedOn": "2026-12-22",
-   "recentCount": 4,
-   "priorCount": 12,
+   "recentCount": 3,
+   "priorCount": 13,
    "changes": [
     {
-     "type": "NEW_CATEGORY",
+     "type": "SAME",
      "category": "dividend",
-     "recent": 2,
-     "prior": 0,
-     "text": "최근 30일에 배당 공시 2건 — 그 이전 30일에는 0건"
+     "recent": 1,
+     "prior": 1,
+     "text": "배당 공시 1건 (이전 30일과 같음)"
     },
     {
      "type": "NEW_CATEGORY",
@@ -99960,7 +99722,7 @@
    "filingCount": 42,
    "latestReceivedOn": "2026-12-24",
    "recentCount": 17,
-   "priorCount": 10,
+   "priorCount": 9,
    "changes": [
     {
      "type": "FEWER",
@@ -100022,8 +99784,8 @@
      "type": "MORE",
      "category": "other",
      "recent": 4,
-     "prior": 2,
-     "text": "기타 공시 4건 — 이전 30일 2건보다 늘었다"
+     "prior": 1,
+     "text": "기타 공시 4건 — 이전 30일 1건보다 늘었다"
     },
     {
      "type": "CORRECTIONS",
@@ -100627,14 +100389,14 @@
    "filingCount": 16,
    "latestReceivedOn": "2026-12-14",
    "recentCount": 1,
-   "priorCount": 12,
+   "priorCount": 11,
    "changes": [
     {
      "type": "FEWER",
      "category": "buyback",
      "recent": 0,
-     "prior": 2,
-     "text": "최근 30일에 자기주식 취득·처분 공시 0건 — 그 이전 30일에는 2건"
+     "prior": 1,
+     "text": "최근 30일에 자기주식 취득·처분 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "FEWER",
@@ -102925,8 +102687,8 @@
    "name": "미래에셋생명",
    "filingCount": 28,
    "latestReceivedOn": "2026-12-16",
-   "recentCount": 6,
-   "priorCount": 5,
+   "recentCount": 5,
+   "priorCount": 6,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -102971,18 +102733,18 @@
      "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 2건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "SAME",
      "category": "group",
-     "recent": 2,
-     "prior": 0,
-     "text": "최근 30일에 기업집단 공시 공시 2건 — 그 이전 30일에는 0건"
+     "recent": 1,
+     "prior": 1,
+     "text": "기업집단 공시 공시 1건 (이전 30일과 같음)"
     },
     {
      "type": "CORRECTIONS",
      "category": null,
-     "recent": 2,
+     "recent": 1,
      "prior": null,
-     "text": "최근 30일 정정 공시 2건 — 정정 전후는 원문 비교로 확인"
+     "text": "최근 30일 정정 공시 1건 — 정정 전후는 원문 비교로 확인"
     }
    ],
    "filings": [
@@ -104072,8 +103834,8 @@
    "name": "에코프로",
    "filingCount": 38,
    "latestReceivedOn": "2026-12-24",
-   "recentCount": 5,
-   "priorCount": 10,
+   "recentCount": 4,
+   "priorCount": 11,
    "changes": [
     {
      "type": "FEWER",
@@ -104118,11 +103880,11 @@
      "text": "최근 30일에 주주총회·기준일 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "group",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 기업집단 공시 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 기업집단 공시 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "NEW_CATEGORY",
@@ -104607,8 +104369,8 @@
    "name": "하나금융지주",
    "filingCount": 45,
    "latestReceivedOn": "2026-12-21",
-   "recentCount": 7,
-   "priorCount": 13,
+   "recentCount": 6,
+   "priorCount": 14,
    "changes": [
     {
      "type": "FEWER",
@@ -104655,9 +104417,9 @@
     {
      "type": "FEWER",
      "category": "securities_filing",
-     "recent": 3,
-     "prior": 6,
-     "text": "증권신고·발행 공시 3건 — 이전 30일 6건보다 줄었다"
+     "recent": 2,
+     "prior": 7,
+     "text": "증권신고·발행 공시 2건 — 이전 30일 7건보다 줄었다"
     },
     {
      "type": "FEWER",
@@ -104665,13 +104427,6 @@
      "recent": 0,
      "prior": 3,
      "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 3건"
-    },
-    {
-     "type": "CORRECTIONS",
-     "category": null,
-     "recent": 1,
-     "prior": null,
-     "text": "최근 30일 정정 공시 1건 — 정정 전후는 원문 비교로 확인"
     }
    ],
    "filings": [
@@ -105166,7 +104921,7 @@
    "filingCount": 12,
    "latestReceivedOn": "2026-12-24",
    "recentCount": 2,
-   "priorCount": 4,
+   "priorCount": 3,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -105174,13 +104929,6 @@
      "recent": 1,
      "prior": 0,
      "text": "최근 30일에 주식 소각 공시 1건 — 그 이전 30일에는 0건"
-    },
-    {
-     "type": "FEWER",
-     "category": "dividend",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 배당 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "FEWER",
@@ -106692,15 +106440,15 @@
    "name": "롯데렌탈",
    "filingCount": 55,
    "latestReceivedOn": "2026-12-16",
-   "recentCount": 19,
+   "recentCount": 18,
    "priorCount": 18,
    "changes": [
     {
-     "type": "MORE",
+     "type": "SAME",
      "category": "merger_split",
-     "recent": 4,
-     "prior": 2,
-     "text": "합병·분할·양수도 공시 4건 — 이전 30일 2건보다 늘었다"
+     "recent": 3,
+     "prior": 3,
+     "text": "합병·분할·양수도 공시 3건 (이전 30일과 같음)"
     },
     {
      "type": "FEWER",
@@ -106750,13 +106498,6 @@
      "recent": 1,
      "prior": 1,
      "text": "IR·설명회 공시 1건 (이전 30일과 같음)"
-    },
-    {
-     "type": "FEWER",
-     "category": "group",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 기업집단 공시 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "CORRECTIONS",
@@ -107261,14 +107002,14 @@
    "filingCount": 5,
    "latestReceivedOn": "2026-12-16",
    "recentCount": 1,
-   "priorCount": 3,
+   "priorCount": 2,
    "changes": [
     {
      "type": "FEWER",
      "category": "contract",
      "recent": 0,
-     "prior": 2,
-     "text": "최근 30일에 판매·공급계약 공시 0건 — 그 이전 30일에는 2건"
+     "prior": 1,
+     "text": "최근 30일에 판매·공급계약 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "FEWER",
@@ -108907,7 +108648,7 @@
    "filingCount": 17,
    "latestReceivedOn": "2026-12-24",
    "recentCount": 5,
-   "priorCount": 8,
+   "priorCount": 7,
    "changes": [
     {
      "type": "FEWER",
@@ -108950,13 +108691,6 @@
      "recent": 0,
      "prior": 1,
      "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 1건"
-    },
-    {
-     "type": "FEWER",
-     "category": "other",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 기타 공시 0건 — 그 이전 30일에는 1건"
     }
    ],
    "filings": [
@@ -109172,8 +108906,8 @@
    "name": "케이아이엔엑스",
    "filingCount": 14,
    "latestReceivedOn": "2026-12-24",
-   "recentCount": 3,
-   "priorCount": 8,
+   "recentCount": 2,
+   "priorCount": 9,
    "changes": [
     {
      "type": "FEWER",
@@ -109204,11 +108938,11 @@
      "text": "최근 30일에 주주총회·기준일 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "SAME",
+     "type": "FEWER",
      "category": "rumor",
-     "recent": 2,
-     "prior": 2,
-     "text": "풍문·조회공시 공시 2건 (이전 30일과 같음)"
+     "recent": 1,
+     "prior": 3,
+     "text": "풍문·조회공시 공시 1건 — 이전 30일 3건보다 줄었다"
     }
    ],
    "filings": [
@@ -109710,8 +109444,8 @@
    "name": "ISC",
    "filingCount": 16,
    "latestReceivedOn": "2026-12-15",
-   "recentCount": 4,
-   "priorCount": 4,
+   "recentCount": 3,
+   "priorCount": 3,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -109719,13 +109453,6 @@
      "recent": 1,
      "prior": 0,
      "text": "최근 30일에 최대주주·대량보유 공시 1건 — 그 이전 30일에는 0건"
-    },
-    {
-     "type": "FEWER",
-     "category": "earnings",
-     "recent": 0,
-     "prior": 2,
-     "text": "최근 30일에 실적 공시 공시 0건 — 그 이전 30일에는 2건"
     },
     {
      "type": "SAME",
@@ -109749,11 +109476,11 @@
      "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 1건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "group",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 기업집단 공시 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 기업집단 공시 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "CORRECTIONS",
@@ -109963,22 +109690,22 @@
    "name": "테스",
    "filingCount": 11,
    "latestReceivedOn": "2026-12-15",
-   "recentCount": 5,
-   "priorCount": 4,
+   "recentCount": 3,
+   "priorCount": 6,
    "changes": [
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "share_cancel",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 주식 소각 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 주식 소각 공시 0건 — 그 이전 30일에는 1건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "buyback",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 자기주식 취득·처분 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 자기주식 취득·처분 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "NEW_CATEGORY",
@@ -111365,7 +111092,7 @@
    "name": "HJ중공업",
    "filingCount": 51,
    "latestReceivedOn": "2026-12-23",
-   "recentCount": 26,
+   "recentCount": 25,
    "priorCount": 11,
    "changes": [
     {
@@ -111378,9 +111105,9 @@
     {
      "type": "MORE",
      "category": "contract",
-     "recent": 18,
+     "recent": 17,
      "prior": 9,
-     "text": "판매·공급계약 공시 18건 — 이전 30일 9건보다 늘었다"
+     "text": "판매·공급계약 공시 17건 — 이전 30일 9건보다 늘었다"
     },
     {
      "type": "FEWER",
@@ -114031,15 +113758,8 @@
    "filingCount": 5,
    "latestReceivedOn": "2026-12-14",
    "recentCount": 2,
-   "priorCount": 2,
+   "priorCount": 1,
    "changes": [
-    {
-     "type": "FEWER",
-     "category": "share_cancel",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 주식 소각 공시 0건 — 그 이전 30일에는 1건"
-    },
     {
      "type": "NEW_CATEGORY",
      "category": "dividend",
@@ -114669,8 +114389,8 @@
    "name": "한국철강",
    "filingCount": 20,
    "latestReceivedOn": "2026-12-18",
-   "recentCount": 6,
-   "priorCount": 14,
+   "recentCount": 5,
+   "priorCount": 15,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -114696,9 +114416,9 @@
     {
      "type": "FEWER",
      "category": "major_shareholder",
-     "recent": 1,
-     "prior": 3,
-     "text": "최대주주·대량보유 공시 1건 — 이전 30일 3건보다 줄었다"
+     "recent": 0,
+     "prior": 4,
+     "text": "최근 30일에 최대주주·대량보유 공시 0건 — 그 이전 30일에는 4건"
     },
     {
      "type": "FEWER",
@@ -116270,7 +115990,7 @@
    "filingCount": 9,
    "latestReceivedOn": "2026-12-15",
    "recentCount": 2,
-   "priorCount": 5,
+   "priorCount": 4,
    "changes": [
     {
      "type": "FEWER",
@@ -116301,11 +116021,11 @@
      "text": "최근 30일에 주주총회·기준일 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "SAME",
+     "type": "NEW_CATEGORY",
      "category": "other",
      "recent": 1,
-     "prior": 1,
-     "text": "기타 공시 1건 (이전 30일과 같음)"
+     "prior": 0,
+     "text": "최근 30일에 기타 공시 1건 — 그 이전 30일에는 0건"
     }
    ],
    "filings": [
@@ -116426,15 +116146,15 @@
    "name": "위메이드",
    "filingCount": 17,
    "latestReceivedOn": "2026-12-15",
-   "recentCount": 5,
+   "recentCount": 4,
    "priorCount": 6,
    "changes": [
     {
-     "type": "SAME",
+     "type": "FEWER",
      "category": "major_shareholder",
-     "recent": 2,
-     "prior": 2,
-     "text": "최대주주·대량보유 공시 2건 (이전 30일과 같음)"
+     "recent": 1,
+     "prior": 3,
+     "text": "최대주주·대량보유 공시 1건 — 이전 30일 3건보다 줄었다"
     },
     {
      "type": "FEWER",
@@ -116461,8 +116181,8 @@
      "type": "FEWER",
      "category": "other",
      "recent": 0,
-     "prior": 2,
-     "text": "최근 30일에 기타 공시 0건 — 그 이전 30일에는 2건"
+     "prior": 1,
+     "text": "최근 30일에 기타 공시 0건 — 그 이전 30일에는 1건"
     }
    ],
    "filings": [
@@ -117247,15 +116967,15 @@
    "name": "큐리언트",
    "filingCount": 79,
    "latestReceivedOn": "2026-12-22",
-   "recentCount": 39,
-   "priorCount": 23,
+   "recentCount": 38,
+   "priorCount": 24,
    "changes": [
     {
-     "type": "MORE",
+     "type": "FEWER",
      "category": "capital_increase",
-     "recent": 3,
-     "prior": 2,
-     "text": "유상·무상증자 공시 3건 — 이전 30일 2건보다 늘었다"
+     "recent": 2,
+     "prior": 3,
+     "text": "유상·무상증자 공시 2건 — 이전 30일 3건보다 줄었다"
     },
     {
      "type": "NEW_CATEGORY",
@@ -119102,8 +118822,8 @@
    "name": "한국자산신탁",
    "filingCount": 22,
    "latestReceivedOn": "2026-12-24",
-   "recentCount": 12,
-   "priorCount": 7,
+   "recentCount": 11,
+   "priorCount": 8,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -119141,18 +118861,18 @@
      "text": "최근 30일에 기업집단 공시 공시 2건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "MORE",
+     "type": "FEWER",
      "category": "other",
-     "recent": 6,
-     "prior": 5,
-     "text": "기타 공시 6건 — 이전 30일 5건보다 늘었다"
+     "recent": 5,
+     "prior": 6,
+     "text": "기타 공시 5건 — 이전 30일 6건보다 줄었다"
     },
     {
      "type": "CORRECTIONS",
      "category": null,
-     "recent": 7,
+     "recent": 6,
      "prior": null,
-     "text": "최근 30일 정정 공시 7건 — 정정 전후는 원문 비교로 확인"
+     "text": "최근 30일 정정 공시 6건 — 정정 전후는 원문 비교로 확인"
     }
    ],
    "filings": [
@@ -120304,8 +120024,8 @@
    "name": "제이에스링크",
    "filingCount": 29,
    "latestReceivedOn": "2026-12-23",
-   "recentCount": 10,
-   "priorCount": 2,
+   "recentCount": 9,
+   "priorCount": 3,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -120322,11 +120042,11 @@
      "text": "최근 30일에 전환사채 등 주식관련사채 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "insider",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 임원·주요주주 거래 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 임원·주요주주 거래 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "MORE",
@@ -120730,22 +120450,8 @@
    "filingCount": 23,
    "latestReceivedOn": "2026-12-21",
    "recentCount": 4,
-   "priorCount": 8,
+   "priorCount": 6,
    "changes": [
-    {
-     "type": "FEWER",
-     "category": "share_cancel",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 주식 소각 공시 0건 — 그 이전 30일에는 1건"
-    },
-    {
-     "type": "FEWER",
-     "category": "earnings",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 실적 공시 공시 0건 — 그 이전 30일에는 1건"
-    },
     {
      "type": "FEWER",
      "category": "periodic_report",
@@ -121067,14 +120773,14 @@
    "filingCount": 18,
    "latestReceivedOn": "2026-12-14",
    "recentCount": 5,
-   "priorCount": 4,
+   "priorCount": 2,
    "changes": [
     {
-     "type": "FEWER",
+     "type": "SAME",
      "category": "contract",
      "recent": 1,
-     "prior": 3,
-     "text": "판매·공급계약 공시 1건 — 이전 30일 3건보다 줄었다"
+     "prior": 1,
+     "text": "판매·공급계약 공시 1건 (이전 30일과 같음)"
     },
     {
      "type": "FEWER",
@@ -121428,7 +121134,7 @@
    "filingCount": 10,
    "latestReceivedOn": "2026-12-16",
    "recentCount": 2,
-   "priorCount": 3,
+   "priorCount": 1,
    "changes": [
     {
      "type": "FEWER",
@@ -121445,18 +121151,11 @@
      "text": "최근 30일에 주주총회·기준일 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "FEWER",
-     "category": "investment",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 투자·출자 공시 0건 — 그 이전 30일에는 1건"
-    },
-    {
-     "type": "SAME",
+     "type": "NEW_CATEGORY",
      "category": "group",
      "recent": 1,
-     "prior": 1,
-     "text": "기업집단 공시 공시 1건 (이전 30일과 같음)"
+     "prior": 0,
+     "text": "최근 30일에 기업집단 공시 공시 1건 — 그 이전 30일에는 0건"
     }
    ],
    "filings": [
@@ -122301,7 +122000,7 @@
    "filingCount": 31,
    "latestReceivedOn": "2026-12-18",
    "recentCount": 7,
-   "priorCount": 7,
+   "priorCount": 6,
    "changes": [
     {
      "type": "FEWER",
@@ -122314,8 +122013,8 @@
      "type": "FEWER",
      "category": "insider",
      "recent": 0,
-     "prior": 2,
-     "text": "최근 30일에 임원·주요주주 거래 공시 0건 — 그 이전 30일에는 2건"
+     "prior": 1,
+     "text": "최근 30일에 임원·주요주주 거래 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "FEWER",
@@ -122746,7 +122445,7 @@
    "filingCount": 30,
    "latestReceivedOn": "2026-12-11",
    "recentCount": 4,
-   "priorCount": 18,
+   "priorCount": 14,
    "changes": [
     {
      "type": "FEWER",
@@ -122792,13 +122491,6 @@
     },
     {
      "type": "FEWER",
-     "category": "earnings",
-     "recent": 0,
-     "prior": 3,
-     "text": "최근 30일에 실적 공시 공시 0건 — 그 이전 30일에는 3건"
-    },
-    {
-     "type": "FEWER",
      "category": "periodic_report",
      "recent": 0,
      "prior": 1,
@@ -122822,8 +122514,8 @@
      "type": "FEWER",
      "category": "ir",
      "recent": 0,
-     "prior": 4,
-     "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 4건"
+     "prior": 3,
+     "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 3건"
     },
     {
      "type": "FEWER",
@@ -124573,14 +124265,14 @@
    "filingCount": 18,
    "latestReceivedOn": "2026-12-23",
    "recentCount": 5,
-   "priorCount": 5,
+   "priorCount": 4,
    "changes": [
     {
-     "type": "FEWER",
+     "type": "SAME",
      "category": "major_shareholder",
      "recent": 2,
-     "prior": 3,
-     "text": "최대주주·대량보유 공시 2건 — 이전 30일 3건보다 줄었다"
+     "prior": 2,
+     "text": "최대주주·대량보유 공시 2건 (이전 30일과 같음)"
     },
     {
      "type": "FEWER",
@@ -125241,16 +124933,9 @@
    "name": "애경케미칼",
    "filingCount": 21,
    "latestReceivedOn": "2026-12-15",
-   "recentCount": 7,
+   "recentCount": 6,
    "priorCount": 2,
    "changes": [
-    {
-     "type": "FEWER",
-     "category": "merger_split",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 합병·분할·양수도 공시 0건 — 그 이전 30일에는 1건"
-    },
     {
      "type": "NEW_CATEGORY",
      "category": "major_shareholder",
@@ -125287,11 +124972,11 @@
      "text": "최근 30일에 채무보증·담보 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "group",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 기업집단 공시 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 기업집단 공시 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "CORRECTIONS",
@@ -125890,8 +125575,8 @@
    "name": "한국콜마",
    "filingCount": 41,
    "latestReceivedOn": "2026-12-16",
-   "recentCount": 8,
-   "priorCount": 10,
+   "recentCount": 6,
+   "priorCount": 12,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -125931,9 +125616,9 @@
     {
      "type": "FEWER",
      "category": "ir",
-     "recent": 2,
-     "prior": 5,
-     "text": "IR·설명회 공시 2건 — 이전 30일 5건보다 줄었다"
+     "recent": 0,
+     "prior": 7,
+     "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 7건"
     },
     {
      "type": "NEW_CATEGORY",
@@ -126780,7 +126465,7 @@
    "filingCount": 22,
    "latestReceivedOn": "2026-12-17",
    "recentCount": 8,
-   "priorCount": 10,
+   "priorCount": 8,
    "changes": [
     {
      "type": "SAME",
@@ -126795,13 +126480,6 @@
      "recent": 1,
      "prior": 2,
      "text": "임원·주요주주 거래 공시 1건 — 이전 30일 2건보다 줄었다"
-    },
-    {
-     "type": "FEWER",
-     "category": "earnings",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 실적 공시 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "FEWER",
@@ -126825,11 +126503,11 @@
      "text": "투자·출자 공시 2건 — 이전 30일 1건보다 늘었다"
     },
     {
-     "type": "SAME",
+     "type": "NEW_CATEGORY",
      "category": "ir",
      "recent": 1,
-     "prior": 1,
-     "text": "IR·설명회 공시 1건 (이전 30일과 같음)"
+     "prior": 0,
+     "text": "최근 30일에 IR·설명회 공시 1건 — 그 이전 30일에는 0건"
     },
     {
      "type": "FEWER",
@@ -127525,22 +127203,15 @@
    "name": "JB금융지주",
    "filingCount": 46,
    "latestReceivedOn": "2026-12-17",
-   "recentCount": 13,
-   "priorCount": 21,
+   "recentCount": 12,
+   "priorCount": 11,
    "changes": [
     {
-     "type": "MORE",
+     "type": "NEW_CATEGORY",
      "category": "dividend",
      "recent": 5,
-     "prior": 2,
-     "text": "배당 공시 5건 — 이전 30일 2건보다 늘었다"
-    },
-    {
-     "type": "FEWER",
-     "category": "capital_increase",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 유상·무상증자 공시 0건 — 그 이전 30일에는 1건"
+     "prior": 0,
+     "text": "최근 30일에 배당 공시 5건 — 그 이전 30일에는 0건"
     },
     {
      "type": "FEWER",
@@ -127550,18 +127221,11 @@
      "text": "최근 30일에 최대주주·대량보유 공시 0건 — 그 이전 30일에는 1건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "SAME",
      "category": "insider",
-     "recent": 2,
-     "prior": 0,
-     "text": "최근 30일에 임원·주요주주 거래 공시 2건 — 그 이전 30일에는 0건"
-    },
-    {
-     "type": "FEWER",
-     "category": "earnings",
-     "recent": 0,
-     "prior": 4,
-     "text": "최근 30일에 실적 공시 공시 0건 — 그 이전 30일에는 4건"
+     "recent": 1,
+     "prior": 1,
+     "text": "임원·주요주주 거래 공시 1건 (이전 30일과 같음)"
     },
     {
      "type": "FEWER",
@@ -127578,13 +127242,6 @@
      "text": "최근 30일에 주주총회·기준일 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "FEWER",
-     "category": "investment",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 투자·출자 공시 0건 — 그 이전 30일에는 1건"
-    },
-    {
      "type": "MORE",
      "category": "securities_filing",
      "recent": 5,
@@ -127595,15 +127252,15 @@
      "type": "FEWER",
      "category": "ir",
      "recent": 0,
-     "prior": 3,
-     "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 3건"
+     "prior": 2,
+     "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 2건"
     },
     {
      "type": "FEWER",
      "category": "other",
      "recent": 0,
-     "prior": 3,
-     "text": "최근 30일에 기타 공시 0건 — 그 이전 30일에는 3건"
+     "prior": 1,
+     "text": "최근 30일에 기타 공시 0건 — 그 이전 30일에는 1건"
     }
    ],
    "filings": [
@@ -131749,8 +131406,8 @@
    "name": "알테오젠",
    "filingCount": 36,
    "latestReceivedOn": "2026-12-16",
-   "recentCount": 5,
-   "priorCount": 11,
+   "recentCount": 4,
+   "priorCount": 12,
    "changes": [
     {
      "type": "SAME",
@@ -131790,9 +131447,9 @@
     {
      "type": "FEWER",
      "category": "other",
-     "recent": 1,
-     "prior": 2,
-     "text": "기타 공시 1건 — 이전 30일 2건보다 줄었다"
+     "recent": 0,
+     "prior": 3,
+     "text": "최근 30일에 기타 공시 0건 — 그 이전 30일에는 3건"
     },
     {
      "type": "CORRECTIONS",
@@ -132310,15 +131967,15 @@
    "name": "제이앤티씨",
    "filingCount": 21,
    "latestReceivedOn": "2026-12-24",
-   "recentCount": 13,
-   "priorCount": 1,
+   "recentCount": 11,
+   "priorCount": 3,
    "changes": [
     {
-     "type": "NEW_CATEGORY",
+     "type": "SAME",
      "category": "major_shareholder",
-     "recent": 2,
-     "prior": 0,
-     "text": "최근 30일에 최대주주·대량보유 공시 2건 — 그 이전 30일에는 0건"
+     "recent": 1,
+     "prior": 1,
+     "text": "최대주주·대량보유 공시 1건 (이전 30일과 같음)"
     },
     {
      "type": "NEW_CATEGORY",
@@ -132342,11 +131999,11 @@
      "text": "최근 30일에 주주총회·기준일 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "guarantee",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 채무보증·담보 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 채무보증·담보 공시 0건 — 그 이전 30일에는 1건"
     }
    ],
    "filings": [
@@ -135583,7 +135240,7 @@
    "filingCount": 12,
    "latestReceivedOn": "2026-12-15",
    "recentCount": 1,
-   "priorCount": 8,
+   "priorCount": 7,
    "changes": [
     {
      "type": "FEWER",
@@ -135598,13 +135255,6 @@
      "recent": 0,
      "prior": 3,
      "text": "최근 30일에 최대주주·대량보유 공시 0건 — 그 이전 30일에는 3건"
-    },
-    {
-     "type": "FEWER",
-     "category": "earnings",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 실적 공시 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "FEWER",
@@ -136026,8 +135676,8 @@
    "name": "심텍",
    "filingCount": 24,
    "latestReceivedOn": "2026-12-09",
-   "recentCount": 10,
-   "priorCount": 7,
+   "recentCount": 6,
+   "priorCount": 11,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -136037,11 +135687,11 @@
      "text": "최근 30일에 배당 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "equity_linked_bond",
-     "recent": 2,
-     "prior": 0,
-     "text": "최근 30일에 전환사채 등 주식관련사채 공시 2건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 2,
+     "text": "최근 30일에 전환사채 등 주식관련사채 공시 0건 — 그 이전 30일에는 2건"
     },
     {
      "type": "NEW_CATEGORY",
@@ -136100,11 +135750,11 @@
      "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 1건"
     },
     {
-     "type": "MORE",
+     "type": "FEWER",
      "category": "other",
-     "recent": 2,
-     "prior": 1,
-     "text": "기타 공시 2건 — 이전 30일 1건보다 늘었다"
+     "recent": 0,
+     "prior": 3,
+     "text": "최근 30일에 기타 공시 0건 — 그 이전 30일에는 3건"
     }
    ],
    "filings": [
@@ -137374,7 +137024,7 @@
    "filingCount": 17,
    "latestReceivedOn": "2026-12-18",
    "recentCount": 5,
-   "priorCount": 5,
+   "priorCount": 3,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -137399,13 +137049,6 @@
     },
     {
      "type": "FEWER",
-     "category": "earnings",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 실적 공시 공시 0건 — 그 이전 30일에는 1건"
-    },
-    {
-     "type": "FEWER",
      "category": "periodic_report",
      "recent": 0,
      "prior": 1,
@@ -137419,11 +137062,11 @@
      "text": "최근 30일에 주주총회·기준일 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "FEWER",
+     "type": "SAME",
      "category": "ir",
      "recent": 1,
-     "prior": 2,
-     "text": "IR·설명회 공시 1건 — 이전 30일 2건보다 줄었다"
+     "prior": 1,
+     "text": "IR·설명회 공시 1건 (이전 30일과 같음)"
     },
     {
      "type": "CORRECTIONS",
@@ -138497,8 +138140,8 @@
    "name": "에코프로비엠",
    "filingCount": 82,
    "latestReceivedOn": "2026-12-24",
-   "recentCount": 12,
-   "priorCount": 35,
+   "recentCount": 6,
+   "priorCount": 41,
    "changes": [
     {
      "type": "FEWER",
@@ -138522,18 +138165,18 @@
      "text": "최근 30일에 합병·분할·양수도 공시 0건 — 그 이전 30일에는 1건"
     },
     {
-     "type": "MORE",
+     "type": "FEWER",
      "category": "major_shareholder",
-     "recent": 7,
-     "prior": 4,
-     "text": "최대주주·대량보유 공시 7건 — 이전 30일 4건보다 늘었다"
+     "recent": 2,
+     "prior": 9,
+     "text": "최대주주·대량보유 공시 2건 — 이전 30일 9건보다 줄었다"
     },
     {
      "type": "FEWER",
      "category": "insider",
-     "recent": 1,
-     "prior": 20,
-     "text": "임원·주요주주 거래 공시 1건 — 이전 30일 20건보다 줄었다"
+     "recent": 0,
+     "prior": 21,
+     "text": "최근 30일에 임원·주요주주 거래 공시 0건 — 그 이전 30일에는 21건"
     },
     {
      "type": "FEWER",
@@ -138580,9 +138223,9 @@
     {
      "type": "CORRECTIONS",
      "category": null,
-     "recent": 5,
+     "recent": 1,
      "prior": null,
-     "text": "최근 30일 정정 공시 5건 — 정정 전후는 원문 비교로 확인"
+     "text": "최근 30일 정정 공시 1건 — 정정 전후는 원문 비교로 확인"
     }
    ],
    "filings": [
@@ -140059,7 +139702,7 @@
    "filingCount": 9,
    "latestReceivedOn": "2026-12-14",
    "recentCount": 4,
-   "priorCount": 3,
+   "priorCount": 2,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -140067,13 +139710,6 @@
      "recent": 2,
      "prior": 0,
      "text": "최근 30일에 임원·주요주주 거래 공시 2건 — 그 이전 30일에는 0건"
-    },
-    {
-     "type": "FEWER",
-     "category": "earnings",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 실적 공시 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "FEWER",
@@ -141194,29 +140830,22 @@
    "name": "HD현대",
    "filingCount": 37,
    "latestReceivedOn": "2026-12-21",
-   "recentCount": 11,
-   "priorCount": 15,
+   "recentCount": 10,
+   "priorCount": 13,
    "changes": [
     {
-     "type": "FEWER",
+     "type": "NEW_CATEGORY",
      "category": "dividend",
      "recent": 1,
-     "prior": 2,
-     "text": "배당 공시 1건 — 이전 30일 2건보다 줄었다"
-    },
-    {
-     "type": "NEW_CATEGORY",
-     "category": "capital_increase",
-     "recent": 1,
      "prior": 0,
-     "text": "최근 30일에 유상·무상증자 공시 1건 — 그 이전 30일에는 0건"
+     "text": "최근 30일에 배당 공시 1건 — 그 이전 30일에는 0건"
     },
     {
      "type": "FEWER",
-     "category": "equity_linked_bond",
+     "category": "capital_increase",
      "recent": 0,
      "prior": 1,
-     "text": "최근 30일에 전환사채 등 주식관련사채 공시 0건 — 그 이전 30일에는 1건"
+     "text": "최근 30일에 유상·무상증자 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "SAME",
@@ -141746,28 +141375,14 @@
    "filingCount": 25,
    "latestReceivedOn": "2026-12-15",
    "recentCount": 6,
-   "priorCount": 11,
+   "priorCount": 7,
    "changes": [
-    {
-     "type": "FEWER",
-     "category": "dividend",
-     "recent": 0,
-     "prior": 2,
-     "text": "최근 30일에 배당 공시 0건 — 그 이전 30일에는 2건"
-    },
     {
      "type": "FEWER",
      "category": "insider",
      "recent": 1,
      "prior": 5,
      "text": "임원·주요주주 거래 공시 1건 — 이전 30일 5건보다 줄었다"
-    },
-    {
-     "type": "FEWER",
-     "category": "earnings",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 실적 공시 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "FEWER",
@@ -141784,11 +141399,11 @@
      "text": "최근 30일에 주주총회·기준일 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "MORE",
+     "type": "NEW_CATEGORY",
      "category": "investment",
      "recent": 2,
-     "prior": 1,
-     "text": "투자·출자 공시 2건 — 이전 30일 1건보다 늘었다"
+     "prior": 0,
+     "text": "최근 30일에 투자·출자 공시 2건 — 그 이전 30일에는 0건"
     },
     {
      "type": "FEWER",
@@ -142116,8 +141731,8 @@
    "name": "HD건설기계",
    "filingCount": 25,
    "latestReceivedOn": "2026-12-16",
-   "recentCount": 6,
-   "priorCount": 7,
+   "recentCount": 5,
+   "priorCount": 8,
    "changes": [
     {
      "type": "FEWER",
@@ -142155,11 +141770,11 @@
      "text": "최근 30일에 주주총회·기준일 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "MORE",
+     "type": "SAME",
      "category": "group",
-     "recent": 3,
-     "prior": 1,
-     "text": "기업집단 공시 공시 3건 — 이전 30일 1건보다 늘었다"
+     "recent": 2,
+     "prior": 2,
+     "text": "기업집단 공시 공시 2건 (이전 30일과 같음)"
     }
    ],
    "filings": [
@@ -143115,7 +142730,7 @@
    "filingCount": 41,
    "latestReceivedOn": "2026-12-23",
    "recentCount": 14,
-   "priorCount": 9,
+   "priorCount": 6,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -143130,13 +142745,6 @@
      "recent": 6,
      "prior": 1,
      "text": "판매·공급계약 공시 6건 — 이전 30일 1건보다 늘었다"
-    },
-    {
-     "type": "FEWER",
-     "category": "earnings",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 실적 공시 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "FEWER",
@@ -143160,18 +142768,11 @@
      "text": "투자·출자 공시 2건 — 이전 30일 1건보다 늘었다"
     },
     {
-     "type": "FEWER",
-     "category": "ir",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 1건"
-    },
-    {
      "type": "MORE",
      "category": "group",
      "recent": 4,
-     "prior": 3,
-     "text": "기업집단 공시 공시 4건 — 이전 30일 3건보다 늘었다"
+     "prior": 2,
+     "text": "기업집단 공시 공시 4건 — 이전 30일 2건보다 늘었다"
     },
     {
      "type": "FEWER",
@@ -144493,8 +144094,8 @@
    "name": "에이피알",
    "filingCount": 21,
    "latestReceivedOn": "2026-12-15",
-   "recentCount": 8,
-   "priorCount": 5,
+   "recentCount": 6,
+   "priorCount": 7,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -144539,11 +144140,11 @@
      "text": "최근 30일에 주주총회·기준일 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "investment",
-     "recent": 3,
-     "prior": 0,
-     "text": "최근 30일에 투자·출자 공시 3건 — 그 이전 30일에는 0건"
+     "recent": 1,
+     "prior": 2,
+     "text": "투자·출자 공시 1건 — 이전 30일 2건보다 줄었다"
     },
     {
      "type": "FEWER",
@@ -144832,8 +144433,8 @@
    "name": "케이뱅크",
    "filingCount": 12,
    "latestReceivedOn": "2026-12-14",
-   "recentCount": 2,
-   "priorCount": 2,
+   "recentCount": 1,
+   "priorCount": 3,
    "changes": [
     {
      "type": "FEWER",
@@ -144857,11 +144458,11 @@
      "text": "최근 30일에 주주총회·기준일 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "group",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 기업집단 공시 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 기업집단 공시 공시 0건 — 그 이전 30일에는 1건"
     }
    ],
    "filings": [
@@ -145584,8 +145185,8 @@
    "name": "BGF리테일",
    "filingCount": 18,
    "latestReceivedOn": "2026-12-04",
-   "recentCount": 7,
-   "priorCount": 8,
+   "recentCount": 6,
+   "priorCount": 9,
    "changes": [
     {
      "type": "FEWER",
@@ -145637,11 +145238,11 @@
      "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 3건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "MORE",
      "category": "group",
-     "recent": 3,
-     "prior": 0,
-     "text": "최근 30일에 기업집단 공시 공시 3건 — 그 이전 30일에는 0건"
+     "recent": 2,
+     "prior": 1,
+     "text": "기업집단 공시 공시 2건 — 이전 30일 1건보다 늘었다"
     }
    ],
    "filings": [
@@ -146157,15 +145758,15 @@
    "name": "롯데이노베이트",
    "filingCount": 7,
    "latestReceivedOn": "2026-12-15",
-   "recentCount": 3,
-   "priorCount": 3,
+   "recentCount": 1,
+   "priorCount": 5,
    "changes": [
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "insider",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 임원·주요주주 거래 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 임원·주요주주 거래 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "FEWER",
@@ -146196,11 +145797,11 @@
      "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 1건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "group",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 기업집단 공시 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 기업집단 공시 공시 0건 — 그 이전 30일에는 1건"
     }
    ],
    "filings": [
@@ -147176,7 +146777,7 @@
    "name": "IPARK현대산업개발",
    "filingCount": 54,
    "latestReceivedOn": "2026-12-24",
-   "recentCount": 16,
+   "recentCount": 15,
    "priorCount": 9,
    "changes": [
     {
@@ -147222,18 +146823,18 @@
      "text": "IR·설명회 공시 1건 (이전 30일과 같음)"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "SAME",
      "category": "group",
-     "recent": 2,
-     "prior": 0,
-     "text": "최근 30일에 기업집단 공시 공시 2건 — 그 이전 30일에는 0건"
+     "recent": 1,
+     "prior": 1,
+     "text": "기업집단 공시 공시 1건 (이전 30일과 같음)"
     },
     {
      "type": "MORE",
      "category": "other",
      "recent": 5,
-     "prior": 4,
-     "text": "기타 공시 5건 — 이전 30일 4건보다 늘었다"
+     "prior": 3,
+     "text": "기타 공시 5건 — 이전 30일 3건보다 늘었다"
     },
     {
      "type": "CORRECTIONS",
@@ -147731,8 +147332,8 @@
    "name": "에이치브이엠",
    "filingCount": 21,
    "latestReceivedOn": "2026-12-18",
-   "recentCount": 5,
-   "priorCount": 8,
+   "recentCount": 4,
+   "priorCount": 9,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -147744,9 +147345,9 @@
     {
      "type": "FEWER",
      "category": "contract",
-     "recent": 3,
-     "prior": 5,
-     "text": "판매·공급계약 공시 3건 — 이전 30일 5건보다 줄었다"
+     "recent": 2,
+     "prior": 6,
+     "text": "판매·공급계약 공시 2건 — 이전 30일 6건보다 줄었다"
     },
     {
      "type": "FEWER",
@@ -148684,14 +148285,14 @@
    "filingCount": 26,
    "latestReceivedOn": "2026-12-22",
    "recentCount": 3,
-   "priorCount": 12,
+   "priorCount": 11,
    "changes": [
     {
-     "type": "MORE",
+     "type": "NEW_CATEGORY",
      "category": "contract",
      "recent": 2,
-     "prior": 1,
-     "text": "판매·공급계약 공시 2건 — 이전 30일 1건보다 늘었다"
+     "prior": 0,
+     "text": "최근 30일에 판매·공급계약 공시 2건 — 그 이전 30일에는 0건"
     },
     {
      "type": "FEWER",
@@ -150980,7 +150581,7 @@
    "filingCount": 48,
    "latestReceivedOn": "2026-12-23",
    "recentCount": 10,
-   "priorCount": 11,
+   "priorCount": 9,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -151007,8 +150608,8 @@
      "type": "MORE",
      "category": "securities_filing",
      "recent": 7,
-     "prior": 5,
-     "text": "증권신고·발행 공시 7건 — 이전 30일 5건보다 늘었다"
+     "prior": 4,
+     "text": "증권신고·발행 공시 7건 — 이전 30일 4건보다 늘었다"
     },
     {
      "type": "FEWER",
@@ -151018,11 +150619,11 @@
      "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 2건"
     },
     {
-     "type": "SAME",
+     "type": "NEW_CATEGORY",
      "category": "other",
      "recent": 1,
-     "prior": 1,
-     "text": "기타 공시 1건 (이전 30일과 같음)"
+     "prior": 0,
+     "text": "최근 30일에 기타 공시 1건 — 그 이전 30일에는 0건"
     }
    ],
    "filings": [
@@ -151907,8 +151508,8 @@
    "name": "HD현대에너지솔루션",
    "filingCount": 7,
    "latestReceivedOn": "2026-12-11",
-   "recentCount": 3,
-   "priorCount": 1,
+   "recentCount": 2,
+   "priorCount": 2,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -151932,11 +151533,11 @@
      "text": "최근 30일에 주주총회·기준일 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "group",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 기업집단 공시 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 기업집단 공시 공시 0건 — 그 이전 30일에는 1건"
     }
    ],
    "filings": [
@@ -152527,8 +152128,8 @@
    "name": "SK바이오팜",
    "filingCount": 26,
    "latestReceivedOn": "2026-12-17",
-   "recentCount": 5,
-   "priorCount": 5,
+   "recentCount": 3,
+   "priorCount": 7,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -152566,18 +152167,18 @@
      "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 2건"
     },
     {
-     "type": "NEW_CATEGORY",
-     "category": "group",
-     "recent": 2,
-     "prior": 0,
-     "text": "최근 30일에 기업집단 공시 공시 2건 — 그 이전 30일에는 0건"
-    },
-    {
      "type": "SAME",
-     "category": "other",
+     "category": "group",
      "recent": 1,
      "prior": 1,
-     "text": "기타 공시 1건 (이전 30일과 같음)"
+     "text": "기업집단 공시 공시 1건 (이전 30일과 같음)"
+    },
+    {
+     "type": "FEWER",
+     "category": "other",
+     "recent": 0,
+     "prior": 2,
+     "text": "최근 30일에 기타 공시 0건 — 그 이전 30일에는 2건"
     }
    ],
    "filings": [
@@ -153384,8 +152985,8 @@
    "name": "HD현대중공업",
    "filingCount": 68,
    "latestReceivedOn": "2026-12-24",
-   "recentCount": 14,
-   "priorCount": 31,
+   "recentCount": 12,
+   "priorCount": 33,
    "changes": [
     {
      "type": "FEWER",
@@ -153397,9 +152998,9 @@
     {
      "type": "FEWER",
      "category": "insider",
-     "recent": 6,
-     "prior": 14,
-     "text": "임원·주요주주 거래 공시 6건 — 이전 30일 14건보다 줄었다"
+     "recent": 4,
+     "prior": 16,
+     "text": "임원·주요주주 거래 공시 4건 — 이전 30일 16건보다 줄었다"
     },
     {
      "type": "FEWER",
@@ -155265,7 +154866,7 @@
    "filingCount": 61,
    "latestReceivedOn": "2026-12-22",
    "recentCount": 7,
-   "priorCount": 18,
+   "priorCount": 16,
    "changes": [
     {
      "type": "FEWER",
@@ -155285,8 +154886,8 @@
      "type": "FEWER",
      "category": "contract",
      "recent": 6,
-     "prior": 10,
-     "text": "판매·공급계약 공시 6건 — 이전 30일 10건보다 줄었다"
+     "prior": 9,
+     "text": "판매·공급계약 공시 6건 — 이전 30일 9건보다 줄었다"
     },
     {
      "type": "FEWER",
@@ -155320,8 +154921,8 @@
      "type": "FEWER",
      "category": "ir",
      "recent": 0,
-     "prior": 2,
-     "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 2건"
+     "prior": 1,
+     "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "CORRECTIONS",
@@ -156548,7 +156149,7 @@
    "filingCount": 54,
    "latestReceivedOn": "2026-12-22",
    "recentCount": 28,
-   "priorCount": 7,
+   "priorCount": 5,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -156617,8 +156218,8 @@
      "type": "MORE",
      "category": "other",
      "recent": 6,
-     "prior": 3,
-     "text": "기타 공시 6건 — 이전 30일 3건보다 늘었다"
+     "prior": 1,
+     "text": "기타 공시 6건 — 이전 30일 1건보다 늘었다"
     },
     {
      "type": "CORRECTIONS",
@@ -157131,8 +156732,8 @@
    "name": "하이브",
    "filingCount": 32,
    "latestReceivedOn": "2026-12-16",
-   "recentCount": 4,
-   "priorCount": 19,
+   "recentCount": 3,
+   "priorCount": 17,
    "changes": [
     {
      "type": "FEWER",
@@ -157145,8 +156746,8 @@
      "type": "FEWER",
      "category": "capital_increase",
      "recent": 0,
-     "prior": 2,
-     "text": "최근 30일에 유상·무상증자 공시 0건 — 그 이전 30일에는 2건"
+     "prior": 1,
+     "text": "최근 30일에 유상·무상증자 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "FEWER",
@@ -157180,15 +156781,15 @@
      "type": "FEWER",
      "category": "investment",
      "recent": 0,
-     "prior": 5,
-     "text": "최근 30일에 투자·출자 공시 0건 — 그 이전 30일에는 5건"
+     "prior": 3,
+     "text": "최근 30일에 투자·출자 공시 0건 — 그 이전 30일에는 3건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "group",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 기업집단 공시 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 기업집단 공시 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "FEWER",
@@ -158265,15 +157866,15 @@
    "name": "솔브레인",
    "filingCount": 36,
    "latestReceivedOn": "2026-12-21",
-   "recentCount": 27,
-   "priorCount": 6,
+   "recentCount": 25,
+   "priorCount": 8,
    "changes": [
     {
-     "type": "NEW_CATEGORY",
+     "type": "SAME",
      "category": "buyback",
-     "recent": 2,
-     "prior": 0,
-     "text": "최근 30일에 자기주식 취득·처분 공시 2건 — 그 이전 30일에는 0건"
+     "recent": 1,
+     "prior": 1,
+     "text": "자기주식 취득·처분 공시 1건 (이전 30일과 같음)"
     },
     {
      "type": "MORE",
@@ -158297,11 +157898,11 @@
      "text": "최근 30일에 정기보고서 공시 0건 — 그 이전 30일에는 1건"
     },
     {
-     "type": "MORE",
+     "type": "FEWER",
      "category": "shareholder_meeting",
-     "recent": 2,
-     "prior": 1,
-     "text": "주주총회·기준일 공시 2건 — 이전 30일 1건보다 늘었다"
+     "recent": 1,
+     "prior": 2,
+     "text": "주주총회·기준일 공시 1건 — 이전 30일 2건보다 줄었다"
     },
     {
      "type": "NEW_CATEGORY",
@@ -159052,8 +158653,8 @@
    "name": "SK아이이테크놀로지",
    "filingCount": 25,
    "latestReceivedOn": "2026-12-24",
-   "recentCount": 7,
-   "priorCount": 11,
+   "recentCount": 6,
+   "priorCount": 12,
    "changes": [
     {
      "type": "FEWER",
@@ -159084,11 +158685,11 @@
      "text": "주주총회·기준일 공시 2건 — 이전 30일 4건보다 줄었다"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "group",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 기업집단 공시 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 기업집단 공시 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "NEW_CATEGORY",
@@ -159974,7 +159575,7 @@
    "filingCount": 45,
    "latestReceivedOn": "2026-12-24",
    "recentCount": 21,
-   "priorCount": 9,
+   "priorCount": 8,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -159994,8 +159595,8 @@
      "type": "MORE",
      "category": "contract",
      "recent": 7,
-     "prior": 3,
-     "text": "판매·공급계약 공시 7건 — 이전 30일 3건보다 늘었다"
+     "prior": 2,
+     "text": "판매·공급계약 공시 7건 — 이전 30일 2건보다 늘었다"
     },
     {
      "type": "FEWER",
@@ -162107,8 +161708,8 @@
    "name": "에코프로에이치엔",
    "filingCount": 29,
    "latestReceivedOn": "2026-12-16",
-   "recentCount": 5,
-   "priorCount": 10,
+   "recentCount": 4,
+   "priorCount": 11,
    "changes": [
     {
      "type": "SAME",
@@ -162167,11 +161768,11 @@
      "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 1건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "group",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 기업집단 공시 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 기업집단 공시 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "CORRECTIONS",
@@ -164725,8 +164326,8 @@
    "name": "LS머트리얼즈",
    "filingCount": 5,
    "latestReceivedOn": "2026-12-16",
-   "recentCount": 2,
-   "priorCount": 1,
+   "recentCount": 1,
+   "priorCount": 2,
    "changes": [
     {
      "type": "FEWER",
@@ -164743,11 +164344,11 @@
      "text": "최근 30일에 주주총회·기준일 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "group",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 기업집단 공시 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 기업집단 공시 공시 0건 — 그 이전 30일에는 1건"
     }
    ],
    "filings": [
@@ -165534,8 +165135,8 @@
    "name": "파두",
    "filingCount": 36,
    "latestReceivedOn": "2026-12-24",
-   "recentCount": 10,
-   "priorCount": 15,
+   "recentCount": 9,
+   "priorCount": 16,
    "changes": [
     {
      "type": "FEWER",
@@ -165559,11 +165160,11 @@
      "text": "임원·주요주주 거래 공시 1건 — 이전 30일 3건보다 줄었다"
     },
     {
-     "type": "MORE",
+     "type": "SAME",
      "category": "contract",
-     "recent": 5,
-     "prior": 3,
-     "text": "판매·공급계약 공시 5건 — 이전 30일 3건보다 늘었다"
+     "recent": 4,
+     "prior": 4,
+     "text": "판매·공급계약 공시 4건 (이전 30일과 같음)"
     },
     {
      "type": "FEWER",
@@ -166049,7 +165650,7 @@
    "filingCount": 25,
    "latestReceivedOn": "2026-12-17",
    "recentCount": 9,
-   "priorCount": 8,
+   "priorCount": 7,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -166076,8 +165677,8 @@
      "type": "FEWER",
      "category": "insider",
      "recent": 0,
-     "prior": 3,
-     "text": "최근 30일에 임원·주요주주 거래 공시 0건 — 그 이전 30일에는 3건"
+     "prior": 2,
+     "text": "최근 30일에 임원·주요주주 거래 공시 0건 — 그 이전 30일에는 2건"
     },
     {
      "type": "FEWER",
@@ -166435,7 +166036,7 @@
    "filingCount": 18,
    "latestReceivedOn": "2026-12-23",
    "recentCount": 7,
-   "priorCount": 7,
+   "priorCount": 6,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -166464,13 +166065,6 @@
      "recent": 0,
      "prior": 1,
      "text": "최근 30일에 판매·공급계약 공시 0건 — 그 이전 30일에는 1건"
-    },
-    {
-     "type": "FEWER",
-     "category": "earnings",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 실적 공시 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "MORE",
@@ -166725,8 +166319,8 @@
    "name": "에코프로머티",
    "filingCount": 23,
    "latestReceivedOn": "2026-12-24",
-   "recentCount": 8,
-   "priorCount": 6,
+   "recentCount": 7,
+   "priorCount": 7,
    "changes": [
     {
      "type": "MORE",
@@ -166771,11 +166365,11 @@
      "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 1건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "group",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 기업집단 공시 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 기업집단 공시 공시 0건 — 그 이전 30일에는 1건"
     }
    ],
    "filings": [
@@ -167062,8 +166656,8 @@
    "name": "한화갤러리아",
    "filingCount": 13,
    "latestReceivedOn": "2026-12-16",
-   "recentCount": 5,
-   "priorCount": 3,
+   "recentCount": 4,
+   "priorCount": 4,
    "changes": [
     {
      "type": "FEWER",
@@ -167094,11 +166688,11 @@
      "text": "최근 30일에 투자·출자 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "MORE",
+     "type": "FEWER",
      "category": "rumor",
-     "recent": 2,
-     "prior": 1,
-     "text": "풍문·조회공시 공시 2건 — 이전 30일 1건보다 늘었다"
+     "recent": 1,
+     "prior": 2,
+     "text": "풍문·조회공시 공시 1건 — 이전 30일 2건보다 줄었다"
     },
     {
      "type": "NEW_CATEGORY",
@@ -167272,8 +166866,8 @@
    "name": "현대그린푸드",
    "filingCount": 18,
    "latestReceivedOn": "2026-12-16",
-   "recentCount": 5,
-   "priorCount": 8,
+   "recentCount": 4,
+   "priorCount": 9,
    "changes": [
     {
      "type": "FEWER",
@@ -167318,11 +166912,11 @@
      "text": "최근 30일에 주주총회·기준일 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "MORE",
+     "type": "FEWER",
      "category": "investment",
-     "recent": 2,
-     "prior": 1,
-     "text": "투자·출자 공시 2건 — 이전 30일 1건보다 늘었다"
+     "recent": 1,
+     "prior": 2,
+     "text": "투자·출자 공시 1건 — 이전 30일 2건보다 줄었다"
     },
     {
      "type": "FEWER",
@@ -167341,9 +166935,9 @@
     {
      "type": "CORRECTIONS",
      "category": null,
-     "recent": 2,
+     "recent": 1,
      "prior": null,
-     "text": "최근 30일 정정 공시 2건 — 정정 전후는 원문 비교로 확인"
+     "text": "최근 30일 정정 공시 1건 — 정정 전후는 원문 비교로 확인"
     }
    ],
    "filings": [
@@ -167571,7 +167165,7 @@
    "filingCount": 13,
    "latestReceivedOn": "2026-12-16",
    "recentCount": 3,
-   "priorCount": 5,
+   "priorCount": 3,
    "changes": [
     {
      "type": "FEWER",
@@ -167596,24 +167190,17 @@
     },
     {
      "type": "FEWER",
-     "category": "investment",
-     "recent": 0,
-     "prior": 1,
-     "text": "최근 30일에 투자·출자 공시 0건 — 그 이전 30일에는 1건"
-    },
-    {
-     "type": "FEWER",
      "category": "ir",
      "recent": 0,
      "prior": 1,
      "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 1건"
     },
     {
-     "type": "MORE",
+     "type": "NEW_CATEGORY",
      "category": "group",
      "recent": 2,
-     "prior": 1,
-     "text": "기업집단 공시 공시 2건 — 이전 30일 1건보다 늘었다"
+     "prior": 0,
+     "text": "최근 30일에 기업집단 공시 공시 2건 — 그 이전 30일에는 0건"
     },
     {
      "type": "CORRECTIONS",
@@ -168192,15 +167779,15 @@
    "name": "지투지바이오",
    "filingCount": 13,
    "latestReceivedOn": "2026-12-17",
-   "recentCount": 3,
-   "priorCount": 2,
+   "recentCount": 2,
+   "priorCount": 3,
    "changes": [
     {
-     "type": "SAME",
+     "type": "FEWER",
      "category": "insider",
-     "recent": 1,
-     "prior": 1,
-     "text": "임원·주요주주 거래 공시 1건 (이전 30일과 같음)"
+     "recent": 0,
+     "prior": 2,
+     "text": "최근 30일에 임원·주요주주 거래 공시 0건 — 그 이전 30일에는 2건"
     },
     {
      "type": "FEWER",
@@ -168795,8 +168382,8 @@
    "name": "동국제강",
    "filingCount": 14,
    "latestReceivedOn": "2026-12-16",
-   "recentCount": 9,
-   "priorCount": 2,
+   "recentCount": 8,
+   "priorCount": 3,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -168827,11 +168414,11 @@
      "text": "최근 30일에 주주총회·기준일 공시 4건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "group",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 기업집단 공시 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 기업집단 공시 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "NEW_CATEGORY",
@@ -170169,8 +169756,8 @@
    "name": "온코닉테라퓨틱스",
    "filingCount": 14,
    "latestReceivedOn": "2026-12-24",
-   "recentCount": 6,
-   "priorCount": 4,
+   "recentCount": 4,
+   "priorCount": 6,
    "changes": [
     {
      "type": "NEW_CATEGORY",
@@ -170187,11 +169774,11 @@
      "text": "최근 30일에 정기보고서 공시 0건 — 그 이전 30일에는 1건"
     },
     {
-     "type": "MORE",
+     "type": "FEWER",
      "category": "shareholder_meeting",
-     "recent": 2,
-     "prior": 1,
-     "text": "주주총회·기준일 공시 2건 — 이전 30일 1건보다 늘었다"
+     "recent": 1,
+     "prior": 2,
+     "text": "주주총회·기준일 공시 1건 — 이전 30일 2건보다 줄었다"
     },
     {
      "type": "SAME",
@@ -170201,11 +169788,11 @@
      "text": "IR·설명회 공시 1건 (이전 30일과 같음)"
     },
     {
-     "type": "MORE",
+     "type": "FEWER",
      "category": "other",
-     "recent": 2,
-     "prior": 1,
-     "text": "기타 공시 2건 — 이전 30일 1건보다 늘었다"
+     "recent": 1,
+     "prior": 2,
+     "text": "기타 공시 1건 — 이전 30일 2건보다 줄었다"
     },
     {
      "type": "CORRECTIONS",
@@ -170642,8 +170229,8 @@
    "name": "달바글로벌",
    "filingCount": 28,
    "latestReceivedOn": "2026-12-16",
-   "recentCount": 6,
-   "priorCount": 9,
+   "recentCount": 5,
+   "priorCount": 8,
    "changes": [
     {
      "type": "SAME",
@@ -170656,8 +170243,8 @@
      "type": "FEWER",
      "category": "buyback",
      "recent": 0,
-     "prior": 3,
-     "text": "최근 30일에 자기주식 취득·처분 공시 0건 — 그 이전 30일에는 3건"
+     "prior": 2,
+     "text": "최근 30일에 자기주식 취득·처분 공시 0건 — 그 이전 30일에는 2건"
     },
     {
      "type": "MORE",
@@ -170695,18 +170282,18 @@
      "text": "최근 30일에 주주총회·기준일 공시 1건 — 그 이전 30일에는 0건"
     },
     {
-     "type": "NEW_CATEGORY",
+     "type": "FEWER",
      "category": "ir",
-     "recent": 1,
-     "prior": 0,
-     "text": "최근 30일에 IR·설명회 공시 1건 — 그 이전 30일에는 0건"
+     "recent": 0,
+     "prior": 1,
+     "text": "최근 30일에 IR·설명회 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "FEWER",
      "category": "other",
      "recent": 0,
-     "prior": 2,
-     "text": "최근 30일에 기타 공시 0건 — 그 이전 30일에는 2건"
+     "prior": 1,
+     "text": "최근 30일에 기타 공시 0건 — 그 이전 30일에는 1건"
     },
     {
      "type": "CORRECTIONS",
