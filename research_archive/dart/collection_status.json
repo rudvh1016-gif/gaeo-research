@@ -3,25 +3,25 @@
   "byKind": {
    "detail": 0,
    "financial": 0,
-   "list": 9,
+   "list": 18,
    "mapping": 0,
    "other": 0
   },
   "day": "2026-12-25",
   "deferrable_allowed": true,
   "deferrable_cutoff": 6500,
-  "deferrable_headroom": 6491,
+  "deferrable_headroom": 6482,
   "deferrable_reserve": 1500,
   "hard_limit": 10000,
   "normal_target_per_day": 500,
   "note": "10,000건은 안전 상한이지 목표가 아니다. 평상시 수백 회 수준을 지향한다.",
   "observation_notice": 4000,
-  "remaining": 9991,
-  "requests_today": 9,
-  "runs_today": 0,
+  "remaining": 9982,
+  "requests_today": 18,
+  "runs_today": 1,
   "soft_budget": 8000,
   "status": "BUDGET_OK",
-  "usage_pct_of_hard_limit": 0.09
+  "usage_pct_of_hard_limit": 0.18
  },
  "catchUp": {
   "behindDays": 0,
@@ -34,9 +34,9 @@
   "api_errors": 0,
   "bytes_received": 196456,
   "detail_requests": 0,
-  "duplicate_skipped": 27,
+  "duplicate_skipped": 216,
   "list_requests": 9,
-  "matched_gaeo_filings": 189,
+  "matched_gaeo_filings": 0,
   "new_filings_detected": 780,
   "no_data_responses": 1,
   "pages_fetched": 9,
@@ -45,29 +45,20 @@
   "unmatched_filings": 564
  },
  "errors": [],
- "eventState": "EVENT_DETECTED",
- "eventsAcknowledged": 189,
- "eventsFound": 189,
- "eventsStored": 189,
- "finishedAt": "2026-12-24T15:39:43.138727+00:00",
+ "eventState": "NO_OFFICIAL_EVENT_DETECTED",
+ "eventsAcknowledged": 0,
+ "eventsFound": 0,
+ "eventsStored": 0,
+ "finishedAt": "2026-12-25T02:25:54.002798+00:00",
  "hasApiKey": true,
  "kstToday": "2026-12-25",
  "lastComplete": {
-  "coveredUntil": "2026-12-24T15:39:43.138727+00:00",
-  "finishedAt": "2026-12-24T15:39:43.138727+00:00",
+  "coveredUntil": "2026-12-25T02:25:54.002798+00:00",
+  "finishedAt": "2026-12-25T02:25:54.002798+00:00",
   "windowEnd": "2026-12-25",
   "windowStart": "2026-12-24"
  },
- "maintenance": [
-  {
-   "compressedBytes": 7452,
-   "compressionRatio": 0.0567,
-   "day": "2026-12-24",
-   "rawBytes": 131486,
-   "recordCount": 216,
-   "status": "OK"
-  }
- ],
+ "maintenance": [],
  "note": "DART 수집 전용. research_v1.0 / v1.1 판단에 사용하지 않는다. 최초 사용 버전은 research_v2.0이다.",
  "pagination": {
   "coverage_complete": true,
@@ -98,8 +89,8 @@
   "end": "2026-12-25",
   "start": "2026-12-24"
  },
- "ranAt": "2026-12-24T15:39:20.334020+00:00",
+ "ranAt": "2026-12-25T02:25:45.522642+00:00",
  "seenTotal": 15696,
- "startedAt": "2026-12-24T15:39:20.336293+00:00",
+ "startedAt": "2026-12-25T02:25:45.525837+00:00",
  "status": "OK"
 }
