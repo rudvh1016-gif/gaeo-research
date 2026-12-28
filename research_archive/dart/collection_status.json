@@ -3,25 +3,25 @@
   "byKind": {
    "detail": 0,
    "financial": 0,
-   "list": 2498,
-   "mapping": 1,
+   "list": 4572,
+   "mapping": 2,
    "other": 0
   },
   "day": "2026-12-28",
   "deferrable_allowed": true,
   "deferrable_cutoff": 6500,
-  "deferrable_headroom": 4001,
+  "deferrable_headroom": 1926,
   "deferrable_reserve": 1500,
   "hard_limit": 10000,
   "normal_target_per_day": 500,
   "note": "10,000건은 안전 상한이지 목표가 아니다. 평상시 수백 회 수준을 지향한다.",
   "observation_notice": 4000,
-  "remaining": 7501,
-  "requests_today": 2499,
-  "runs_today": 1,
+  "remaining": 5426,
+  "requests_today": 4574,
+  "runs_today": 4,
   "soft_budget": 8000,
   "status": "BUDGET_OK",
-  "usage_pct_of_hard_limit": 24.99
+  "usage_pct_of_hard_limit": 45.74
  },
  "catchUp": {
   "behindDays": 0,
@@ -32,29 +32,29 @@
  "coverageReasons": [],
  "efficiency": {
   "api_errors": 0,
-  "bytes_received": 130,
+  "bytes_received": 34395,
   "detail_requests": 0,
   "duplicate_skipped": 0,
-  "list_requests": 2,
-  "matched_gaeo_filings": 0,
-  "new_filings_detected": 0,
-  "no_data_responses": 2,
-  "pages_fetched": 2,
+  "list_requests": 3,
+  "matched_gaeo_filings": 36,
+  "new_filings_detected": 137,
+  "no_data_responses": 1,
+  "pages_fetched": 3,
   "processing_duration_sec": null,
-  "requests_per_run": 2,
-  "unmatched_filings": 0
+  "requests_per_run": 3,
+  "unmatched_filings": 101
  },
  "errors": [],
- "eventState": "NO_OFFICIAL_EVENT_DETECTED",
- "eventsAcknowledged": 0,
- "eventsFound": 0,
- "eventsStored": 0,
- "finishedAt": "2026-12-27T17:50:23.806528+00:00",
+ "eventState": "EVENT_DETECTED",
+ "eventsAcknowledged": 36,
+ "eventsFound": 36,
+ "eventsStored": 36,
+ "finishedAt": "2026-12-28T02:32:02.342563+00:00",
  "hasApiKey": true,
  "kstToday": "2026-12-28",
  "lastComplete": {
-  "coveredUntil": "2026-12-27T17:50:23.806528+00:00",
-  "finishedAt": "2026-12-27T17:50:23.806528+00:00",
+  "coveredUntil": "2026-12-28T02:32:02.342563+00:00",
+  "finishedAt": "2026-12-28T02:32:02.342563+00:00",
   "windowEnd": "2026-12-28",
   "windowStart": "2026-12-27"
  },
@@ -74,13 +74,13 @@
     "coverageComplete": true,
     "day": "2026-12-28",
     "incompleteReasons": [],
-    "pagesFetched": 1,
-    "totalPagesReported": null
+    "pagesFetched": 2,
+    "totalPagesReported": 2
    }
   ],
   "incomplete_reasons": [],
   "page_limit": 30,
-  "pages_fetched": 2,
+  "pages_fetched": 3,
   "total_pages_reported": null
  },
  "pendingRetryNext": 0,
@@ -89,8 +89,8 @@
   "end": "2026-12-28",
   "start": "2026-12-27"
  },
- "ranAt": "2026-12-27T17:50:22.364866+00:00",
- "seenTotal": 15696,
- "startedAt": "2026-12-27T17:50:22.367990+00:00",
+ "ranAt": "2026-12-28T02:31:59.570557+00:00",
+ "seenTotal": 15732,
+ "startedAt": "2026-12-28T02:31:59.573823+00:00",
  "status": "OK"
 }
