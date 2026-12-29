@@ -36,7 +36,7 @@ COLLECT = re.compile(r'finance\.naver\.com|stock\.naver\.com|api\.stock\.naver|p
 PRODUCER_OK_HOSTS = {'opendart.fss.or.kr', 'dart.fss.or.kr', 'gaeoteam.com'}  # gaeoteam.com: 주석 속 자기 사이트 주소
 TEXT_EXT = ('.py', '.js', '.json', '.html', '.css', '.md', '.yml', '.yaml', '.txt', '.xml')
 # 사이트에 실어도 되는 것(허용목록). 이 밖의 파일이 _site 에 있으면 실패.
-SITE_ALLOW = re.compile(r'^(index\.html|404\.html|about\.html|disclaimer\.html|privacy\.html|contact\.html|disclosure-research\.html|'
+SITE_ALLOW = re.compile(r'^(rm/index\.html|index\.html|404\.html|about\.html|disclaimer\.html|privacy\.html|contact\.html|disclosure-research\.html|'
                         r'study\.html|learn\.html|calculators\.html|sitemap\.xml|robots\.txt|\.nojekyll|CNAME|dart_today\.js|'
                         r'assets/(site\.css|site\.js|articles\.js|calc-widgets\.js|disclosure-research\.js|research-summary\.json)|'
                         r'assets/fonts/wanted-sans/(OFL\.txt|WantedSansVariable\.css|woff2/WantedSansVariable\.split\.\d+\.woff2)|'
