@@ -3,94 +3,103 @@
   "byKind": {
    "detail": 0,
    "financial": 0,
-   "list": 2351,
-   "mapping": 2,
+   "list": 17,
+   "mapping": 0,
    "other": 0
   },
-  "day": "2026-12-30",
+  "day": "2026-12-31",
   "deferrable_allowed": true,
   "deferrable_cutoff": 6500,
-  "deferrable_headroom": 4147,
+  "deferrable_headroom": 6483,
   "deferrable_reserve": 1500,
   "hard_limit": 10000,
   "normal_target_per_day": 500,
   "note": "10,000건은 안전 상한이지 목표가 아니다. 평상시 수백 회 수준을 지향한다.",
   "observation_notice": 4000,
-  "remaining": 7647,
-  "requests_today": 2353,
-  "runs_today": 4,
+  "remaining": 9983,
+  "requests_today": 17,
+  "runs_today": 0,
   "soft_budget": 8000,
   "status": "BUDGET_OK",
-  "usage_pct_of_hard_limit": 23.53
+  "usage_pct_of_hard_limit": 0.17
  },
  "catchUp": {
   "behindDays": 0,
   "state": "CAUGHT_UP",
-  "today": "2026-12-30"
+  "today": "2026-12-31"
  },
  "coverageNote": "NO_OFFICIAL_EVENT_DETECTED는 '뉴스 없음'이 아니다. 일반 언론뉴스 Coverage가 없어서 공식 공시만 본 결과다.",
  "coverageReasons": [],
  "efficiency": {
   "api_errors": 0,
-  "bytes_received": 367400,
+  "bytes_received": 410971,
   "detail_requests": 0,
-  "duplicate_skipped": 203,
-  "list_requests": 15,
-  "matched_gaeo_filings": 61,
-  "new_filings_detected": 1414,
+  "duplicate_skipped": 61,
+  "list_requests": 17,
+  "matched_gaeo_filings": 259,
+  "new_filings_detected": 1566,
   "no_data_responses": 0,
-  "pages_fetched": 15,
+  "pages_fetched": 17,
   "processing_duration_sec": null,
-  "requests_per_run": 15,
-  "unmatched_filings": 1150
+  "requests_per_run": 17,
+  "unmatched_filings": 1246
  },
  "errors": [],
  "eventState": "EVENT_DETECTED",
- "eventsAcknowledged": 61,
- "eventsFound": 61,
- "eventsStored": 61,
- "finishedAt": "2026-12-30T03:11:57.916893+00:00",
+ "eventsAcknowledged": 259,
+ "eventsFound": 259,
+ "eventsStored": 259,
+ "finishedAt": "2026-12-30T16:00:14.793175+00:00",
  "hasApiKey": true,
- "kstToday": "2026-12-30",
+ "kstToday": "2026-12-31",
  "lastComplete": {
-  "coveredUntil": "2026-12-30T03:11:57.916893+00:00",
-  "finishedAt": "2026-12-30T03:11:57.916893+00:00",
-  "windowEnd": "2026-12-30",
-  "windowStart": "2026-12-29"
+  "coveredUntil": "2026-12-30T16:00:14.793175+00:00",
+  "finishedAt": "2026-12-30T16:00:14.793175+00:00",
+  "windowEnd": "2026-12-31",
+  "windowStart": "2026-12-30"
  },
- "maintenance": [],
+ "maintenance": [
+  {
+   "compressedBytes": 8072,
+   "compressionRatio": 0.0586,
+   "day": "2026-12-30",
+   "rawBytes": 137658,
+   "recordCount": 226,
+   "status": "OK"
+  }
+ ],
  "note": "DART 수집 전용. research_v1.0 / v1.1 판단에 사용하지 않는다. 최초 사용 버전은 research_v2.0이다.",
  "pagination": {
   "coverage_complete": true,
   "days": [
    {
     "coverageComplete": true,
-    "day": "2026-12-29",
+    "day": "2026-12-30",
     "incompleteReasons": [],
-    "pagesFetched": 10,
-    "totalPagesReported": 10
+    "pagesFetched": 16,
+    "totalPagesReported": 16
    },
    {
     "coverageComplete": true,
-    "day": "2026-12-30",
+    "day": "2026-12-31",
     "incompleteReasons": [],
-    "pagesFetched": 5,
-    "totalPagesReported": 5
+    "pagesFetched": 1,
+    "totalPagesReported": 1
    }
   ],
   "incomplete_reasons": [],
   "page_limit": 30,
-  "pages_fetched": 15,
+  "pages_fetched": 17,
   "total_pages_reported": null
  },
  "pendingRetryNext": 0,
  "queryWindow": {
   "days": 2,
-  "end": "2026-12-30",
-  "start": "2026-12-29"
+  "end": "2026-12-31",
+  "start": "2026-12-30"
  },
- "ranAt": "2026-12-30T03:11:20.370013+00:00",
- "seenTotal": 16106,
- "startedAt": "2026-12-30T03:11:20.371897+00:00",
+ "ranAt": "2026-12-30T15:59:50.151036+00:00",
+ "seenTotal": 16365,
+ "startedAt": "2026-12-30T15:59:50.153601+00:00",
  "status": "OK"
 }
