@@ -2,7 +2,7 @@
  "schemaVersion": "gaeo_disclosure_research_v1",
  "contractVersion": "disclosure-research-public-v1",
  "kind": "disclosure_changes",
- "generatedAt": "2026-12-31T16:53:27Z",
+ "generatedAt": "2027-01-01T03:12:43Z",
  "asOf": "2027-01-01",
  "source": {
   "provider": "opendart",
@@ -33,7 +33,7 @@
  "coverage": {
   "trackedCompanies": 600,
   "companiesWithFilings": 598,
-  "filings": 17159,
+  "filings": 17155,
   "sources": {
    "list": {
     "label": "공시 목록(list.json) 전수 · 추적 종목",
@@ -43,9 +43,9 @@
    },
    "evidence": {
     "label": "기업행사 증거(종목별 list.json 365일 · 관련 제목만 보존)",
-    "from": "2025-12-29",
+    "from": "2025-12-31",
     "to": "2026-12-31",
-    "count": 999,
+    "count": 996,
     "onlyTitlesMatching": [
      "합병",
      "분할",
@@ -100777,7 +100777,7 @@
   },
   "079160": {
    "name": "CJ CGV",
-   "filingCount": 28,
+   "filingCount": 27,
    "latestReceivedOn": "2026-12-21",
    "recentCount": 5,
    "priorCount": 12,
@@ -101174,18 +101174,6 @@
      "isCorrection": false,
      "correctionKind": null,
      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260324801517",
-     "sources": [
-      "evidence"
-     ],
-     "category": "capital_increase"
-    },
-    {
-     "rceptNo": "20251229800962",
-     "title": "유상증자결정(종속회사의주요경영사항)",
-     "receivedOn": "2025-12-29",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251229800962",
      "sources": [
       "evidence"
      ],
@@ -131025,7 +131013,7 @@
   },
   "181710": {
    "name": "NHN",
-   "filingCount": 29,
+   "filingCount": 28,
    "latestReceivedOn": "2026-12-16",
    "recentCount": 2,
    "priorCount": 10,
@@ -131406,18 +131394,6 @@
      "isCorrection": false,
      "correctionKind": null,
      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260708000501",
-     "sources": [
-      "evidence"
-     ],
-     "category": "merger_split"
-    },
-    {
-     "rceptNo": "20251230000789",
-     "title": "합병등종료보고서(합병)",
-     "receivedOn": "2025-12-30",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251230000789",
      "sources": [
       "evidence"
      ],
@@ -135414,7 +135390,7 @@
   },
   "210980": {
    "name": "SK디앤디",
-   "filingCount": 30,
+   "filingCount": 29,
    "latestReceivedOn": "2026-12-24",
    "recentCount": 2,
    "priorCount": 1,
@@ -135813,18 +135789,6 @@
       "evidence"
      ],
      "category": "capital_increase"
-    },
-    {
-     "rceptNo": "20251230000582",
-     "title": "공개매수결과보고서",
-     "receivedOn": "2025-12-30",
-     "isCorrection": false,
-     "correctionKind": null,
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251230000582",
-     "sources": [
-      "evidence"
-     ],
-     "category": "merger_split"
     }
    ],
    "filingsTruncated": 0
@@ -146698,7 +146662,8 @@
      "correctionKind": null,
      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000246",
      "sources": [
-      "list"
+      "list",
+      "evidence"
      ],
      "category": "merger_split"
     },
@@ -148437,7 +148402,7 @@
   },
   "290650": {
    "name": "엘앤씨바이오",
-   "filingCount": 44,
+   "filingCount": 43,
    "latestReceivedOn": "2026-12-17",
    "recentCount": 3,
    "priorCount": 7,
@@ -148977,7 +148942,7 @@
      "category": "securities_filing"
     }
    ],
-   "filingsTruncated": 4
+   "filingsTruncated": 3
   },
   "293490": {
    "name": "카카오게임즈",
